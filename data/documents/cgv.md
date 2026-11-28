@@ -1,10 +1,3 @@
----
-id: cgv
-title: Conditions générales de vente
-version: 1.0
-date: 2026-11-01
----
-
 # Conditions générales de vente — Atelier Happiness
 
 Atelier Happiness est une société fictive, créée pour un projet de démonstration. Toute ressemblance avec une entreprise existante serait fortuite.

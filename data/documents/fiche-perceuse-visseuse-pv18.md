@@ -1,10 +1,3 @@
----
-id: fiche-perceuse-visseuse-pv18
-title: Fiche produit – Perceuse-visseuse sans fil Hapi PV-18
-version: 1.0
-date: 2026-11-01
----
-
 # Perceuse-visseuse sans fil Hapi PV-18
 
 Référence : HT-PV18-2B. Prix : 129,90 € TTC, coffret avec deux batteries.

@@ -1,10 +1,3 @@
----
-id: fiche-veste-softshell-hv
-title: Fiche produit – Veste de travail softshell haute visibilité Hapi Wear Pro
-version: 1.0
-date: 2026-11-01
----
-
 # Veste de travail softshell haute visibilité Hapi Wear Pro
 
 Référence : HW-SOFT-HV. Prix : 59,90 € TTC. Coloris : jaune fluo et gris.
