@@ -5,7 +5,8 @@ spring:
     url: jdbc:postgresql://localhost:5433/happiness_poc
     username: postgres
     password: ${POSTGRES_PASSWORD:dev}
-
+ingestion:
+  on-startup: true
 ollama:
   url: ${OLLAMA_URL:http://localhost:11434}
   embedding-model: embeddinggemma:300m
@@ -14,3 +15,7 @@ ollama:
   read-timeout: 60s
   query-template: "task: search result | query: {text}"
   document-template: "title: {title} | text: {text}"
+
+logging:
+  level:
+    com.demo.rag.happiness: DEBUG
