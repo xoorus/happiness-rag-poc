@@ -1,9 +1,14 @@
 package com.demo.rag.happiness.ingestion
 
+import org.springframework.stereotype.Service
+
+@Service
 class MarkdownChunker {
 
-    fun split(markdown: String): List<Section> {
-        val sections = mutableListOf<Section>()
+    fun chunk(documentId: String, content: String) = ChunkedDocument(split(documentId, content))
+
+    internal fun split(documentId: String, markdown: String): List<Chunk> {
+        val chunks = mutableListOf<Chunk>()
         // Pile des titres en cours : headings[0] = titre ##, headings[1] = titre ###, etc.
         // Vide avant le premier ## : on est alors dans l'introduction du document.
         val headings = mutableListOf<String>()
@@ -14,7 +19,7 @@ class MarkdownChunker {
             // Une section sans texte (titre seul, introduction vide) n'apporte rien à la recherche
             if (content.isNotEmpty()) {
                 // toList() : copie de la pile, sinon toutes les sections partageraient la même liste
-                sections.add(Section(headings.toList(), content))
+                chunks.add(Chunk(documentId, headings.toList(), content))
             }
             currentLines.clear()
         }
@@ -39,7 +44,7 @@ class MarkdownChunker {
         }
         closeCurrentSection()
 
-        return sections
+        return chunks
     }
 
     private companion object {

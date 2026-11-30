@@ -5,8 +5,11 @@ spring:
     url: jdbc:postgresql://localhost:5433/happiness_poc
     username: postgres
     password: ${POSTGRES_PASSWORD:dev}
+
 ingestion:
+  document-dir: "../data/documents"
   on-startup: true
+
 ollama:
   url: ${OLLAMA_URL:http://localhost:11434}
   embedding-model: embeddinggemma:300m
