@@ -1,3 +1,5 @@
 databaseChangeLog:
   - include:
       file: db/changelog/changes/001-enable-pgvector.sql
+  - include:
+      file: db/changelog/changes/002-create-documents-and-chunks.sql
