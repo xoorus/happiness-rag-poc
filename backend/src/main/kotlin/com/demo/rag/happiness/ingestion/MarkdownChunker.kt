@@ -5,7 +5,16 @@ import org.springframework.stereotype.Service
 @Service
 class MarkdownChunker {
 
-    fun chunk(documentId: String, content: String) = ChunkedDocument(split(documentId, content))
+    fun chunk(documentId: String, content: String): ChunkedDocument {
+        val documentTitle = retrieveDocumentTitle(documentId, content)
+        return ChunkedDocument(documentTitle, split(documentId, content))
+    }
+
+    private fun retrieveDocumentTitle(documentId: String, content: String): String {
+        val titleLine = content.lines().firstOrNull { DOCUMENT_TITLE.matches(it) }
+            ?: throw IllegalArgumentException("Document $documentId sans titre (ligne \"# …\" absente)")
+        return titleLine.removePrefix("# ").trim()
+    }
 
     internal fun split(documentId: String, markdown: String): List<Chunk> {
         val chunks = mutableListOf<Chunk>()

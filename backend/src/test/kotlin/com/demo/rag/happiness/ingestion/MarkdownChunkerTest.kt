@@ -1,7 +1,9 @@
 package com.demo.rag.happiness.ingestion
 
 import org.junit.jupiter.api.Test
+import kotlin.test.assertContains
 import kotlin.test.assertEquals
+import kotlin.test.assertFailsWith
 
 class MarkdownChunkerTest {
 
@@ -25,13 +27,26 @@ class MarkdownChunkerTest {
 
         assertEquals(
             ChunkedDocument(
-                listOf(
+                title = "Conditions générales de vente",
+                chunks = listOf(
                     Chunk("cgv", listOf("Article 6 – Livraison"), "Livraison en France métropolitaine."),
                     Chunk("cgv", listOf("Article 9 – Échange de taille"), "Échange sous 15 jours."),
-                )
+                ),
             ),
             chunkedDocument,
         )
+    }
+
+    @Test
+    fun `chunk rejects a document without a title line`() {
+        val markdown = """
+            ## Article 6 – Livraison
+            Livraison en France métropolitaine.
+        """.trimIndent()
+
+        val exception = assertFailsWith<IllegalArgumentException> { chunker.chunk("sans-titre", markdown) }
+
+        assertContains(exception.message.orEmpty(), "sans-titre")
     }
 
     // ---------- split : la logique de découpage ----------
