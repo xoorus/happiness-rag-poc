@@ -1,0 +1,13 @@
+package com.demo.rag.happiness.vectorstore
+
+import com.demo.rag.happiness.embedding.Embedding
+import com.demo.rag.happiness.ingestion.ChunkedDocument
+
+interface VectorStore {
+
+    /**
+     * Enregistre les passages d'un document et leurs vecteurs, en remplaçant la version précédente du document.
+     * `embeddings[i]` est le vecteur de `chunkedDocument.chunks[i]`.
+     */
+    fun save(documentId: String, chunkedDocument: ChunkedDocument, embeddings: List<Embedding>)
+}

@@ -2,6 +2,7 @@ package com.demo.rag.happiness.ingestion
 
 import com.demo.rag.happiness.embedding.EmbeddingDocument
 import com.demo.rag.happiness.embedding.EmbeddingService
+import com.demo.rag.happiness.vectorstore.VectorStore
 import org.slf4j.LoggerFactory
 import org.springframework.beans.factory.annotation.Value
 import org.springframework.stereotype.Service
@@ -16,6 +17,7 @@ class DocumentIngestionServiceImpl(
     private val documentDir: String,
     private val markdownChunker: MarkdownChunker,
     private val embeddingService: EmbeddingService,
+    private val vectorStore: VectorStore,
 ) : DocumentIngestionService {
 
     private val log = LoggerFactory.getLogger(javaClass)
@@ -42,15 +44,16 @@ class DocumentIngestionServiceImpl(
                 }
             )
 
+            // 3. Enregistrer les passages et leurs vecteurs en base (remplace l'ancienne version du document)
+            vectorStore.save(documentId, chunkedDocument, embeddings)
+
             log.info(
-                "{} : {} chunks, {} vecteurs de {} nombres",
+                "{} : {} chunks, {} vecteurs de {} nombres, enregistrés",
                 documentId,
                 chunkedDocument.chunks.size,
                 embeddings.size,
                 embeddings.firstOrNull()?.dimension,
             )
-
-            // 3. Étape suivante : enregistrer chunkedDocument + embeddings (VectorStore)
         }
     }
 }
