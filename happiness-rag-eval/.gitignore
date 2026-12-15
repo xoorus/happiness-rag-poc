@@ -1,0 +1,6 @@
+.gradle/
+build/
+.kotlin/
+
+# The root .gitignore excludes *.jar, but the Gradle wrapper must be versioned
+!gradle/wrapper/gradle-wrapper.jar
