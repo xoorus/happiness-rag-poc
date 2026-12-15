@@ -16,6 +16,16 @@ repositories {
 	mavenCentral()
 }
 
+dependencies {
+	implementation("tools.jackson.module:jackson-module-kotlin:3.1.8")
+	implementation("tools.jackson.dataformat:jackson-dataformat-yaml:3.1.8")
+	testImplementation(kotlin("test"))
+}
+
+tasks.test {
+	useJUnitPlatform()
+}
+
 application {
 	mainClass = "com.demo.rag.happiness.eval.MainKt"
 }
