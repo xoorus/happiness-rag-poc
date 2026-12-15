@@ -8,7 +8,12 @@ spring:
 
 ingestion:
   document-dir: "../data/documents"
-  on-startup: true
+
+server:
+  port: 8080
+  shutdown: graceful
+  servlet:
+    context-path: "/api"
 
 ollama:
   url: ${OLLAMA_URL:http://localhost:11434}

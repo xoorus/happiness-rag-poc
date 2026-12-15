@@ -2,7 +2,7 @@ package com.demo.rag.happiness.ingestion
 
 import com.demo.rag.happiness.embedding.EmbeddingDocument
 import com.demo.rag.happiness.embedding.EmbeddingService
-import com.demo.rag.happiness.vectorstore.VectorStore
+import com.demo.rag.happiness.vectorstore.VectorStoreService
 import org.slf4j.LoggerFactory
 import org.springframework.beans.factory.annotation.Value
 import org.springframework.stereotype.Service
@@ -17,7 +17,7 @@ class DocumentIngestionServiceImpl(
     private val documentDir: String,
     private val markdownChunker: MarkdownChunker,
     private val embeddingService: EmbeddingService,
-    private val vectorStore: VectorStore,
+    private val vectorStore: VectorStoreService,
 ) : DocumentIngestionService {
 
     private val log = LoggerFactory.getLogger(javaClass)

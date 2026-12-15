@@ -2,14 +2,15 @@ package com.demo.rag.happiness.vectorstore
 
 import com.demo.rag.happiness.embedding.Embedding
 import com.demo.rag.happiness.ingestion.ChunkedDocument
+import com.demo.rag.happiness.retrieval.RetrievedChunk
 import org.springframework.jdbc.core.simple.JdbcClient
 import org.springframework.stereotype.Repository
 import org.springframework.transaction.annotation.Transactional
 
 @Repository
-class VectorStoreImpl(
+class VectorStoreServiceImpl(
     private val jdbcClient: JdbcClient
-) : VectorStore {
+) : VectorStoreService {
 
     @Transactional
     override fun save(
@@ -25,5 +26,16 @@ class VectorStoreImpl(
                 documentId, i, chunkedDocument.chunks[i].headings.toTypedArray(), chunkedDocument.chunks[i].content, embeddings[i].values.joinToString(",", "[", "]")).update()
         }
 
+    }
+
+    override fun search(embedding: Embedding, limit: Long): List<RetrievedChunk> {
+        return jdbcClient.sql("SELECT document_id, headings, content, embedding  <=> ?::vector AS distance FROM chunks ORDER BY distance LIMIT ?").params(embedding.values, limit).query { row, _ ->
+            RetrievedChunk(
+                documentId = row.getString("document_id"),
+                headings = (row.getArray("headings").array as Array<String>).toList(),
+                content = row.getString("content"),
+                distance = row.getDouble("distance"),
+            )
+        }.list()
     }
 }

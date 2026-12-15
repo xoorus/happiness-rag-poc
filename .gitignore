@@ -39,3 +39,6 @@ build/
 
 # Claude Code (fichier de contexte local)
 CLAUDE.local.md
+
+# macOS (Finder)
+.DS_Store
