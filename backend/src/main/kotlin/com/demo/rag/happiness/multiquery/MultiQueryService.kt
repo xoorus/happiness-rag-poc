@@ -14,11 +14,18 @@ class MultiQueryService(
 
     private val log = LoggerFactory.getLogger(javaClass)
 
-    private val prompt = "Tu reformules des questions de clients pour une recherche dans des CGV ou dans une fiche produit.\n" +
-            "Je souhaite que tu reformules la question du client. Utilise des termes simples." +
-            "Explicite si l'objet est défectueux ou fonctionnel." +
-            "Ne réponds pas à la question.\n" +
-            "Renvoie uniquement la question reformulée.\n"
+    private val prompt = """
+    Tu prépares la question d'un client pour une recherche dans la documentation d'un site e-commerce : les conditions générales de vente (CGV) et les fiches produits.
+
+    Réécris la question avec le vocabulaire de ces documents. Nomme la situation du client par le terme qu'emploierait un service client ou un juriste, par exemple : produit défectueux, panne, droit de rétractation, remboursement, retour, échange de taille, garantie commerciale, garantie légale, frais de livraison, moyens de paiement, utilisation du produit.
+    Si deux de ces termes peuvent s'appliquer, cite les deux plutôt que d'en choisir un. Jamais plus de deux.
+
+    Règles :
+    - Garde tous les faits de la question : le nom du produit, les durées, les dates, les montants, les tailles.
+    - N'ajoute aucun fait absent de la question. N'écris jamais ce que la situation n'est pas.
+    - Ne réponds pas à la question.
+    - Écris une vraie question en une phrase, pas une liste de mots-clés. Renvoie-la seule, sans guillemets ni explication.
+    """.trimIndent()
 
     fun search(question: String, limit: Long): List<RetrievedChunk> {
         log.info("Multiquery searching for $question")
@@ -30,6 +37,7 @@ class MultiQueryService(
 
         val reffinedQuestionResults = retrievalService.search(reffinedQuestion, limit)
         log.info("reffinedQuestion results : $reffinedQuestionResults")
+
 
         // TODO("inject ReciprocalRankFusion + fuse()")
         return listOf()
