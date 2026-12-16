@@ -3,25 +3,30 @@ package com.demo.rag.happiness.eval
 class Evaluation(
     private val backendClient: BackendClient,
     private val questions: List<EvalQuestion>,
-    private val reporter: Reporter,
+    private val formatter: ReportFormatter,
 ) {
 
-    fun run() {
+    fun run(): List<QuestionReport> {
         println("▶ Réindexation des documents")
         backendClient.reindex()
 
         println("▶ Évaluation de ${questions.size} questions")
-        val scoredQuestions = questions.map { evaluate(it) }
+        val reports = questions.map { evaluate(it) }
 
-        reporter.printSummary(scoredQuestions)
+        println()
+        formatter.summaryBlock(reports.map { it.scored }).forEach(::println)
+        return reports
     }
 
-    private fun evaluate(question: EvalQuestion): ScoredQuestion {
+    private fun evaluate(question: EvalQuestion): QuestionReport {
         // Fetch more than RECALL_K to show how far a missed passage landed
         val results = backendClient.search(question.question, FETCHED_RESULTS)
         val scored = ScoredQuestion(question, Scorer.outcomeOf(question.expected, results.map { it.key }))
-        reporter.printQuestion(scored, results.take(RECALL_K))
-        return scored
+        val report = QuestionReport(scored, results.take(RECALL_K))
+
+        println()
+        formatter.questionBlock(report).forEach(::println)
+        return report
     }
 
     companion object {

@@ -1,0 +1,44 @@
+package com.demo.rag.happiness.eval
+
+data class RunHeader(val commit: CommitInfo, val embeddingModel: String)
+
+/** Builds results/actual.md: header, previous summary, current summary, then the per-question details. */
+class MarkdownReport(private val formatter: ReportFormatter) {
+
+    fun render(header: RunHeader, previousSummary: List<String>?, reports: List<QuestionReport>): String {
+        val details = reports.flatMap { formatter.questionBlock(it) + "" }.dropLast(1)
+        return buildString {
+            appendLine("- Commit : ${commitLabel(header.commit)}")
+            appendLine("- Date : ${header.commit.date}")
+            appendLine("- Modèle : ${header.embeddingModel}")
+            appendLine("- Commentaires : TODO")
+            appendLine()
+            appendLine(PREVIOUS_RESULTS_TITLE)
+            appendCodeBlock(previousSummary ?: listOf("Aucun (premier run)"))
+            appendLine()
+            appendLine(RESULTS_TITLE)
+            appendCodeBlock(formatter.summaryBlock(reports.map { it.scored }))
+            appendLine()
+            appendLine(DETAILS_TITLE)
+            appendCodeBlock(details)
+        }
+    }
+
+    private fun commitLabel(commit: CommitInfo): String {
+        val label = "${commit.subject} (${commit.hash})"
+        return if (commit.hasUncommittedBackendChanges) "$label + modifications non commitées du backend" else label
+    }
+
+    private fun StringBuilder.appendCodeBlock(lines: List<String>) {
+        appendLine(FENCE)
+        lines.forEach { appendLine(it) }
+        appendLine(FENCE)
+    }
+
+    companion object {
+        const val RESULTS_TITLE = "## Résultats"
+        const val FENCE = "```"
+        private const val PREVIOUS_RESULTS_TITLE = "## Précédents résultats"
+        private const val DETAILS_TITLE = "## Détails"
+    }
+}

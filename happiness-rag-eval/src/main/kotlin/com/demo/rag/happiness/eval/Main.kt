@@ -11,6 +11,8 @@ import kotlin.system.exitProcess
 private val OLLAMA_URL = System.getenv("OLLAMA_URL") ?: "http://localhost:11434"
 private val EMBEDDING_MODEL = System.getenv("EMBEDDING_MODEL") ?: "embeddinggemma:300m"
 private val QUESTIONS_FILE = Path("data/questions.yaml")
+private val RESULTS_DIR = Path("../backend/results")
+private val REPOSITORY_DIR = Path("..")
 
 fun main(args: Array<String>) {
     val exitCode = try {
@@ -34,14 +36,28 @@ private fun runEvaluation(options: EvalOptions) {
 
     OllamaCheck(OLLAMA_URL, EMBEDDING_MODEL, httpClient).verify()
     val questions = QuestionLoader(yamlMapper()).load(QUESTIONS_FILE)
+    val header = RunHeader(GitCommitReader(REPOSITORY_DIR).read(), EMBEDDING_MODEL)
+    val formatter = ReportFormatter(Evaluation.RECALL_K)
 
     val stack = options.externalBackendUrl?.let { ExternalBackend(it) } ?: DockerStack()
-    try {
+    val reports = try {
         val backendClient = BackendClient(stack.start(), httpClient, jsonMapper())
-        Evaluation(backendClient, questions, Reporter(Evaluation.RECALL_K)).run()
+        Evaluation(backendClient, questions, formatter).run()
     } finally {
         stack.stop()
     }
+
+    writeResults(header, reports, formatter)
+}
+
+private fun writeResults(header: RunHeader, reports: List<QuestionReport>, formatter: ReportFormatter) {
+    val archive = ResultsArchive(RESULTS_DIR)
+    val markdown = MarkdownReport(formatter).render(header, archive.previousSummary(), reports)
+    val archivedFile = archive.replaceActual(markdown)
+
+    println()
+    println("▶ Rapport écrit : ${RESULTS_DIR.resolve("actual.md")}")
+    archivedFile?.let { println("  précédent rapport archivé : $it") }
 }
 
 private fun jsonMapper() = JsonMapper.builder()
