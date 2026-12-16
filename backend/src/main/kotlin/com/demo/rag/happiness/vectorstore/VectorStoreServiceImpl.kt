@@ -29,8 +29,9 @@ class VectorStoreServiceImpl(
     }
 
     override fun search(embedding: Embedding, limit: Long): List<RetrievedChunk> {
-        return jdbcClient.sql("SELECT document_id, headings, content, embedding  <=> ?::vector AS distance FROM chunks ORDER BY distance LIMIT ?").params(embedding.values, limit).query { row, _ ->
+        return jdbcClient.sql("SELECT id, document_id, headings, content, embedding <=> ?::vector AS distance FROM chunks ORDER BY distance LIMIT ?").params(embedding.values, limit).query { row, _ ->
             RetrievedChunk(
+                id = row.getLong("id"),
                 documentId = row.getString("document_id"),
                 headings = (row.getArray("headings").array as Array<String>).toList(),
                 content = row.getString("content"),

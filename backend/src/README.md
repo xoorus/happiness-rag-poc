@@ -170,4 +170,26 @@ Piste, pas encore testée : garder le format titre, mais en deux parties, la sit
 
 ## Résultats
 Avant : Recall@5 = 5/8 (62 %), ratées q01, q03, q05
-Après : TODO
+Après (prompt 4 + RRF, 20 candidats par recherche) : Recall@5 = 7/8 (87 %), ratée q05
+
+| | Avant | Après | |
+|---|---|---|---|
+| q01 rétractation veste | rang 7 | rang 4 | récupérée |
+| q02 échange de taille | rang 2 | rang 1 | |
+| q03 perceuse qui ne démarre pas | rang 9 | rang 1 | récupérée |
+| q04 garantie batterie | rang 1 | rang 1 | |
+| q05 garantie légale | rang 15 | rang 7 | mieux, mais toujours hors top 5 |
+| q06 frais de port | rang 1 | rang 1 | |
+| q07 marche arrière | rang 1 | rang 1 | |
+| q08 achat en tant que particulier | rang 1 | rang 3 | recule, mais reste dans le top 5 |
+
+Ce qu'on voit :
+- La question qui nous a lancés sur cette piste (q03) passe de 9e à 1re : la reformulation "produit défectueux" va chercher l'article 8.
+- q08 recule parce que la reformulation y ajoute "rétractation et moyens de paiement", des sujets que le client n'a pas évoqués. La recherche avec la question d'origine le garde quand même dans le top 5 : c'est le filet de sécurité qui joue son rôle.
+- q05 remonte de 15e à 7e, mais pas assez. Pour trouver la garantie légale, il faut comprendre que 8 mois, c'est au-delà des 6 mois de la garantie commerciale. C'est un raisonnement, pas une question de vocabulaire, et la reformulation seule ne suffit pas.
+
+Lire le rapport d'éval : la liste est maintenant triée par score RRF, plus par distance. Un passage peut avoir la meilleure distance et un score plus bas, s'il n'est bien classé que dans une des deux recherches. Exemple sur q01 : l'article 7.1 a la meilleure distance (0.440) mais seulement le 4e score.
+
+Coût : un appel à qwen3 par recherche, soit 0,7 à 2,2 s de plus une fois le modèle chargé.
+
+Détail complet : `backend/results/actual.md`.

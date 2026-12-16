@@ -1,7 +1,6 @@
 package com.demo.rag.happiness.controller
 
 import com.demo.rag.happiness.multiquery.MultiQueryService
-import com.demo.rag.happiness.retrieval.RetrievalService
 import jakarta.validation.constraints.Max
 import jakarta.validation.constraints.Min
 import jakarta.validation.constraints.NotBlank

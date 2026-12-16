@@ -1,18 +1,20 @@
 package com.demo.rag.happiness.controller
 
-import com.demo.rag.happiness.retrieval.RetrievedChunk
+import com.demo.rag.happiness.rrf.FusedChunk
 
 data class SearchResultDto(val documentId: String,
                            val headings: List<String>,
                            val content: String,
-                           val distance: Double) {
+                           val distance: Double,
+                           val score: Double) {
     companion object {
-        fun from(retrievedChunk: RetrievedChunk): SearchResultDto {
+        fun from(fusedChunk: FusedChunk): SearchResultDto {
             return SearchResultDto(
-                retrievedChunk.documentId,
-                retrievedChunk.headings,
-                retrievedChunk.content,
-                retrievedChunk.distance
+                fusedChunk.chunk.documentId,
+                fusedChunk.chunk.headings,
+                fusedChunk.chunk.content,
+                fusedChunk.chunk.distance,
+                fusedChunk.score,
             )
         }
     }

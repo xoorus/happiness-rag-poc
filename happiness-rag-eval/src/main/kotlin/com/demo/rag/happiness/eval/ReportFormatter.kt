@@ -18,9 +18,9 @@ class ReportFormatter(private val recallK: Int) {
         )
         val results = report.topResults.mapIndexed { index, result ->
             val marker = if (result.key == question.expected) "◀" else ""
-            "   ${index + 1}. ${formatDistance(result.distance)}  ${result.key} $marker".trimEnd()
+            "   ${index + 1}. ${formatScore(result.score)}  ${formatDistance(result.distance)}  ${result.key} $marker".trimEnd()
         }
-        return header + results
+        return header + RESULTS_COLUMNS + results
     }
 
     fun summaryBlock(scoredQuestions: List<ScoredQuestion>): List<String> {
@@ -52,4 +52,10 @@ class ReportFormatter(private val recallK: Int) {
         if (recall.total == 0) 0 else recall.hits * 100 / recall.total
 
     private fun formatDistance(distance: Double): String = String.format(Locale.ROOT, "%.3f", distance)
+
+    private fun formatScore(score: Double): String = String.format(Locale.ROOT, "%.4f", score)
+
+    private companion object {
+        const val RESULTS_COLUMNS = "      score   dist."
+    }
 }
