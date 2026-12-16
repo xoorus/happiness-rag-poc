@@ -1,5 +1,6 @@
 package com.demo.rag.happiness.controller
 
+import com.demo.rag.happiness.multiquery.MultiQueryService
 import com.demo.rag.happiness.retrieval.RetrievalService
 import jakarta.validation.constraints.Max
 import jakarta.validation.constraints.Min
@@ -13,7 +14,7 @@ import org.springframework.web.bind.annotation.RestController
 @RestController
 @RequestMapping("/search")
 class SearchController(
-    private val retrievalService: RetrievalService,
+    private val multiQueryService: MultiQueryService,
 ) {
 
     @GetMapping
@@ -21,7 +22,7 @@ class SearchController(
         @RequestParam @NotBlank @Size(max = 1000) question: String,
         @RequestParam(defaultValue = "5") @Min(1) @Max(20) limit: Long,
     ): List<SearchResultDto> {
-        return retrievalService.search(question, limit).map { SearchResultDto.from(it) }
+        return multiQueryService.search(question, limit).map { SearchResultDto.from(it) }
     }
 
 }
