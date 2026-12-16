@@ -168,7 +168,7 @@ Piste, pas encore testée : garder le format titre, mais en deux parties, la sit
 - Une reformulation doit garder ce que le client demande (garantie, remboursement...), pas seulement ce qui lui est arrivé : c'est la demande qui mène au bon article.
 - Temps de reformulation : 0,7 à 2,2 s par question une fois le modèle chargé, 6 s au premier appel (chargement de qwen3 en mémoire).
 
-## Résultats
+## Résultats sur les 10 premières questions
 Avant : Recall@5 = 5/8 (62 %), ratées q01, q03, q05
 Après (prompt 4 + RRF, 20 candidats par recherche) : Recall@5 = 7/8 (87 %), ratée q05
 
@@ -193,3 +193,47 @@ Lire le rapport d'éval : la liste est maintenant triée par score RRF, plus par
 Coût : un appel à qwen3 par recherche, soit 0,7 à 2,2 s de plus une fois le modèle chargé.
 
 Détail complet : `backend/results/actual.md`.
+## Résultats sur 50 questions
+Les 10 premières questions étaient trop peu nombreuses : une question valait 12,5 points. L'éval passe à 50 questions (46 avec une réponse attendue) :
+- q01–q10 : les questions d'origine ;
+- q11–q20 : des demandes claires ;
+- q21–q30 : des demandes avec des fautes d'orthographe ;
+- q31–q38 : des demandes vagues ou incomplètes ("retour ?", "garantie batterie") ;
+- q39–q40 : des questions sans réponse dans les documents ;
+- q41–q50 : des questions piégeuses. Le client parle d'un produit, mais la réponse est une règle des CGV, souvent négative, ou demande un petit raisonnement.
+
+| | Recall@5 | Ratées | MRR |
+|---|---|---|---|
+| Sans reformulation (main) | 38/46 (82 %) | q01, q03, q05, q27, q41, q42, q43, q50 | 0,764 |
+| Avec reformulation + RRF | 42/46 (91 %) | q05, q42, q43, q47 | 0,804 |
+
+Le MRR est la moyenne de 1/rang : 1 si la bonne réponse est toujours 1re, 0,5 si elle est toujours 2e. Il voit les progrès à l'intérieur du top 5, que le Recall@5 ne voit pas.
+
+36 questions sur 46 gardent le même rang. Les 14 qui bougent :
+
+| | Question | Reformulation | Sans RRF | Avec RRF |
+|---|---|---|---|---|
+| q03 | La perceuse livrée hier ne démarre pas du tout. Vous faites quoi ? | Problème de mise en marche de la perceuse livrée hier, quelles sont les modalités de retour, de remboursement ou d'échange ? | 9 | **1** |
+| q41 | Le chargeur de la perceuse chauffe et sent le brûlé depuis qu'on l'a reçu la semaine dernière, on fait quoi ? | Problème lié à un produit défectueux ou à une garantie légale ? | 8 | **1** |
+| q50 | Ça fait 3 semaines qu'on a la ponceuse, finalement on préférerait une visseuse à la place, c'est encore possible ? | Échange de produit après 3 semaines d'utilisation ? | 14 | **3** |
+| q27 | jpeux echanger la perceuse contre une ponceuse ? | Échange de taille ? | 12 | **4** |
+| q01 | On a reçu une veste il y a un mois, finalement elle ne nous sert pas. On peut se faire rembourser ? | Droit de rétractation sur une veste achetée il y a un mois ? | 7 | **4** |
+| q36 | taille trop grande | échange de taille | 3 | 1 |
+| q02 | La veste en L est trop juste pour mon gars, comment on passe en XL et ça coûte combien ? | Échange de taille pour une veste en L vers XL et frais associés. | 2 | 1 |
+| q05 | Notre perceuse a lâché après 8 mois d'utilisation, on est couverts ? | Garantie légale ou garantie commerciale sur une perceuse qui a lâché après 8 mois d'utilisation ? | 15 | 7 |
+| q43 | La perceuse est tombée de l'échafaudage et ne marche plus, vous nous la remplacez ? | Produit défectueux : la perceuse est tombée de l'échafaudage et ne marche plus, pouvez-vous nous la remplacer ? | 11 | 6 |
+| q35 | on a un litige avec vous | Litige concernant un produit défectueux ou une garantie légale ? | 1 | 2 |
+| q37 | foret coincé dans le bois | produit défectueux : foret coincé dans le bois, après 3 mois d'utilisation ? | 1 | 2 |
+| q08 | Je suis un particulier, je peux acheter chez vous ? | Droit de rétractation et moyens de paiement pour un particulier souhaitant acheter un produit ? | 1 | 3 |
+| q42 | On prend 3 vestes Hapi Wear Pro, la livraison est payante ou pas ? | Frais de livraison pour trois vestes Hapi Wear Pro ? | 6 | 7 |
+| **q47** | Quand je visse, la perceuse fait clac clac et la vis ne rentre plus, elle est cassée ? | Problème de fonctionnement du produit après utilisation, avec bruit anormal et dysfonctionnement de la vis ? | **5** | **10** |
+
+Ce qu'on voit :
+- Le RRF corrige bien le biais "le sujet écrase l'intention". Les 4 questions où le client décrit un objet alors que la réponse est dans les CGV (q03, q27, q41, q50) rentrent toutes dans le top 5.
+- La reformulation aide même quand elle est fausse. q27 est reformulée en "Échange de taille ?" alors que le client veut changer de produit, mais le mot "échange" suffit à faire remonter l'article 7.2.
+- **Le revers de la médaille : le LLM voit des défauts partout.** Sur q37 (foret coincé), q35 (litige) et q47 (clac clac), il ajoute "produit défectueux", alors que le client n'a parlé d'aucun défaut. Pour q37, il invente même "après 3 mois d'utilisation". q47 est la seule question qui sort du top 5 à cause du RRF (5e → 10e) : le client croit à une panne, la vraie réponse est le réglage de couple, et la reformulation renforce la mauvaise piste.
+- Les ratés restants ne se règlent pas avec du vocabulaire. q05 (8 mois > 6 mois) et q43 (une chute est exclue de la garantie) demandent un raisonnement, et q42 demande un calcul (3 × 59,90 € > 80 €). C'est là qu'un re-classement par le LLM pourrait aider.
+
+À vérifier : avec le même prompt, temperature 0 et seed 42, Qwen n'a pas reformulé q03 comme lors des tests du prompt ("Produit défectueux : que faire en cas de non fonctionnement…"). La reformulation n'est donc peut-être pas parfaitement reproductible d'un run à l'autre. Il faudrait lancer l'éval deux fois de suite pour mesurer cet écart avant de comparer deux réglages proches.
+
+Détail complet : `backend/results/actual.md` (avec RRF). Le rapport sans RRF est sur main, dans le même fichier.
