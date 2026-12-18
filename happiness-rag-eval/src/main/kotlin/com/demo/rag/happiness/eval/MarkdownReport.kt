@@ -5,8 +5,7 @@ data class RunHeader(val commit: CommitInfo, val embeddingModel: String)
 /** Builds results/actual.md: header, previous summary, current summary, then the per-question details. */
 class MarkdownReport(private val formatter: ReportFormatter) {
 
-    fun render(header: RunHeader, previousSummary: List<String>?, reports: List<QuestionReport>): String {
-        val details = reports.flatMap { formatter.questionBlock(it) + "" }.dropLast(1)
+    fun render(header: RunHeader, previousSummary: List<String>?, reports: List<ProfileReport>): String {
         return buildString {
             appendLine("- Commit : ${commitLabel(header.commit)}")
             appendLine("- Date : ${header.commit.date}")
@@ -17,10 +16,14 @@ class MarkdownReport(private val formatter: ReportFormatter) {
             appendCodeBlock(previousSummary ?: listOf("Aucun (premier run)"))
             appendLine()
             appendLine(RESULTS_TITLE)
-            appendCodeBlock(formatter.summaryBlock(reports.map { it.scored }))
+            appendCodeBlock(formatter.summaryBlock(reports))
             appendLine()
             appendLine(DETAILS_TITLE)
-            appendCodeBlock(details)
+            reports.forEach { report ->
+                appendLine()
+                appendLine("### ${report.profile}")
+                appendCodeBlock(report.questions.flatMap { formatter.questionBlock(it) + "" }.dropLast(1))
+            }
         }
     }
 

@@ -50,7 +50,7 @@ private fun runEvaluation(options: EvalOptions) {
     writeResults(header, reports, formatter)
 }
 
-private fun writeResults(header: RunHeader, reports: List<QuestionReport>, formatter: ReportFormatter) {
+private fun writeResults(header: RunHeader, reports: List<ProfileReport>, formatter: ReportFormatter) {
     val archive = ResultsArchive(RESULTS_DIR)
     val markdown = MarkdownReport(formatter).render(header, archive.previousSummary(), reports)
     val archivedFile = archive.replaceActual(markdown)

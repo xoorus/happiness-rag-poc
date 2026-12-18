@@ -38,4 +38,18 @@ class ScorerTest {
 
         assertEquals(Recall(k = 5, hits = 1, total = 3), recall)
     }
+
+    @Test
+    fun `mean reciprocal rank counts a passage never found as zero and leaves out questions without an expected answer`() {
+        val outcomes = listOf(
+            QuestionOutcome.Found(rank = 1),
+            QuestionOutcome.Found(rank = 2),
+            QuestionOutcome.NotFound,
+            QuestionOutcome.NoExpectedAnswer,
+        )
+
+        val meanReciprocalRank = Scorer.meanReciprocalRank(outcomes)
+
+        assertEquals(0.5, meanReciprocalRank, 1e-9)
+    }
 }

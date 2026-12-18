@@ -27,4 +27,11 @@ object Scorer {
         val hits = scoredOutcomes.count { it is QuestionOutcome.Found && it.rank <= k }
         return Recall(k, hits, scoredOutcomes.size)
     }
+
+    /** Average of 1/rank: unlike recall, it also sees progress inside the top k. */
+    fun meanReciprocalRank(outcomes: List<QuestionOutcome>): Double {
+        val scoredOutcomes = outcomes.filterNot { it == QuestionOutcome.NoExpectedAnswer }
+        if (scoredOutcomes.isEmpty()) return 0.0
+        return scoredOutcomes.map { if (it is QuestionOutcome.Found) 1.0 / it.rank else 0.0 }.average()
+    }
 }

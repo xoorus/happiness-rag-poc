@@ -1,8 +1,9 @@
 package com.demo.rag.happiness.multiquery
 
 import com.demo.rag.happiness.llm.LlmClient
+import com.demo.rag.happiness.profile.SearchHit
+import com.demo.rag.happiness.profile.SearchPipeline
 import com.demo.rag.happiness.retrieval.RetrievalService
-import com.demo.rag.happiness.rrf.FusedChunk
 import com.demo.rag.happiness.rrf.ReciprocalRankFusion
 import org.slf4j.LoggerFactory
 import org.springframework.stereotype.Service
@@ -12,7 +13,9 @@ class MultiQueryService(
     private val retrievalService: RetrievalService,
     private val llmClient: LlmClient,
     private val reciprocalRankFusion: ReciprocalRankFusion,
-) {
+) : SearchPipeline {
+
+    override val profile = "multiquery-rrf"
 
     private val log = LoggerFactory.getLogger(javaClass)
 
@@ -29,7 +32,7 @@ class MultiQueryService(
     - Écris une vraie question en une phrase, pas une liste de mots-clés. Renvoie-la seule, sans guillemets ni explication.
     """.trimIndent()
 
-    fun search(question: String, limit: Long): List<FusedChunk> {
+    override fun search(question: String, limit: Long): List<SearchHit> {
         val rawQuestionResults = retrievalService.search(question, CANDIDATES_PER_QUERY)
 
         val refinedQuestion = rewriteQuestion(question)
@@ -38,7 +41,7 @@ class MultiQueryService(
 
         val fused = reciprocalRankFusion.merge(listOf(rawQuestionResults, refinedQuestionResults), limit)
         log.debug("Fused results: {}", fused.map { "%.4f %s".format(it.score, it.chunk.documentId) })
-        return fused
+        return fused.map { SearchHit(it.chunk, it.score) }
     }
 
     private fun rewriteQuestion(question: String) : String {

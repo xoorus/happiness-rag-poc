@@ -26,9 +26,18 @@ class BackendClient(
         send(request, "POST /reindex")
     }
 
-    fun search(question: String, limit: Int): List<SearchResult> {
+    fun profiles(): List<String> {
+        val request = HttpRequest.newBuilder(URI.create("$baseUrl/search/profiles"))
+            .timeout(SEARCH_TIMEOUT)
+            .GET()
+            .build()
+        return jsonMapper.readValue(send(request, "GET /search/profiles"))
+    }
+
+    fun search(question: String, profile: String, limit: Int): List<SearchResult> {
         val encodedQuestion = URLEncoder.encode(question, StandardCharsets.UTF_8)
-        val request = HttpRequest.newBuilder(URI.create("$baseUrl/search?question=$encodedQuestion&limit=$limit"))
+        val encodedProfile = URLEncoder.encode(profile, StandardCharsets.UTF_8)
+        val request = HttpRequest.newBuilder(URI.create("$baseUrl/search?question=$encodedQuestion&profile=$encodedProfile&limit=$limit"))
             .timeout(SEARCH_TIMEOUT)
             .GET()
             .build()

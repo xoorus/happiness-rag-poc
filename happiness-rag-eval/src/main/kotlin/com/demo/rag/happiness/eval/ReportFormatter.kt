@@ -1,10 +1,19 @@
 package com.demo.rag.happiness.eval
 
 import java.util.Locale
+import kotlin.time.Duration
+import kotlin.time.DurationUnit
 
 data class ScoredQuestion(val question: EvalQuestion, val outcome: QuestionOutcome)
 
-data class QuestionReport(val scored: ScoredQuestion, val topResults: List<SearchResult>)
+data class QuestionReport(val scored: ScoredQuestion, val topResults: List<SearchResult>, val latency: Duration)
+
+data class ProfileReport(val profile: String, val questions: List<QuestionReport>) {
+
+    /** Median, not mean: the first call loads the LLM in memory and takes several seconds on its own. */
+    val medianLatency: Duration
+        get() = questions.map { it.latency }.sorted()[questions.size / 2]
+}
 
 /** Turns results into text lines, shared by the console output and the markdown report. */
 class ReportFormatter(private val recallK: Int) {
@@ -23,17 +32,33 @@ class ReportFormatter(private val recallK: Int) {
         return header + RESULTS_COLUMNS + results
     }
 
-    fun summaryBlock(scoredQuestions: List<ScoredQuestion>): List<String> {
-        val recall = Scorer.recallAt(recallK, scoredQuestions.map { it.outcome })
-        val missed = scoredQuestions.filter { isMissed(it.outcome) }
-        val excluded = scoredQuestions.filter { it.outcome == QuestionOutcome.NoExpectedAnswer }
-        return listOfNotNull(
-            "══════════ Résultats ══════════",
-            "Recall@${recall.k} = ${recall.hits}/${recall.total} (${percentOf(recall)} %)",
-            idsLine("Ratées (hors top $recallK)", missed),
-            idsLine("Exclues (pas de réponse attendue)", excluded),
+    /** One line per profile: every profile answered the same questions, so the lines compare directly. */
+    fun summaryBlock(reports: List<ProfileReport>): List<String> {
+        val nameWidth = reports.maxOf { it.profile.length } + 2
+        val excluded = reports.first().questions.filter { it.scored.outcome == QuestionOutcome.NoExpectedAnswer }
+        return listOf("══════════ Résultats ══════════") +
+            comparisonLine("profil".padEnd(nameWidth), "Recall@$recallK", "MRR", "latence médiane") +
+            reports.map { scoreLine(it, nameWidth) } +
+            "" +
+            "Ratées (hors top $recallK)" +
+            reports.map { it.profile.padEnd(nameWidth) + idsOf(it.questions.filter(::isMissed)) } +
+            "" +
+            "Exclues (pas de réponse attendue) : ${idsOf(excluded)}"
+    }
+
+    private fun scoreLine(report: ProfileReport, nameWidth: Int): String {
+        val outcomes = report.questions.map { it.scored.outcome }
+        val recall = Scorer.recallAt(recallK, outcomes)
+        return comparisonLine(
+            report.profile.padEnd(nameWidth),
+            "${recall.hits}/${recall.total} (${percentOf(recall)} %)",
+            String.format(Locale.ROOT, "%.3f", Scorer.meanReciprocalRank(outcomes)),
+            String.format(Locale.ROOT, "%.2f s", report.medianLatency.toDouble(DurationUnit.SECONDS)),
         )
     }
+
+    private fun comparisonLine(name: String, recall: String, mrr: String, latency: String): String =
+        name + recall.padEnd(15) + mrr.padEnd(7) + latency
 
     private fun verdictOf(outcome: QuestionOutcome): String = when (outcome) {
         is QuestionOutcome.Found ->
@@ -42,18 +67,21 @@ class ReportFormatter(private val recallK: Int) {
         QuestionOutcome.NoExpectedAnswer -> "— exclue (pas de réponse attendue)"
     }
 
-    private fun isMissed(outcome: QuestionOutcome): Boolean =
-        outcome == QuestionOutcome.NotFound || (outcome is QuestionOutcome.Found && outcome.rank > recallK)
+    private fun isMissed(report: QuestionReport): Boolean {
+        val outcome = report.scored.outcome
+        return outcome == QuestionOutcome.NotFound || (outcome is QuestionOutcome.Found && outcome.rank > recallK)
+    }
 
-    private fun idsLine(label: String, scoredQuestions: List<ScoredQuestion>): String? =
-        if (scoredQuestions.isEmpty()) null else "$label : ${scoredQuestions.joinToString { it.question.id }}"
+    private fun idsOf(reports: List<QuestionReport>): String =
+        if (reports.isEmpty()) "aucune" else reports.joinToString { it.scored.question.id }
 
     private fun percentOf(recall: Recall): Int =
         if (recall.total == 0) 0 else recall.hits * 100 / recall.total
 
     private fun formatDistance(distance: Double): String = String.format(Locale.ROOT, "%.3f", distance)
 
-    private fun formatScore(score: Double): String = String.format(Locale.ROOT, "%.4f", score)
+    private fun formatScore(score: Double?): String =
+        if (score == null) "—".padEnd(6) else String.format(Locale.ROOT, "%.4f", score)
 
     private companion object {
         const val RESULTS_COLUMNS = "      score   dist."

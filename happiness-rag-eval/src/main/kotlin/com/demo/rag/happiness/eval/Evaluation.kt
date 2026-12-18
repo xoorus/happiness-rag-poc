@@ -1,28 +1,37 @@
 package com.demo.rag.happiness.eval
 
+import kotlin.time.measureTimedValue
+
 class Evaluation(
     private val backendClient: BackendClient,
     private val questions: List<EvalQuestion>,
     private val formatter: ReportFormatter,
 ) {
 
-    fun run(): List<QuestionReport> {
+    fun run(): List<ProfileReport> {
         println("▶ Réindexation des documents")
         backendClient.reindex()
 
-        println("▶ Évaluation de ${questions.size} questions")
-        val reports = questions.map { evaluate(it) }
+        val reports = backendClient.profiles().map { evaluateProfile(it) }
 
         println()
-        formatter.summaryBlock(reports.map { it.scored }).forEach(::println)
+        formatter.summaryBlock(reports).forEach(::println)
         return reports
     }
 
-    private fun evaluate(question: EvalQuestion): QuestionReport {
+    private fun evaluateProfile(profile: String): ProfileReport {
+        println()
+        println("▶ Profil $profile : évaluation de ${questions.size} questions")
+        return ProfileReport(profile, questions.map { evaluateQuestion(it, profile) })
+    }
+
+    private fun evaluateQuestion(question: EvalQuestion, profile: String): QuestionReport {
         // Fetch more than RECALL_K to show how far a missed passage landed
-        val results = backendClient.search(question.question, FETCHED_RESULTS)
+        val (results, latency) = measureTimedValue {
+            backendClient.search(question.question, profile, FETCHED_RESULTS)
+        }
         val scored = ScoredQuestion(question, Scorer.outcomeOf(question.expected, results.map { it.key }))
-        val report = QuestionReport(scored, results.take(RECALL_K))
+        val report = QuestionReport(scored, results.take(RECALL_K), latency)
 
         println()
         formatter.questionBlock(report).forEach(::println)
