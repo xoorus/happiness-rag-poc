@@ -9,14 +9,14 @@ L'objectif premier du projet est **d'apprendre et de maîtriser un pipeline RAG 
 
 ## Où j'en suis
 
-La recherche fonctionne et elle est mesurée sur 50 questions de clients : claires, vagues, avec des fautes ou piégeuses. La génération du brouillon n'est pas encore faite.
+La recherche fonctionne et elle est mesurée sur 20 documents (184 passages) et 50 questions de clients : claires, vagues, avec des fautes ou piégeuses. La génération du brouillon n'est pas encore faite.
 
 | Approche | Bon passage dans le top 5 | MRR | Latence médiane |
 |---|---|---|---|
-| Recherche vectorielle simple | 38/46 (82 %) | 0,764 | 0,02 s |
-| Question reformulée par le LLM + fusion RRF | **42/46 (91 %)** | 0,804 | 1,16 s |
+| Recherche vectorielle simple | 39/46 (84 %) | 0,734 | 0,02 s |
+| Question reformulée par le LLM + fusion RRF | **41/46 (89 %)** | 0,751 | 1,00 s |
 
-4 des 50 questions n'ont pas de réponse dans les documents, d'où le total sur 46.
+4 des 50 questions n'ont pas de réponse dans les documents, d'où le total sur 46. Ce sont les questions qui servent à régler : 50 autres sont gardées de côté pour le score final.
 
 Chaque approche a sa fiche avec ce qui a marché et ce qui a raté : [journal des expériences](docs/experiences/README.md).
 
@@ -127,13 +127,17 @@ cd happiness-rag-eval
 ./gradlew run -q --args="--backend-url=http://localhost:8080/api"
 ```
 
+Il y a deux jeux de questions :
+- `data/questions.yaml` sert à régler (prompts, paramètres). C'est celui par défaut.
+- `data/questions-test.yaml` est gardé de côté et ne sert qu'au score final. On ne corrige jamais rien pour lui. Pour le lancer, ajouter `--questions=data/questions-test.yaml` dans `--args`.
+
 ## Organisation du dépôt
 
 | Dossier | Contenu |
 |---|---|
 | `backend/` | L'API : ingestion, embeddings, recherche |
 | `happiness-rag-eval/` | L'évaluation, une appli à part qui interroge l'API de l'extérieur, et ses questions |
-| `data/documents/` | Les documents indexés : CGV et fiches produits |
+| `data/documents/` | Les 20 documents indexés : CGV, fiches produits, FAQ, guide de retour, dépannage |
 | `docs/experiences/` | Le journal des approches testées |
 | `docs/adr/` | Les décisions d'architecture |
 | `docs/recap-regles-metier.md` | Le résumé des règles métier, pour écrire les questions d'éval |
