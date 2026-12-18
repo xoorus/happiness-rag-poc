@@ -1,6 +1,6 @@
 package com.demo.rag.happiness.eval
 
-data class RunHeader(val commit: CommitInfo, val embeddingModel: String)
+data class RunHeader(val commit: CommitInfo, val embeddingModel: String, val questionsFileName: String)
 
 /** Builds results/actual.md: header, previous summary, current summary, then the per-question details. */
 class MarkdownReport(private val formatter: ReportFormatter) {
@@ -10,6 +10,7 @@ class MarkdownReport(private val formatter: ReportFormatter) {
             appendLine("- Commit : ${commitLabel(header.commit)}")
             appendLine("- Date : ${header.commit.date}")
             appendLine("- Modèle : ${header.embeddingModel}")
+            appendLine("- Questions : ${header.questionsFileName}")
             appendLine("- Commentaires : TODO")
             appendLine()
             appendLine(PREVIOUS_RESULTS_TITLE)

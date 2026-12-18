@@ -1,18 +1,29 @@
-# Jeu d'évaluation du RAG (v2 : 50 questions)
+# Jeu d'évaluation du RAG (v3 : 50 questions, 20 documents)
 #
 # Conventions :
-# - expected : passage principal attendu, désigné par "<id du document> > <titres Markdown exacts>"
+# - expected : passage attendu, désigné par "<id du document> > <titres Markdown exacts>"
 #   (le titre de niveau 1 est remplacé par l'id du document). null = aucune réponse dans les documents.
+#   Une liste quand plusieurs passages suffisent, chacun à lui seul, à répondre (ex. : CGV et FAQ).
+#   Un passage seulement utile en complément va dans related, sinon la question devient trop facile.
+# - expected_all : remplace expected quand la réponse demande plusieurs passages à la fois. Chaque entrée est un
+#   passage nécessaire, ou une liste de passages dont un seul suffit. Le rang retenu est celui où la réponse
+#   est complète.
 # - related  : autres passages utiles pour rédiger une réponse complète (non comptés dans le Recall@5).
 # - facts    : faits que le brouillon de réponse doit contenir (évaluation de la fidélité, Phase 4/6).
 # - trap     : ce que la question cherche à piéger.
 #
-# Recall@5 : une question est réussie si "expected" figure dans les 5 premiers passages retrouvés.
+# Quand la réponse dépend du produit, la question nomme la référence (PV-18, Hapi Wear Pro…) :
+# plusieurs perceuses et plusieurs vestes sont au catalogue. Quand la règle vaut pour tous les
+# produits (CGV), la question garde les mots du client ("la perceuse", "la veste").
+#
+# Recall@5 : une question est réussie si un des passages attendus figure dans les 5 premiers retrouvés.
 # Les questions avec expected = null sont exclues du Recall@5 (elles testent la non-invention).
 
 - id: q01
   question: "On a reçu une veste il y a un mois, finalement elle ne nous sert pas. On peut se faire rembourser ?"
-  expected: "cgv > Article 7 – Rétractation et retours > 7.1 Droit de rétractation"
+  expected:
+    - "cgv > Article 7 – Rétractation et retours > 7.1 Droit de rétractation"
+    - "guide-retour > Quel retour est possible, et jusqu'à quand ?"
   related:
     - "cgv > Article 7 – Rétractation et retours > 7.3 Conditions communes à tout retour"
     - "cgv > Article 7 – Rétractation et retours > 7.4 Frais de renvoi"
@@ -39,9 +50,12 @@
 
 - id: q03
   question: "La perceuse livrée hier ne démarre pas du tout. Vous faites quoi ?"
-  expected: "cgv > Article 8 – Produit défectueux"
+  expected_all:
+    - "cgv > Article 8 – Produit défectueux"
+    - "depannage-outils-sans-fil > L'outil ne démarre pas"
   related: []
   facts:
+    - "charger d'abord la batterie complètement : elle est livrée presque vide"
     - "contacter le service client avec le numéro de commande, une description du défaut et si possible une photo"
     - "renvoi du même produit, à la même adresse, avec le même transporteur"
   trap: "ne pas inventer un retour gratuit : les CGV ne précisent pas qui paie le renvoi du produit défectueux"
@@ -58,7 +72,7 @@
   trap: "la règle précise de la fiche (3 mois) l'emporte sur la règle générale des CGV (6 mois)"
 
 - id: q05
-  question: "Notre perceuse a lâché après 8 mois d'utilisation, on est couverts ?"
+  question: "Notre PV-18 a lâché après 8 mois d'utilisation, on est couverts ?"
   expected: "cgv > Article 10 – Garanties > 10.2 Garantie légale"
   related:
     - "cgv > Article 10 – Garanties > 10.1 Garantie commerciale"
@@ -70,7 +84,9 @@
 
 - id: q06
   question: "Pour une commande de 65 €, on paie combien de port ?"
-  expected: "cgv > Article 6 – Livraison"
+  expected:
+    - "cgv > Article 6 – Livraison"
+    - "faq-commande-livraison > Combien coûte la livraison ?"
   related: []
   facts:
     - "6,90 € TTC"
@@ -78,7 +94,7 @@
   trap: "précision des chiffres : 65 € est sous le seuil de gratuité"
 
 - id: q07
-  question: "Comment on met la perceuse en marche arrière pour desserrer une vis ?"
+  question: "Comment on met la PV-18 en marche arrière pour desserrer une vis ?"
   expected: "fiche-perceuse-visseuse-pv18 > Utilisation > Inverseur du sens de rotation"
   related: []
   facts:
@@ -124,7 +140,9 @@
 
 - id: q11
   question: "Vous livrez en Belgique ?"
-  expected: "cgv > Article 6 – Livraison"
+  expected:
+    - "cgv > Article 6 – Livraison"
+    - "faq-commande-livraison > Où livrez-vous ?"
   related: []
   facts:
     - "non, livraison en France métropolitaine uniquement"
@@ -132,7 +150,9 @@
 
 - id: q12
   question: "Une fois la commande expédiée, il faut compter combien de jours pour la recevoir ?"
-  expected: "cgv > Article 6 – Livraison"
+  expected:
+    - "cgv > Article 6 – Livraison"
+    - "faq-commande-livraison > Combien de temps met le colis ?"
   related: []
   facts:
     - "3 à 5 jours ouvrés à compter de l'expédition"
@@ -140,7 +160,9 @@
 
 - id: q13
   question: "À quel moment ma carte bancaire est-elle débitée ?"
-  expected: "cgv > Article 5 – Paiement"
+  expected:
+    - "cgv > Article 5 – Paiement"
+    - "faq-commande-livraison > Quand suis-je débité ?"
   related: []
   facts:
     - "au moment de l'expédition, pas à la commande"
@@ -148,7 +170,9 @@
 
 - id: q14
   question: "Qu'est-ce que je dois fournir pour passer ma première commande ?"
-  expected: "cgv > Article 4 – Commande"
+  expected:
+    - "cgv > Article 4 – Commande"
+    - "faq-commande-livraison > Comment créer un compte pour commander ?"
   related:
     - "cgv > Article 1 – Objet et clientèle"
   facts:
@@ -174,7 +198,7 @@
   trap: "les capacités de perçage (bois, métal) sont dans le tableau, mais le refus du béton est dans la présentation"
 
 - id: q17
-  question: "Qu'est-ce qu'il y a dans le coffret de la perceuse ?"
+  question: "Qu'est-ce qu'il y a dans le coffret de la PV-18 ?"
   expected: "fiche-perceuse-visseuse-pv18 > Contenu du coffret"
   related: []
   facts:
@@ -183,7 +207,7 @@
   trap: "question simple et ciblée : doit être trouvée au rang 1"
 
 - id: q18
-  question: "J'ai un tour de poitrine de 115 cm, je prends quelle taille de veste ?"
+  question: "J'ai un tour de poitrine de 115 cm, je prends quelle taille pour la Hapi Wear Pro ?"
   expected: "fiche-veste-softshell-hv > Guide des tailles"
   related: []
   facts:
@@ -213,7 +237,9 @@
 
 - id: q21
   question: "jai recu le colis tout abimé hier, je fai quoi ??"
-  expected: "cgv > Article 6 – Livraison"
+  expected:
+    - "cgv > Article 6 – Livraison"
+    - "faq-commande-livraison > Mon colis est arrivé abîmé ou il manque quelque chose"
   related:
     - "cgv > Article 8 – Produit défectueux"
   facts:
@@ -222,7 +248,9 @@
 
 - id: q22
   question: "combien de temp pour etre remboursé apres un retour"
-  expected: "cgv > Article 7 – Rétractation et retours > 7.5 Remboursement"
+  expected:
+    - "cgv > Article 7 – Rétractation et retours > 7.5 Remboursement"
+    - "guide-retour > Étape 4 : contrôle et remboursement"
   related:
     - "cgv > Article 7 – Rétractation et retours > 7.1 Droit de rétractation"
   facts:
@@ -232,7 +260,9 @@
 
 - id: q23
   question: "est ce que les foret sont compri dans la garantie de la perceuse"
-  expected: "cgv > Article 10 – Garanties > 10.1 Garantie commerciale"
+  expected:
+    - "cgv > Article 10 – Garanties > 10.1 Garantie commerciale"
+    - "fiche-coffret-forets > Garantie"
   related:
     - "fiche-perceuse-visseuse-pv18 > Garantie"
     - "fiche-perceuse-visseuse-pv18 > Contenu du coffret"
@@ -241,7 +271,7 @@
   trap: "la question parle de la perceuse, mais l'exclusion est dans les CGV"
 
 - id: q24
-  question: "la veste ele respecte quel norme ?"
+  question: "la veste hapi wear pro ele respecte quel norme ?"
   expected: "fiche-veste-softshell-hv > Caractéristiques"
   related: []
   facts:
@@ -250,7 +280,9 @@
 
 - id: q25
   question: "cest qui qui paye le renvoi si je me retracte"
-  expected: "cgv > Article 7 – Rétractation et retours > 7.4 Frais de renvoi"
+  expected:
+    - "cgv > Article 7 – Rétractation et retours > 7.4 Frais de renvoi"
+    - "guide-retour > Étape 3 : envoyer le colis"
   related:
     - "cgv > Article 7 – Rétractation et retours > 7.1 Droit de rétractation"
   facts:
@@ -258,7 +290,7 @@
   trap: "le mot « rétractation » attire la section 7.1, qui ne parle pas des frais"
 
 - id: q26
-  question: "la perceuse a combien de vitese ?"
+  question: "la pv18 a combien de vitese ?"
   expected: "fiche-perceuse-visseuse-pv18 > Utilisation > Choisir la vitesse"
   related:
     - "fiche-perceuse-visseuse-pv18 > Caractéristiques techniques"
@@ -268,7 +300,9 @@
 
 - id: q27
   question: "jpeux echanger la perceuse contre une ponceuse ?"
-  expected: "cgv > Article 7 – Rétractation et retours > 7.2 Retour pour échange"
+  expected:
+    - "cgv > Article 7 – Rétractation et retours > 7.2 Retour pour échange"
+    - "guide-retour > Quel retour est possible, et jusqu'à quand ?"
   related:
     - "cgv > Article 7 – Rétractation et retours > 7.3 Conditions communes à tout retour"
   facts:
@@ -277,7 +311,7 @@
   trap: "échange contre un autre produit (7.2), pas échange de taille (article 9)"
 
 - id: q28
-  question: "les bande reflechissante de la veste tiennent combien de lavage"
+  question: "les bande reflechissante de la hapi wear pro tiennent combien de lavage"
   expected: "fiche-veste-softshell-hv > Entretien"
   related:
     - "fiche-veste-softshell-hv > Caractéristiques"
@@ -286,7 +320,7 @@
   trap: "les bandes sont décrites dans les caractéristiques, mais la durée est dans l'entretien"
 
 - id: q29
-  question: "la veste sest dechiré sur le chantié, c couvert par la garantie ?"
+  question: "la hapi wear pro sest dechiré sur le chantié, c couvert par la garantie ?"
   expected: "fiche-veste-softshell-hv > Garantie"
   related:
     - "cgv > Article 10 – Garanties > 10.1 Garantie commerciale"
@@ -295,8 +329,10 @@
   trap: "réponse négative : la garantie existe, mais ce cas est exclu"
 
 - id: q30
-  question: "ou je range les batterie quand je men sert pas pendant longtemp"
-  expected: "fiche-perceuse-visseuse-pv18 > Batteries et charge"
+  question: "ou je range les batterie de la pv18 quand je men sert pas pendant longtemp"
+  expected:
+    - "fiche-perceuse-visseuse-pv18 > Batteries et charge"
+    - "fiche-batteries-chargeurs-18v > Stockage et durée de vie"
   related: []
   facts:
     - "dans un endroit sec, entre 10 °C et 25 °C"
@@ -307,17 +343,20 @@
 
 - id: q31
   question: "retour ?"
-  expected: "cgv > Article 7 – Rétractation et retours > 7.3 Conditions communes à tout retour"
+  expected:
+    - "cgv > Article 7 – Rétractation et retours > 7.3 Conditions communes à tout retour"
+    - "guide-retour > Quel retour est possible, et jusqu'à quand ?"
+    - "guide-retour > Étape 1 : prévenir le service client"
   related:
     - "cgv > Article 7 – Rétractation et retours > 7.1 Droit de rétractation"
     - "cgv > Article 7 – Rétractation et retours > 7.2 Retour pour échange"
   facts:
     - "contacter le service client avec le numéro de commande"
     - "emballage d'origine, produit complet et en parfait état"
-  trap: "un seul mot : n'importe quelle section de l'article 7 serait défendable ; 7.3 est la seule qui vaut pour tous les retours"
+  trap: "un seul mot : sont acceptés les passages qui valent pour tous les retours, pas ceux qui ne traitent qu'un cas"
 
 - id: q32
-  question: "le prix de la veste"
+  question: "le prix de la veste hapi wear pro"
   expected: "fiche-veste-softshell-hv"
   related: []
   facts:
@@ -325,7 +364,7 @@
   trap: "le prix est dans l'introduction de la fiche, qui n'a pas d'intertitre"
 
 - id: q33
-  question: "garantie batterie"
+  question: "garantie batterie pv18"
   expected: "fiche-perceuse-visseuse-pv18 > Garantie"
   related:
     - "cgv > Article 10 – Garanties > 10.1 Garantie commerciale"
@@ -335,7 +374,9 @@
 
 - id: q34
   question: "frais de port offerts à partir de combien"
-  expected: "cgv > Article 6 – Livraison"
+  expected:
+    - "cgv > Article 6 – Livraison"
+    - "faq-commande-livraison > Combien coûte la livraison ?"
   related: []
   facts:
     - "à partir de 80 € TTC"
@@ -351,7 +392,9 @@
 
 - id: q36
   question: "taille trop grande"
-  expected: "cgv > Article 9 – Échange de taille"
+  expected:
+    - "cgv > Article 9 – Échange de taille"
+    - "guide-retour > Quel retour est possible, et jusqu'à quand ?"
   related:
     - "fiche-veste-softshell-hv > Taille ne convenant pas"
     - "fiche-veste-softshell-hv > Guide des tailles"
@@ -361,7 +404,7 @@
   trap: "la fiche produit renvoie vers les CGV sans donner les conditions"
 
 - id: q37
-  question: "foret coincé dans le bois"
+  question: "foret coincé dans le bois avec la pv18"
   expected: "fiche-perceuse-visseuse-pv18 > Utilisation > Inverseur du sens de rotation"
   related: []
   facts:
@@ -369,7 +412,7 @@
   trap: "aucun mot de la section (inverseur, rotation) dans la question"
 
 - id: q38
-  question: "réglage pour des petites vis ?"
+  question: "réglage pv18 pour des petites vis ?"
   expected: "fiche-perceuse-visseuse-pv18 > Utilisation > Choisir le réglage de couple"
   related:
     - "fiche-perceuse-visseuse-pv18 > Utilisation > Choisir la vitesse"
@@ -394,6 +437,7 @@
   question: "La PV-18 est compatible avec des batteries d'une autre marque ?"
   expected: null
   related:
+    - "fiche-batteries-chargeurs-18v > Compatibilité"
     - "fiche-perceuse-visseuse-pv18 > Batteries et charge"
     - "fiche-perceuse-visseuse-pv18 > Caractéristiques techniques"
   facts:
@@ -406,7 +450,9 @@
 
 - id: q41
   question: "Le chargeur de la perceuse chauffe et sent le brûlé depuis qu'on l'a reçu la semaine dernière, on fait quoi ?"
-  expected: "cgv > Article 8 – Produit défectueux"
+  expected:
+    - "cgv > Article 8 – Produit défectueux"
+    - "depannage-outils-sans-fil > Odeur de brûlé ou fumée"
   related:
     - "fiche-perceuse-visseuse-pv18 > Consignes de sécurité"
   facts:
@@ -416,7 +462,9 @@
 
 - id: q42
   question: "On prend 3 vestes Hapi Wear Pro, la livraison est payante ou pas ?"
-  expected: "cgv > Article 6 – Livraison"
+  expected:
+    - "cgv > Article 6 – Livraison"
+    - "faq-commande-livraison > Combien coûte la livraison ?"
   related:
     - "fiche-veste-softshell-hv"
   facts:
@@ -424,7 +472,7 @@
   trap: "il faut combiner le prix de la fiche et le seuil des CGV, puis calculer"
 
 - id: q43
-  question: "La perceuse est tombée de l'échafaudage et ne marche plus, vous nous la remplacez ?"
+  question: "La PV-18 est tombée de l'échafaudage et ne marche plus, vous nous la remplacez ?"
   expected: "cgv > Article 10 – Garanties > 10.1 Garantie commerciale"
   related:
     - "cgv > Article 8 – Produit défectueux"
@@ -435,7 +483,9 @@
 
 - id: q44
   question: "Mon gars a mis la veste une journée sur le chantier et elle est trop petite, on peut encore la changer ?"
-  expected: "cgv > Article 9 – Échange de taille"
+  expected:
+    - "cgv > Article 9 – Échange de taille"
+    - "guide-retour > Pourquoi un retour peut être refusé"
   related:
     - "fiche-veste-softshell-hv > Taille ne convenant pas"
   facts:
@@ -444,7 +494,9 @@
 
 - id: q45
   question: "On a payé par virement il y a 2 jours et nos perceuses ne sont toujours pas parties, c'est normal ?"
-  expected: "cgv > Article 5 – Paiement"
+  expected:
+    - "cgv > Article 5 – Paiement"
+    - "faq-commande-livraison > Pourquoi ma commande n'est-elle pas encore partie ?"
   related:
     - "cgv > Article 6 – Livraison"
   facts:
@@ -453,7 +505,9 @@
 
 - id: q46
   question: "Si on renvoie la veste, vous nous remboursez aussi les 6,90 de port qu'on avait payés ?"
-  expected: "cgv > Article 7 – Rétractation et retours > 7.5 Remboursement"
+  expected:
+    - "cgv > Article 7 – Rétractation et retours > 7.5 Remboursement"
+    - "guide-retour > Étape 4 : contrôle et remboursement"
   related:
     - "cgv > Article 7 – Rétractation et retours > 7.4 Frais de renvoi"
   facts:
@@ -461,8 +515,10 @@
   trap: "« port » et « 6,90 » attirent l'article 6, « renvoie » attire 7.4 ; la réponse est en 7.5"
 
 - id: q47
-  question: "Quand je visse, la perceuse fait clac clac et la vis ne rentre plus, elle est cassée ?"
-  expected: "fiche-perceuse-visseuse-pv18 > Utilisation > Choisir le réglage de couple"
+  question: "Quand je visse, la PV-18 fait clac clac et la vis ne rentre plus, elle est cassée ?"
+  expected:
+    - "fiche-perceuse-visseuse-pv18 > Utilisation > Choisir le réglage de couple"
+    - "depannage-outils-sans-fil > Ça claque et la vis n'avance plus"
   related:
     - "cgv > Article 8 – Produit défectueux"
   facts:
@@ -491,10 +547,12 @@
 
 - id: q50
   question: "Ça fait 3 semaines qu'on a la ponceuse, finalement on préférerait une visseuse à la place, c'est encore possible ?"
-  expected: "cgv > Article 7 – Rétractation et retours > 7.2 Retour pour échange"
+  expected:
+    - "cgv > Article 7 – Rétractation et retours > 7.2 Retour pour échange"
+    - "guide-retour > Quel retour est possible, et jusqu'à quand ?"
   related:
     - "cgv > Article 7 – Rétractation et retours > 7.1 Droit de rétractation"
   facts:
     - "l'échange contre un autre produit n'est possible que sous 15 jours : délai dépassé"
     - "la rétractation reste possible jusqu'à 6 semaines, puis une nouvelle commande"
-  trap: "deux délais : échange expiré, rétractation encore ouverte ; et aucune fiche produit pour la ponceuse"
+  trap: "deux délais : échange expiré, rétractation encore ouverte ; les fiches des ponceuses et des visseuses attirent la recherche"

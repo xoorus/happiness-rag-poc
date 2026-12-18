@@ -7,20 +7,50 @@ class ScorerTest {
 
     @Test
     fun `outcome is the rank of the expected key among the results`() {
-        val expectedKey = "cgv > Article 9 – Échange de taille"
+        val needs = listOf(listOf("cgv > Article 9 – Échange de taille"))
         val resultKeys = listOf("fiche-veste > Guide des tailles", "cgv > Article 9 – Échange de taille")
 
-        val outcome = Scorer.outcomeOf(expectedKey, resultKeys)
+        val outcome = Scorer.outcomeOf(needs, resultKeys)
 
         assertEquals(QuestionOutcome.Found(rank = 2), outcome)
     }
 
     @Test
+    fun `outcome is the best rank when several passages answer the question`() {
+        val needs = listOf(listOf("cgv > Article 6 – Livraison", "faq > Combien coûte la livraison ?"))
+        val resultKeys = listOf("cgv > Article 3 – Prix", "faq > Combien coûte la livraison ?", "cgv > Article 6 – Livraison")
+
+        val outcome = Scorer.outcomeOf(needs, resultKeys)
+
+        assertEquals(QuestionOutcome.Found(rank = 2), outcome)
+    }
+
+    @Test
+    fun `outcome is the rank that completes the answer when several passages are needed together`() {
+        val needs = listOf(listOf("pro > Vitesse"), listOf("pro > Couple", "dépannage > Couple"))
+        val resultKeys = listOf("pro > Vitesse", "pro > Garantie", "dépannage > Couple", "pro > Couple")
+
+        val outcome = Scorer.outcomeOf(needs, resultKeys)
+
+        assertEquals(QuestionOutcome.Found(rank = 3), outcome)
+    }
+
+    @Test
+    fun `outcome is not found when one of the needed passages is absent`() {
+        val needs = listOf(listOf("pro > Vitesse"), listOf("pro > Couple"))
+        val resultKeys = listOf("pro > Vitesse", "pro > Garantie")
+
+        val outcome = Scorer.outcomeOf(needs, resultKeys)
+
+        assertEquals(QuestionOutcome.NotFound, outcome)
+    }
+
+    @Test
     fun `outcome is not found when the expected key is absent from the results`() {
-        val expectedKey = "cgv > Article 8 – Produit défectueux"
+        val needs = listOf(listOf("cgv > Article 8 – Produit défectueux"))
         val resultKeys = listOf("fiche-perceuse > Présentation")
 
-        val outcome = Scorer.outcomeOf(expectedKey, resultKeys)
+        val outcome = Scorer.outcomeOf(needs, resultKeys)
 
         assertEquals(QuestionOutcome.NotFound, outcome)
     }

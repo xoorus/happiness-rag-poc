@@ -30,7 +30,7 @@ class Evaluation(
         val (results, latency) = measureTimedValue {
             backendClient.search(question.question, profile, FETCHED_RESULTS)
         }
-        val scored = ScoredQuestion(question, Scorer.outcomeOf(question.expected, results.map { it.key }))
+        val scored = ScoredQuestion(question, Scorer.outcomeOf(question.needs, results.map { it.key }))
         val report = QuestionReport(scored, results.take(RECALL_K), latency)
 
         println()

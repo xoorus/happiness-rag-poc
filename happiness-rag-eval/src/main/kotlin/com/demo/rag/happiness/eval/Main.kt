@@ -6,11 +6,11 @@ import tools.jackson.dataformat.yaml.YAMLMapper
 import tools.jackson.module.kotlin.kotlinModule
 import java.net.http.HttpClient
 import kotlin.io.path.Path
+import kotlin.io.path.name
 import kotlin.system.exitProcess
 
 private val OLLAMA_URL = System.getenv("OLLAMA_URL") ?: "http://localhost:11434"
 private val EMBEDDING_MODEL = System.getenv("EMBEDDING_MODEL") ?: "embeddinggemma:300m"
-private val QUESTIONS_FILE = Path("data/questions.yaml")
 private val RESULTS_DIR = Path("../backend/results")
 private val REPOSITORY_DIR = Path("..")
 
@@ -35,8 +35,8 @@ private fun runEvaluation(options: EvalOptions) {
     val httpClient = HttpClient.newHttpClient()
 
     OllamaCheck(OLLAMA_URL, EMBEDDING_MODEL, httpClient).verify()
-    val questions = QuestionLoader(yamlMapper()).load(QUESTIONS_FILE)
-    val header = RunHeader(GitCommitReader(REPOSITORY_DIR).read(), EMBEDDING_MODEL)
+    val questions = QuestionLoader(yamlMapper()).load(options.questionsFile)
+    val header = RunHeader(GitCommitReader(REPOSITORY_DIR).read(), EMBEDDING_MODEL, options.questionsFile.name)
     val formatter = ReportFormatter(Evaluation.RECALL_K)
 
     val stack = options.externalBackendUrl?.let { ExternalBackend(it) } ?: DockerStack()
@@ -65,7 +65,8 @@ private fun jsonMapper() = JsonMapper.builder()
     .build()
 
 // questions.yaml also holds fields for the generation eval (related, facts, trap) that this eval ignores
-private fun yamlMapper() = YAMLMapper.builder()
+internal fun yamlMapper() = YAMLMapper.builder()
     .addModule(kotlinModule())
     .disable(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES)
+    .enable(DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY)
     .build()

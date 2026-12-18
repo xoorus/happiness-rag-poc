@@ -23,14 +23,18 @@ class ReportFormatter(private val recallK: Int) {
         val header = listOf(
             "${question.id} ${verdictOf(report.scored.outcome)}",
             "   Q : ${question.question}",
-            "   attendu : ${question.expected ?: "aucune réponse dans les documents"}",
+            "   attendu : ${expectedLabel(question) ?: "aucune réponse dans les documents"}",
         )
         val results = report.topResults.mapIndexed { index, result ->
-            val marker = if (result.key == question.expected) "◀" else ""
+            val marker = if (question.needs.orEmpty().flatten().contains(result.key)) "◀" else ""
             "   ${index + 1}. ${formatScore(result.score)}  ${formatDistance(result.distance)}  ${result.key} $marker".trimEnd()
         }
         return header + RESULTS_COLUMNS + results
     }
+
+    /** "a | b": either one is enough. "a + b": both are needed. */
+    private fun expectedLabel(question: EvalQuestion): String? =
+        question.needs?.joinToString(" + ") { it.joinToString(" | ") }
 
     /** One line per profile: every profile answered the same questions, so the lines compare directly. */
     fun summaryBlock(reports: List<ProfileReport>): List<String> {

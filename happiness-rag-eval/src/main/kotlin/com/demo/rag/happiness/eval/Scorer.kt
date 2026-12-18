@@ -5,7 +5,7 @@ sealed interface QuestionOutcome {
     /** Found among the fetched results, at this rank (1 = first). */
     data class Found(val rank: Int) : QuestionOutcome
 
-    /** Not among the fetched results at all: a poor search, or an `expected` key that matches no passage. */
+    /** Not among the fetched results at all: a poor search, or `expected` keys that match no passage. */
     data object NotFound : QuestionOutcome
 
     /** `expected: null`: the documents hold no answer, so the question is excluded from recall. */
@@ -16,10 +16,11 @@ data class Recall(val k: Int, val hits: Int, val total: Int)
 
 object Scorer {
 
-    fun outcomeOf(expectedKey: String?, resultKeys: List<String>): QuestionOutcome {
-        if (expectedKey == null) return QuestionOutcome.NoExpectedAnswer
-        val index = resultKeys.indexOf(expectedKey)
-        return if (index < 0) QuestionOutcome.NotFound else QuestionOutcome.Found(index + 1)
+    /** The rank at which every need is met: one passage per need is enough, whichever comes first. */
+    fun outcomeOf(needs: List<List<String>>?, resultKeys: List<String>): QuestionOutcome {
+        if (needs == null) return QuestionOutcome.NoExpectedAnswer
+        val indexes = needs.map { alternatives -> resultKeys.indexOfFirst { it in alternatives } }
+        return if (indexes.any { it < 0 }) QuestionOutcome.NotFound else QuestionOutcome.Found(indexes.max() + 1)
     }
 
     fun recallAt(k: Int, outcomes: List<QuestionOutcome>): Recall {

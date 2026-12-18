@@ -1,11 +1,21 @@
 package com.demo.rag.happiness.eval
 
+import com.fasterxml.jackson.annotation.JsonProperty
+
 /**
- * One entry of data/questions.yaml. `expected` is null when the documents hold no answer.
+ * One entry of a questions file. A single string is accepted wherever the YAML expects a list.
  * The other YAML fields (related, facts, trap) are for the generation eval and are ignored here.
  */
 data class EvalQuestion(
     val id: String,
     val question: String,
-    val expected: String?,
-)
+    /** Passages that each answer the question on their own. */
+    val expected: List<String>? = null,
+    /** Passages needed together, for a question with several parts. Each entry may list alternatives. */
+    @param:JsonProperty("expected_all")
+    val expectedAll: List<List<String>>? = null,
+) {
+    /** Every need must be met by one of its passages. Null when the documents hold no answer. */
+    val needs: List<List<String>>?
+        get() = expectedAll ?: expected?.let { listOf(it) }
+}
