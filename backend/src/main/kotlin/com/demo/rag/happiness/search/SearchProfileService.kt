@@ -1,4 +1,4 @@
-package com.demo.rag.happiness.profile
+package com.demo.rag.happiness.search
 
 import org.springframework.stereotype.Service
 

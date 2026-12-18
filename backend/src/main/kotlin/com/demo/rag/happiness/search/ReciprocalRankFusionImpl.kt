@@ -1,6 +1,6 @@
-package com.demo.rag.happiness.rrf
+package com.demo.rag.happiness.search
 
-import com.demo.rag.happiness.retrieval.RetrievedChunk
+import com.demo.rag.happiness.vectorstore.RetrievedChunk
 import org.springframework.stereotype.Component
 
 @Component

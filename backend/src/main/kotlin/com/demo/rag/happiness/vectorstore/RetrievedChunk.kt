@@ -1,4 +1,4 @@
-package com.demo.rag.happiness.retrieval
+package com.demo.rag.happiness.vectorstore
 
 data class RetrievedChunk(val id: Long,
                           val documentId: String,

@@ -2,7 +2,6 @@ package com.demo.rag.happiness.vectorstore
 
 import com.demo.rag.happiness.embedding.Embedding
 import com.demo.rag.happiness.ingestion.ChunkedDocument
-import com.demo.rag.happiness.retrieval.RetrievedChunk
 import org.springframework.jdbc.core.simple.JdbcClient
 import org.springframework.stereotype.Repository
 import org.springframework.transaction.annotation.Transactional

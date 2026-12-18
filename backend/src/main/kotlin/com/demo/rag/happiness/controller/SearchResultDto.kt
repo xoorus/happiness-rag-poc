@@ -1,6 +1,6 @@
 package com.demo.rag.happiness.controller
 
-import com.demo.rag.happiness.profile.SearchHit
+import com.demo.rag.happiness.search.SearchHit
 
 data class SearchResultDto(val documentId: String,
                            val headings: List<String>,

@@ -1,8 +1,8 @@
-package com.demo.rag.happiness.rrf
+package com.demo.rag.happiness.search
 
-import com.demo.rag.happiness.retrieval.RetrievedChunk
-import org.junit.jupiter.api.Test
+import com.demo.rag.happiness.vectorstore.RetrievedChunk
 import kotlin.test.assertEquals
+import org.junit.jupiter.api.Test
 
 class ReciprocalRankFusionImplTest {
 

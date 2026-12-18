@@ -1,10 +1,6 @@
-package com.demo.rag.happiness.multiquery
+package com.demo.rag.happiness.search
 
 import com.demo.rag.happiness.llm.LlmClient
-import com.demo.rag.happiness.profile.SearchHit
-import com.demo.rag.happiness.profile.SearchPipeline
-import com.demo.rag.happiness.retrieval.RetrievalService
-import com.demo.rag.happiness.rrf.ReciprocalRankFusion
 import org.slf4j.LoggerFactory
 import org.springframework.stereotype.Service
 

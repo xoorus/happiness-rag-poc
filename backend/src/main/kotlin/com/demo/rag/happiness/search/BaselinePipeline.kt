@@ -1,6 +1,5 @@
-package com.demo.rag.happiness.profile
+package com.demo.rag.happiness.search
 
-import com.demo.rag.happiness.retrieval.RetrievalService
 import org.springframework.stereotype.Component
 
 @Component

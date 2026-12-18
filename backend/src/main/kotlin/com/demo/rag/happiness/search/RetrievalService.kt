@@ -1,6 +1,7 @@
-package com.demo.rag.happiness.retrieval
+package com.demo.rag.happiness.search
 
 import com.demo.rag.happiness.embedding.EmbeddingService
+import com.demo.rag.happiness.vectorstore.RetrievedChunk
 import com.demo.rag.happiness.vectorstore.VectorStoreService
 import org.slf4j.LoggerFactory
 import org.springframework.stereotype.Service

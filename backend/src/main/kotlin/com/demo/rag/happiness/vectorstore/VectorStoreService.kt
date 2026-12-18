@@ -2,7 +2,6 @@ package com.demo.rag.happiness.vectorstore
 
 import com.demo.rag.happiness.embedding.Embedding
 import com.demo.rag.happiness.ingestion.ChunkedDocument
-import com.demo.rag.happiness.retrieval.RetrievedChunk
 
 interface VectorStoreService {
 

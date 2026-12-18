@@ -1,6 +1,6 @@
 package com.demo.rag.happiness.controller
 
-import com.demo.rag.happiness.profile.SearchProfileService
+import com.demo.rag.happiness.search.SearchProfileService
 import jakarta.validation.constraints.Max
 import jakarta.validation.constraints.Min
 import jakarta.validation.constraints.NotBlank
