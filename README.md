@@ -7,6 +7,19 @@ L'objectif premier du projet est **d'apprendre et de maîtriser un pipeline RAG 
 
 > Toutes les données sont fictives. Aucun appel à une API LLM externe : tout tourne en local.
 
+## Où j'en suis
+
+La recherche fonctionne et elle est mesurée sur 50 questions de clients : claires, vagues, avec des fautes ou piégeuses. La génération du brouillon n'est pas encore faite.
+
+| Approche | Bon passage dans le top 5 | MRR | Latence médiane |
+|---|---|---|---|
+| Recherche vectorielle simple | 38/46 (82 %) | 0,764 | 0,02 s |
+| Question reformulée par le LLM + fusion RRF | **42/46 (91 %)** | 0,804 | 1,16 s |
+
+4 des 50 questions n'ont pas de réponse dans les documents, d'où le total sur 46.
+
+Chaque approche a sa fiche avec ce qui a marché et ce qui a raté : [journal des expériences](docs/experiences/README.md).
+
 ## Principe (RAG, en deux mots)
 
 Un LLM ne connaît pas la documentation interne et risque d'inventer -> Hallucination. 
@@ -64,7 +77,7 @@ Choix d'architecture importants :
 | Composant | Technologie                                                |
 |---|------------------------------------------------------------|
 | Backend | Kotlin + Spring Boot                                       |
-| Frontend | A déterminer                                               |
+| Frontend | Angular (pas commencé)                                     |
 | Base de données | PostgreSQL + pgvector                                      |
 | LLM local | Ollama + Qwen3 8B                                          |
 | Embeddings | embeddinggemma via Ollama                                  |
@@ -74,36 +87,71 @@ Choix d'architecture importants :
 
 - **Docker** (Docker Desktop sous Windows, Colima ou Docker Desktop sous macOS). Sous Windows, la virtualisation doit être activée (WSL2).
 - **Ollama** installé sur la machine (pour utiliser le GPU).
-- JDK et Node : voir les sections backend et frontend quand elles existeront.
+- **JDK 21**.
 
 ## Démarrage rapide
 
 ```bash
-# 1. Lancer PostgreSQL + pgvector
-docker compose up -d
-docker compose ps        # le statut doit être "healthy"
+# 1. Télécharger les deux modèles (une seule fois)
+ollama pull embeddinggemma:300m
+ollama pull qwen3:8b
 
-# 2. Vérifier pgvector
-docker compose exec postgres psql -U postgres -d happiness_poc \
-  -c "CREATE EXTENSION IF NOT EXISTS vector;"
+# 2. Lancer PostgreSQL + pgvector
+docker compose up -d      # ou docker-compose, selon l'installation
+
+# 3. Lancer le backend (il crée les tables au démarrage)
+cd backend
+./gradlew bootRun
 ```
+
+Dans un autre terminal :
+
+```bash
+# 4. Indexer les documents
+curl -X POST http://localhost:8080/api/reindex
+
+# 5. Poser une question
+curl -G http://localhost:8080/api/search --data-urlencode "question=La perceuse livrée hier ne démarre pas du tout. Vous faites quoi ?"
+```
+
+Pour choisir l'approche de recherche, ajouter `-d profile=baseline`. La liste est sur `GET /api/search/profiles`.
 
 La base est exposée uniquement sur `127.0.0.1:5433`. Sous PowerShell, écrire chaque commande sur une seule ligne.
 
+## Lancer l'évaluation
+
+Le backend doit tourner. L'éval réindexe les documents, pose les 50 questions à chaque profil et écrit un tableau comparatif dans [`backend/results/actual.md`](backend/results/actual.md). Le rapport précédent part dans `archived/`.
+
+```bash
+cd happiness-rag-eval
+./gradlew run -q --args="--backend-url=http://localhost:8080/api"
+```
+
+## Organisation du dépôt
+
+| Dossier | Contenu |
+|---|---|
+| `backend/` | L'API : ingestion, embeddings, recherche |
+| `happiness-rag-eval/` | L'évaluation, une appli à part qui interroge l'API de l'extérieur, et ses questions |
+| `data/documents/` | Les documents indexés : CGV et fiches produits |
+| `docs/experiences/` | Le journal des approches testées |
+| `docs/adr/` | Les décisions d'architecture |
+| `docs/recap-regles-metier.md` | Le résumé des règles métier, pour écrire les questions d'éval |
+
 ## Avancement
 
-- [x] Phase 1 : PostgreSQL + pgvector dans Docker Compose
-- [x] Phase 1 : Ollama et appel manuel des deux modèles
-- [x] Phase 1 : squelette Kotlin / Spring Boot
-- [ ] Phase 2 : ingestion documentaire (parsing, chunking, embeddings, stockage)
-- [ ] Phase 3 : recherche vectorielle
+- [x] Phase 1 : PostgreSQL + pgvector, Ollama, squelette Kotlin / Spring Boot
+- [x] Phase 2 : ingestion documentaire (découpage, embeddings, stockage)
+- [x] Phase 3 : recherche vectorielle
+- [x] Évaluation de la recherche, avec comparaison des approches
+- [ ] Autres approches de recherche : hybride (vecteurs + mots-clés), reranking, autres modèles d'embedding et découpages
 - [ ] Phase 4 : génération avec le LLM (prompt, historique client, sources)
 - [ ] Phase 5 : interface Angular
-- [ ] Phase 6 : évaluation, comparaison de paramètres et de modèles, métriques de latence
+- [ ] Phase 6 : évaluation des réponses générées
 
-## Mesures
+## Mesures de vitesse du LLM
 
-Mesures manuelles via l'API Ollama (`/api/generate`, `stream = false`), un seul essai par ligne. Prompt : « Un client veut renvoyer un album photo reçu abîmé. Que lui répondre en trois phrases ? ». Les chiffres seront refaits proprement (plusieurs essais, démarrage à chaud) quand le jeu de test existera.
+Mesures manuelles via l'API Ollama (`/api/generate`, `stream = false`), un seul essai par ligne. Prompt : « Un client veut renvoyer un album photo reçu abîmé. Que lui répondre en trois phrases ? ». Les chiffres seront refaits proprement (plusieurs essais, démarrage à chaud).
 
 | Machine                           | Modèle | Thinking | Tokens générés | Vitesse (tokens/s) | Durée totale |
 |-----------------------------------|---|---|---|---|---|
@@ -111,7 +159,7 @@ Mesures manuelles via l'API Ollama (`/api/generate`, `stream = false`), un seul 
 | PC, AMD Radeon RX 7700 XT (12 Go) | qwen3:8b | désactivé | 51 | 66,6 | 0,8 s |
 | Mac M4 Pro (24 Go)                | qwen3:8b | activé | 179 | 22,6 | 8,0 s |
 | Mac M4 Pro (24 Go)                | qwen3:8b | désactivé | 81 | 24,3 | 3,8 s |
-[README.md](README.md)
+
 Constats :
 - La vitesse de génération est la même avec ou sans thinking (environ 65 tokens/s) : le thinking ne ralentit pas le modèle, il lui fait générer environ 6,6 fois plus de tokens, donc la réponse arrive environ 6,5 fois plus tard.
 - Sur Mac M4 Pro (100 % GPU, modèle déjà chargé), la génération est environ 2,8 fois plus lente que sur la RX 7700 XT (environ 23 tokens/s contre 65).
@@ -119,7 +167,7 @@ Constats :
 
 ## Hors périmètre du premier POC
 
-Connexion réelle à Confluence ou à un outil de support, authentification, multi-tenant, reranking, recherche hybride, agents et tool calling, fine-tuning, déploiement cloud.
+Connexion réelle à Confluence ou à un outil de support, authentification, multi-tenant, agents et tool calling, fine-tuning, déploiement cloud.
 
 ## Décisions d'architecture
 
