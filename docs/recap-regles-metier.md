@@ -1,6 +1,6 @@
 # Récapitulatif des règles métier (documents fictifs)
 
-Synthèse des règles contenues dans `data/documents/` : CGV, fiche perceuse-visseuse PV-18, fiche veste softshell haute visibilité. Document de référence pour écrire et vérifier le jeu d'évaluation. **Ne pas l'ingérer dans l'index** : il dupliquerait les règles des documents sources.
+Synthèse des règles contenues dans `data/documents/` : CGV, 14 autres fiches produits en plus de la PV-18 et de la veste Wear Pro, FAQ, guide de retour et dépannage. Document de référence pour écrire et vérifier le jeu d'évaluation. **Ne pas l'ingérer dans l'index** : il dupliquerait les règles des documents sources.
 
 ## Qui peut acheter
 
@@ -93,6 +93,48 @@ Synthèse des règles contenues dans `data/documents/` : CGV, fiche perceuse-vis
   - conforme **25 lavages maximum**, puis à remplacer ;
   - entre deux tailles, prendre la taille au-dessus.
 
+## Garanties qui changent selon le produit
+
+La règle générale est de 6 mois (CGV art. 10.1). La fiche produit l'emporte quand elle dit autre chose.
+
+| Produit | Garantie |
+|---|---|
+| PV-18 et PV-12 | outil 6 mois, batteries 3 mois |
+| PV-18 Pro | **outil 2 ans, batteries 6 mois** |
+| Batteries 18 V vendues seules | 3 mois (chargeurs : 6 mois) |
+| Parka Wear Nord | **1 an**, étanchéité des coutures comprise |
+| Forets | aucune garantie commerciale, même en cas de casse |
+| Tous les autres produits | 6 mois, hors pièces d'usure et consommables |
+
+## Produits à ne pas confondre
+
+| Sujet | À retenir |
+|---|---|
+| Percer du béton | seule la **PP-750** le fait, jusqu'à 13 mm. Ni la PV-12, ni la PV-18, ni la PV-18 Pro |
+| Couple maximal | PV-12 : 30 Nm, PV-18 : 60 Nm, PV-18 Pro : 110 Nm, VC-18 : 180 Nm |
+| Batteries | la gamme 18 V est commune à la PV-18, la PV-18 Pro, la VC-18 et la PD-18. La PV-12 ne prend que du 12 V |
+| Claquement | PV-18 : bague de couple à monter. VC-18 : bruit normal du mécanisme à chocs |
+| Ponceuses | PE-125 pour les grandes surfaces, PD-18 pour les angles et les barreaux |
+| Haute visibilité | Wear Pro : classe 2, 25 lavages. Wear Nord : classe 3, 15 lavages. Wear Basic : aucune |
+| Lavage | Wear Pro et gants : 40 °C. Wear Basic et parka : 30 °C. Pantalon : 60 °C |
+
+## Cas où l'échange n'est plus possible
+
+- Pantalon dont l'ourlet a été décousu (fiche pantalon).
+- Veste Basic brodée ou marquée (fiche veste Basic).
+- Chaussures dont la semelle est marquée : elles comptent comme portées (fiche chaussures, CGV art. 9).
+
+## Règles ajoutées par la FAQ, le guide de retour et le dépannage
+
+Elles ne sont pas dans les CGV :
+- Commande par carte : préparation en 1 à 2 jours ouvrés (FAQ).
+- Commande modifiable ou annulable **tant que le colis n'est pas parti** (FAQ).
+- Absent à la livraison : un second passage le jour ouvré suivant, puis **7 jours** en point relais (FAQ).
+- Retour : un **numéro de retour** est donné par le service client et s'écrit sur le carton (guide de retour).
+- Un colis perdu pendant le retour est **à la charge de l'acheteur** (guide de retour).
+- Une batterie gonflée, percée ou qui a chauffé **ne s'envoie jamais** (guide de retour).
+- Un outil qui ne démarre pas : charger d'abord la batterie, livrée presque vide (dépannage).
+
 ## Les délais à ne pas confondre
 
 | Délai | Règle |
@@ -100,8 +142,10 @@ Synthèse des règles contenues dans `data/documents/` : CGV, fiche perceuse-vis
 | 3 jours | Signaler une anomalie à la livraison |
 | 3 à 5 jours ouvrés | Délai de livraison |
 | 14 jours | Remboursement après réception du retour |
+| 7 jours | Garde du colis en point relais après une absence |
 | 15 jours | Échange (autre produit ou autre taille) |
 | 6 semaines | Rétractation avec remboursement |
-| 3 mois | Garantie des batteries de la PV-18 |
+| 3 mois | Garantie des batteries de la PV-18, de la PV-12 et des batteries vendues seules |
 | 6 mois | Garantie commerciale (depuis la livraison) |
-| 2 ans | Garantie légale (depuis la découverte du défaut) |
+| 1 an | Garantie de la parka |
+| 2 ans | Garantie légale (depuis la découverte du défaut) **ou** garantie commerciale de la PV-18 Pro (depuis la livraison) |
