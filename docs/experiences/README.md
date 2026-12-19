@@ -50,7 +50,7 @@ Sur les questions de réglage, la reformulation + RRF gagne de 2 questions. Sur 
 
 Je ne peux donc pas dire que la reformulation améliore ma recherche. Sans le jeu de côté, j'aurais conclu l'inverse.
 
-Même leçon avec l'hybride, mais à l'envers. Sur les questions de réglage, il perd 4 questions. Sur les questions nouvelles, il fait jeu égal avec la recherche simple, avec le meilleur MRR des trois (0,824). Au total, il fait 79/92 : moins bien, mais loin de l'échec que montrait le premier jeu tout seul.
+Même leçon avec l'hybride, mais à l'envers. Sur les questions de réglage, il perd 4 questions. Sur les questions nouvelles, il fait jeu égal avec la recherche simple, avec le meilleur MRR des trois (0,824). Au total, il fait 79/92 : moins bien, mais loin de l'échec que montrait le premier jeu tout seul. Je ne sais pas expliquer cet écart entre les deux jeux : [ma première explication n'a pas tenu](02-hybride-rrf.md#pourquoi-cet-écart--je-ne-sais-pas).
 
 À ne pas surinterpréter :
 - 2 questions d'écart sur 46, ça peut être de la chance, dans un sens comme dans l'autre.

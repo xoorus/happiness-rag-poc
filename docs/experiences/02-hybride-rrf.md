@@ -121,12 +121,22 @@ Les clients écrivent "pv18", les fiches "PV-18". Pour PostgreSQL, ce sont deux 
 
 Les deux jeux ne racontent pas la même histoire. Sur les questions nouvelles, l'hybride trouve autant de réponses que la recherche simple, et il les classe plus haut.
 
-Mon explication, pas encore prouvée : le jeu de côté porte surtout sur les fiches produits, où les mots exacts aident. Le jeu de réglage tourne beaucoup autour des CGV, où le nom du produit embrouille la recherche par mots.
+### Pourquoi cet écart ? Je ne sais pas
+J'avais une explication toute trouvée : le jeu de côté porte surtout sur les fiches produits, donc les mots exacts y aident plus. Je l'ai vérifiée en séparant les questions de réglage selon l'endroit où se trouve la réponse :
+
+| Réponse attendue dans | Recherche simple | Reformulation + RRF | Hybride + RRF |
+|---|---|---|---|
+| les règles (CGV, FAQ, guides) | 21/28 | **23/28** | 19/28 |
+| les fiches produits | **16/16** | **16/16** | 14/16 |
+
+(Les 2 questions qui manquent acceptent une réponse dans les deux, et tout le monde les réussit.)
+
+L'explication ne tient pas : l'hybride est derrière la recherche simple dans les deux cas, même sur les fiches produits. Son bon score sur le jeu de côté est peut-être de la chance, ou vient d'autre chose. Je ne peux pas aller voir quelles questions font la différence : regarder le détail du jeu de côté, ce serait commencer à régler pour lui.
 
 ## Ce que j'en retiens
 - Ajouter une recherche n'améliore pas forcément le résultat. Un deuxième avis peut faire perdre le bon.
 - Les deux recherches doivent lire la même chose. L'oubli du titre m'a coûté 2 questions, et aucun test ne l'a vu : seule l'éval l'a montré.
-- Le type de question compte autant que l'approche.
+- Une explication qui sonne bien n'est pas une preuve. La mienne n'a pas survécu à un simple tri des questions.
 
 ## La suite
 Donner moins de poids à la recherche par mots dans le RRF, pour garder son aide sans qu'elle fasse perdre les bonnes réponses. Ce sera un profil à part, pour pouvoir comparer avec celui-ci.

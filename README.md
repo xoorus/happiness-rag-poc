@@ -21,7 +21,7 @@ Bon passage dans le top 5 :
 
 La reformulation semblait gagner sur les questions qui ont servi à la régler. Sur des questions nouvelles, l'avantage disparaît : au total, la recherche simple et la reformulation font 83/92, mais l'une est environ 40 fois plus lente.
 
-L'hybride fait l'inverse : il perd sur les questions de réglage (surtout des règles des CGV), mais il égale la recherche simple sur les questions nouvelles (surtout des fiches produits), en classant la bonne réponse plus haut.
+L'hybride fait l'inverse : il perd sur les questions de réglage, mais il égale la recherche simple sur les questions nouvelles, en classant la bonne réponse plus haut. Je ne sais pas encore pourquoi.
 
 Chaque jeu contient 50 questions, dont 4 sans réponse dans les documents, d'où les totaux sur 46.
 
