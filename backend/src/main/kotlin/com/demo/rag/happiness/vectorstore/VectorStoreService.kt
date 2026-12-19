@@ -5,11 +5,8 @@ import com.demo.rag.happiness.ingestion.ChunkedDocument
 
 interface VectorStoreService {
 
-    /**
-     * Enregistre les passages d'un document et leurs vecteurs, en remplaçant la version précédente du document.
-     * `embeddings[i]` est le vecteur de `chunkedDocument.chunks[i]`.
-     */
+    // embeddings[i] is the chunks[i] 's vector
     fun save(documentId: String, chunkedDocument: ChunkedDocument, embeddings: List<Embedding>)
-
     fun search(embedding: Embedding, limit: Long) : List<RetrievedChunk>
+    fun searchByWords(question: String, limit: Long): List<RetrievedChunk>
 }

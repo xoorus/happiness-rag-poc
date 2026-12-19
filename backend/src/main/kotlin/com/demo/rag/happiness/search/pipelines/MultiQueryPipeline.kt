@@ -1,12 +1,16 @@
-package com.demo.rag.happiness.search
+package com.demo.rag.happiness.search.pipelines
 
 import com.demo.rag.happiness.llm.LlmClient
+import com.demo.rag.happiness.search.rrf.ReciprocalRankFusion
+import com.demo.rag.happiness.search.retrieval.VectorRetrievalService
+import com.demo.rag.happiness.search.SearchHit
+import com.demo.rag.happiness.search.SearchPipeline
 import org.slf4j.LoggerFactory
 import org.springframework.stereotype.Service
 
 @Service
-class MultiQueryService(
-    private val retrievalService: RetrievalService,
+class MultiQueryPipeline(
+    private val vectorRetrievalService: VectorRetrievalService,
     private val llmClient: LlmClient,
     private val reciprocalRankFusion: ReciprocalRankFusion,
 ) : SearchPipeline {
@@ -29,11 +33,11 @@ class MultiQueryService(
     """.trimIndent()
 
     override fun search(question: String, limit: Long): List<SearchHit> {
-        val rawQuestionResults = retrievalService.search(question, CANDIDATES_PER_QUERY)
+        val rawQuestionResults = vectorRetrievalService.search(question, CANDIDATES_PER_QUERY)
 
         val refinedQuestion = rewriteQuestion(question)
         log.info("Refined question: {}", refinedQuestion)
-        val refinedQuestionResults = retrievalService.search(refinedQuestion, CANDIDATES_PER_QUERY)
+        val refinedQuestionResults = vectorRetrievalService.search(refinedQuestion, CANDIDATES_PER_QUERY)
 
         val fused = reciprocalRankFusion.merge(listOf(rawQuestionResults, refinedQuestionResults), limit)
         log.debug("Fused results: {}", fused.map { "%.4f %s".format(it.score, it.chunk.documentId) })

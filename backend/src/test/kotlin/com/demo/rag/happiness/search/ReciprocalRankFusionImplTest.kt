@@ -1,5 +1,6 @@
 package com.demo.rag.happiness.search
 
+import com.demo.rag.happiness.search.rrf.ReciprocalRankFusionImpl
 import com.demo.rag.happiness.vectorstore.RetrievedChunk
 import kotlin.test.assertEquals
 import org.junit.jupiter.api.Test

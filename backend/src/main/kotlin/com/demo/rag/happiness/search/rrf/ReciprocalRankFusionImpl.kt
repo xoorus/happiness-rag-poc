@@ -1,4 +1,4 @@
-package com.demo.rag.happiness.search
+package com.demo.rag.happiness.search.rrf
 
 import com.demo.rag.happiness.vectorstore.RetrievedChunk
 import org.springframework.stereotype.Component
@@ -14,7 +14,7 @@ class ReciprocalRankFusionImpl : ReciprocalRankFusion {
             results.forEachIndexed { index, chunk ->
                 val rank = index + 1
                 scores.merge(chunk.id, 1.0 / (RANK_CONSTANT + rank), Double::plus)
-                closestChunks.merge(chunk.id, chunk) { kept, other -> if (other.distance < kept.distance) other else kept }
+                closestChunks.merge(chunk.id, chunk) { kept, other -> if (other.distance != null && (kept.distance == null || other.distance < kept.distance)) other else kept }
             }
         }
 

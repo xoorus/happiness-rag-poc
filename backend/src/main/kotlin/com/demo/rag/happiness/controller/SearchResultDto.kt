@@ -5,7 +5,7 @@ import com.demo.rag.happiness.search.SearchHit
 data class SearchResultDto(val documentId: String,
                            val headings: List<String>,
                            val content: String,
-                           val distance: Double,
+                           val distance: Double?,
                            val score: Double?) {
     companion object {
         fun from(hit: SearchHit): SearchResultDto {

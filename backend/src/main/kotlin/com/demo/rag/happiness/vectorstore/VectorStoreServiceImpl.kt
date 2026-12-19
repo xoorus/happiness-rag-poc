@@ -28,7 +28,11 @@ class VectorStoreServiceImpl(
     }
 
     override fun search(embedding: Embedding, limit: Long): List<RetrievedChunk> {
-        return jdbcClient.sql("SELECT id, document_id, headings, content, embedding <=> ?::vector AS distance FROM chunks ORDER BY distance LIMIT ?").params(embedding.values, limit).query { row, _ ->
+        return jdbcClient.sql("""
+            SELECT id, document_id, headings, content, embedding <=> ?::vector AS distance 
+            FROM chunks 
+            ORDER BY distance 
+            LIMIT ?""".trimIndent()).params(embedding.values, limit).query { row, _ ->
             RetrievedChunk(
                 id = row.getLong("id"),
                 documentId = row.getString("document_id"),
@@ -38,4 +42,23 @@ class VectorStoreServiceImpl(
             )
         }.list()
     }
+
+    override fun searchByWords(
+        question: String,
+        limit: Long
+    ): List<RetrievedChunk> {
+        return jdbcClient.sql("""
+                SELECT id, document_id, headings, content
+                FROM chunks, (SELECT replace(plainto_tsquery('french', ?)::text, '&', '|')::tsquery AS query) q
+                WHERE to_tsvector('french', content) @@ query
+                ORDER BY ts_rank(to_tsvector('french', content), query) DESC
+                LIMIT ?""".trimIndent()).params(question, limit).query { row, _ ->
+            RetrievedChunk(
+                id = row.getLong("id"),
+                documentId = row.getString("document_id"),
+                headings = (row.getArray("headings").array as Array<String>).toList(),
+                content = row.getString("content"),
+                distance = null,
+            )
+        }.list()    }
 }

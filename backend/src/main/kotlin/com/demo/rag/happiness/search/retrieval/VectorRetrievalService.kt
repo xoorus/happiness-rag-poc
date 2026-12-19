@@ -1,13 +1,12 @@
-package com.demo.rag.happiness.search
+package com.demo.rag.happiness.search.retrieval
 
 import com.demo.rag.happiness.embedding.EmbeddingService
 import com.demo.rag.happiness.vectorstore.RetrievedChunk
 import com.demo.rag.happiness.vectorstore.VectorStoreService
-import org.slf4j.LoggerFactory
 import org.springframework.stereotype.Service
 
 @Service
-class RetrievalService(
+class VectorRetrievalService(
     private val embeddingService: EmbeddingService,
     private val vectorStoreService: VectorStoreService
 ) {

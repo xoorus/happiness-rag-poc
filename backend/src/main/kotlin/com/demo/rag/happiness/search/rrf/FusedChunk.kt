@@ -1,4 +1,4 @@
-package com.demo.rag.happiness.search
+package com.demo.rag.happiness.search.rrf
 
 import com.demo.rag.happiness.vectorstore.RetrievedChunk
 
