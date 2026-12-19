@@ -1,5 +1,6 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.backend
 
+import com.demo.rag.happiness.eval.PrerequisiteException
 import java.io.IOException
 import java.net.URI
 import java.net.http.HttpClient

@@ -1,5 +1,7 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.search
 
+import com.demo.rag.happiness.eval.backend.BackendClient
+import com.demo.rag.happiness.eval.question.EvalQuestion
 import kotlin.time.measureTimedValue
 
 class Evaluation(

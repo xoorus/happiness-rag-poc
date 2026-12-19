@@ -1,4 +1,4 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.search
 
 import kotlin.test.Test
 import kotlin.test.assertEquals

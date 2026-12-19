@@ -1,4 +1,6 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.draft
+
+import com.demo.rag.happiness.eval.question.EvalQuestion
 
 /** One yes/no check that code can do on a draft, without judging what the email says. */
 enum class DraftRule(val label: String) {

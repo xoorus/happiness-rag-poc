@@ -1,4 +1,4 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.backend
 
 /** What the evaluation runs against. Two modes: a fresh Docker stack, or a backend already running. */
 interface BackendStack {

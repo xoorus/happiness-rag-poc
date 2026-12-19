@@ -1,4 +1,4 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.search
 
 /**
  * The eval's own copy of one item returned by GET /search.

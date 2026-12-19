@@ -1,4 +1,4 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.question
 
 import com.fasterxml.jackson.annotation.JsonProperty
 

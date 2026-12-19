@@ -1,5 +1,6 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.search
 
+import com.demo.rag.happiness.eval.question.EvalQuestion
 import java.util.Locale
 import kotlin.time.Duration
 import kotlin.time.DurationUnit

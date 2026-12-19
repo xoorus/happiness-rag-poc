@@ -1,6 +1,7 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.search
 
-data class RunHeader(val commit: CommitInfo, val embeddingModel: String, val questionsFileName: String)
+import com.demo.rag.happiness.eval.report.CommitInfo
+import com.demo.rag.happiness.eval.report.RunHeader
 
 /** Builds results/actual.md: header, previous summary, current summary, then the per-question details. */
 class MarkdownReport(private val formatter: ReportFormatter) {

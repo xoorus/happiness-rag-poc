@@ -1,4 +1,4 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.draft
 
 /** The eval's own copy of the response of POST /drafts. */
 data class DraftResult(val email: String, val sources: List<Source>) {

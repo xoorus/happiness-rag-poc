@@ -1,5 +1,6 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.search
 
+import com.demo.rag.happiness.eval.question.EvalQuestion
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.time.Duration.Companion.milliseconds

@@ -1,7 +1,8 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.backend
 
-import tools.jackson.databind.ObjectMapper
-import tools.jackson.module.kotlin.readValue
+import com.demo.rag.happiness.eval.BackendCallException
+import com.demo.rag.happiness.eval.draft.DraftResult
+import com.demo.rag.happiness.eval.search.SearchResult
 import java.io.IOException
 import java.net.URI
 import java.net.URLEncoder
@@ -10,6 +11,8 @@ import java.net.http.HttpRequest
 import java.net.http.HttpResponse
 import java.nio.charset.StandardCharsets
 import java.time.Duration
+import tools.jackson.databind.ObjectMapper
+import tools.jackson.module.kotlin.readValue
 
 /** Calls the backend HTTP API, like any other client would. */
 class BackendClient(

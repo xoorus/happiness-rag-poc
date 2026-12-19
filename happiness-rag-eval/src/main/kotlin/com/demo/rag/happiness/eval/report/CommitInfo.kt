@@ -1,5 +1,6 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.report
 
+import com.demo.rag.happiness.eval.PrerequisiteException
 import java.nio.file.Path
 import java.util.concurrent.TimeUnit
 
@@ -32,3 +33,5 @@ class GitCommitReader(private val repositoryDir: Path) {
         return output.trim()
     }
 }
+
+data class RunHeader(val commit: CommitInfo, val embeddingModel: String, val questionsFileName: String)

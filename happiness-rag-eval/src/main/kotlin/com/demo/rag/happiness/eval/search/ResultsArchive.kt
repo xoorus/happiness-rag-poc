@@ -1,4 +1,4 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.search
 
 import java.nio.file.Path
 import java.time.ZoneId

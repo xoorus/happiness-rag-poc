@@ -1,4 +1,4 @@
-package com.demo.rag.happiness.eval
+package com.demo.rag.happiness.eval.search
 
 /** Where the expected passage landed for one question. */
 sealed interface QuestionOutcome {

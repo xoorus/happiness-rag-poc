@@ -1,13 +1,26 @@
 package com.demo.rag.happiness.eval
 
-import tools.jackson.databind.DeserializationFeature
-import tools.jackson.databind.json.JsonMapper
-import tools.jackson.dataformat.yaml.YAMLMapper
-import tools.jackson.module.kotlin.kotlinModule
+import com.demo.rag.happiness.eval.backend.BackendClient
+import com.demo.rag.happiness.eval.backend.DockerStack
+import com.demo.rag.happiness.eval.backend.ExternalBackend
+import com.demo.rag.happiness.eval.backend.OllamaCheck
+import com.demo.rag.happiness.eval.draft.DraftEvaluation
+import com.demo.rag.happiness.eval.question.QuestionLoader
+import com.demo.rag.happiness.eval.report.GitCommitReader
+import com.demo.rag.happiness.eval.report.RunHeader
+import com.demo.rag.happiness.eval.search.Evaluation
+import com.demo.rag.happiness.eval.search.MarkdownReport
+import com.demo.rag.happiness.eval.search.ProfileReport
+import com.demo.rag.happiness.eval.search.ReportFormatter
+import com.demo.rag.happiness.eval.search.ResultsArchive
 import java.net.http.HttpClient
 import kotlin.io.path.Path
 import kotlin.io.path.name
 import kotlin.system.exitProcess
+import tools.jackson.databind.DeserializationFeature
+import tools.jackson.databind.json.JsonMapper
+import tools.jackson.dataformat.yaml.YAMLMapper
+import tools.jackson.module.kotlin.kotlinModule
 
 private val OLLAMA_URL = System.getenv("OLLAMA_URL") ?: "http://localhost:11434"
 private val EMBEDDING_MODEL = System.getenv("EMBEDDING_MODEL") ?: "embeddinggemma:300m"
