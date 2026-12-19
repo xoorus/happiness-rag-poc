@@ -2,7 +2,7 @@
 
 **En bref** : sur 46 questions, la bonne réponse est dans le top 5 pour 42 au lieu de 38. Ça coûte environ 1,1 s de plus par recherche.
 
-> Tous les chiffres de cette fiche sont mesurés sur la première base : 3 documents, 35 passages. Sur la base actuelle (20 documents), l'écart se réduit à 41 contre 39 : voir le [journal](README.md#pourquoi-jai-agrandi-la-base-de-documents).
+> Tous les chiffres de cette fiche sont mesurés sur la première base : 3 documents, 35 passages. Sur la base actuelle (20 documents), l'écart se réduit à 41 contre 39, et il s'inverse sur des questions jamais utilisées pour régler (42 contre 44) : voir le [journal](README.md#pourquoi-jai-agrandi-la-base-de-documents).
 
 ## Approche
 Faire deux recherches dans la DB vectorielle :

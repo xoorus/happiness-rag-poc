@@ -9,14 +9,18 @@ L'objectif premier du projet est **d'apprendre et de maîtriser un pipeline RAG 
 
 ## Où j'en suis
 
-La recherche fonctionne et elle est mesurée sur 20 documents (184 passages) et 50 questions de clients : claires, vagues, avec des fautes ou piégeuses. La génération du brouillon n'est pas encore faite.
+La recherche fonctionne et elle est mesurée sur 20 documents (184 passages) et 100 questions de clients : claires, vagues, avec des fautes ou piégeuses. La génération du brouillon n'est pas encore faite.
 
-| Approche | Bon passage dans le top 5 | MRR | Latence médiane |
+Bon passage dans le top 5 :
+
+| Approche | Questions de réglage | Questions gardées de côté | Latence médiane |
 |---|---|---|---|
-| Recherche vectorielle simple | 39/46 (84 %) | 0,734 | 0,02 s |
-| Question reformulée par le LLM + fusion RRF | **41/46 (89 %)** | 0,751 | 1,00 s |
+| Recherche vectorielle simple | 39/46 (84 %) | **44/46 (95 %)** | environ 0,03 s |
+| Question reformulée par le LLM + fusion RRF | **41/46 (89 %)** | 42/46 (91 %) | 1 à 1,4 s |
 
-4 des 50 questions n'ont pas de réponse dans les documents, d'où le total sur 46. Ce sont les questions qui servent à régler : 50 autres sont gardées de côté pour le score final.
+La reformulation semblait gagner sur les questions qui ont servi à la régler. Sur des questions nouvelles, l'avantage disparaît : au total, les deux approches font 83/92, mais l'une est environ 40 fois plus lente.
+
+Chaque jeu contient 50 questions, dont 4 sans réponse dans les documents, d'où les totaux sur 46.
 
 Chaque approche a sa fiche avec ce qui a marché et ce qui a raté : [journal des expériences](docs/experiences/README.md).
 
@@ -129,7 +133,7 @@ cd happiness-rag-eval
 
 Il y a deux jeux de questions :
 - `data/questions.yaml` sert à régler (prompts, paramètres). C'est celui par défaut.
-- `data/questions-test.yaml` est gardé de côté et ne sert qu'au score final. On ne corrige jamais rien pour lui. Pour le lancer, ajouter `--questions=data/questions-test.yaml` dans `--args`.
+- `data/questions-test.yaml` est gardé de côté et ne sert qu'au score final. On ne corrige jamais rien pour lui. Pour le lancer, ajouter `--questions=data/questions-test.yaml --totals-only` dans `--args` : seuls les totaux s'affichent, sans dire quelles questions ont raté.
 
 ## Organisation du dépôt
 

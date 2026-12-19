@@ -46,6 +46,22 @@ class ReportFormatterTest {
         )
     }
 
+    @Test
+    fun `totals never name a question`() {
+        val baseline = ProfileReport("baseline", listOf(report("q01", QuestionOutcome.NotFound, latencyMs = 40)))
+
+        val totals = formatter.totalsBlock(listOf(baseline))
+
+        assertEquals(
+            listOf(
+                "══════════ Résultats ══════════",
+                "profil    Recall@5       MRR    latence médiane",
+                "baseline  0/1 (0 %)      0.000  0.04 s",
+            ),
+            totals,
+        )
+    }
+
     private fun report(id: String, outcome: QuestionOutcome, latencyMs: Int) = QuestionReport(
         ScoredQuestion(EvalQuestion(id, "question $id", expected = null), outcome),
         topResults = emptyList(),

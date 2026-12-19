@@ -6,6 +6,7 @@ class Evaluation(
     private val backendClient: BackendClient,
     private val questions: List<EvalQuestion>,
     private val formatter: ReportFormatter,
+    private val totalsOnly: Boolean,
 ) {
 
     fun run(): List<ProfileReport> {
@@ -15,7 +16,8 @@ class Evaluation(
         val reports = backendClient.profiles().map { evaluateProfile(it) }
 
         println()
-        formatter.summaryBlock(reports).forEach(::println)
+        val summary = if (totalsOnly) formatter.totalsBlock(reports) else formatter.summaryBlock(reports)
+        summary.forEach(::println)
         return reports
     }
 
@@ -33,8 +35,10 @@ class Evaluation(
         val scored = ScoredQuestion(question, Scorer.outcomeOf(question.needs, results.map { it.key }))
         val report = QuestionReport(scored, results.take(RECALL_K), latency)
 
-        println()
-        formatter.questionBlock(report).forEach(::println)
+        if (!totalsOnly) {
+            println()
+            formatter.questionBlock(report).forEach(::println)
+        }
         return report
     }
 

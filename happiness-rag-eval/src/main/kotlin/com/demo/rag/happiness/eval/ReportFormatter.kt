@@ -36,19 +36,27 @@ class ReportFormatter(private val recallK: Int) {
     private fun expectedLabel(question: EvalQuestion): String? =
         question.needs?.joinToString(" + ") { it.joinToString(" | ") }
 
-    /** One line per profile: every profile answered the same questions, so the lines compare directly. */
+    /** The totals, then which questions failed. */
     fun summaryBlock(reports: List<ProfileReport>): List<String> {
-        val nameWidth = reports.maxOf { it.profile.length } + 2
+        val nameWidth = nameWidthOf(reports)
         val excluded = reports.first().questions.filter { it.scored.outcome == QuestionOutcome.NoExpectedAnswer }
-        return listOf("══════════ Résultats ══════════") +
-            comparisonLine("profil".padEnd(nameWidth), "Recall@$recallK", "MRR", "latence médiane") +
-            reports.map { scoreLine(it, nameWidth) } +
+        return totalsBlock(reports) +
             "" +
             "Ratées (hors top $recallK)" +
             reports.map { it.profile.padEnd(nameWidth) + idsOf(it.questions.filter(::isMissed)) } +
             "" +
             "Exclues (pas de réponse attendue) : ${idsOf(excluded)}"
     }
+
+    /** One line per profile: every profile answered the same questions, so the lines compare directly. */
+    fun totalsBlock(reports: List<ProfileReport>): List<String> {
+        val nameWidth = nameWidthOf(reports)
+        return listOf("══════════ Résultats ══════════") +
+            comparisonLine("profil".padEnd(nameWidth), "Recall@$recallK", "MRR", "latence médiane") +
+            reports.map { scoreLine(it, nameWidth) }
+    }
+
+    private fun nameWidthOf(reports: List<ProfileReport>): Int = reports.maxOf { it.profile.length } + 2
 
     private fun scoreLine(report: ProfileReport, nameWidth: Int): String {
         val outcomes = report.questions.map { it.scored.outcome }

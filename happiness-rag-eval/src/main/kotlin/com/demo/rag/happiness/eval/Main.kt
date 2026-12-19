@@ -42,12 +42,16 @@ private fun runEvaluation(options: EvalOptions) {
     val stack = options.externalBackendUrl?.let { ExternalBackend(it) } ?: DockerStack()
     val reports = try {
         val backendClient = BackendClient(stack.start(), httpClient, jsonMapper())
-        Evaluation(backendClient, questions, formatter).run()
+        Evaluation(backendClient, questions, formatter, options.totalsOnly).run()
     } finally {
         stack.stop()
     }
 
-    writeResults(header, reports, formatter)
+    if (options.totalsOnly) {
+        println("▶ Totaux seulement : aucun rapport écrit")
+    } else {
+        writeResults(header, reports, formatter)
+    }
 }
 
 private fun writeResults(header: RunHeader, reports: List<ProfileReport>, formatter: ReportFormatter) {
