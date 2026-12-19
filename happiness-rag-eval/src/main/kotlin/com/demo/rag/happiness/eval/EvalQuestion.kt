@@ -4,7 +4,7 @@ import com.fasterxml.jackson.annotation.JsonProperty
 
 /**
  * One entry of a questions file. A single string is accepted wherever the YAML expects a list.
- * The other YAML fields (related, facts, trap) are for the generation eval and are ignored here.
+ * `facts` and `trap` describe what a draft should say; the other YAML field (related) is ignored.
  */
 data class EvalQuestion(
     val id: String,
@@ -14,6 +14,8 @@ data class EvalQuestion(
     /** Passages needed together, for a question with several parts. Each entry may list alternatives. */
     @param:JsonProperty("expected_all")
     val expectedAll: List<List<String>>? = null,
+    val facts: List<String> = emptyList(),
+    val trap: String? = null,
 ) {
     /** Every need must be met by one of its passages. Null when the documents hold no answer. */
     val needs: List<List<String>>?

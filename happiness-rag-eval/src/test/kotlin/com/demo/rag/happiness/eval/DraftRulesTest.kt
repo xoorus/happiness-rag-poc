@@ -1,0 +1,62 @@
+package com.demo.rag.happiness.eval
+
+import kotlin.test.Test
+import kotlin.test.assertEquals
+
+class DraftRulesTest {
+
+    private val delivery = DraftResult.Source(1, "cgv", listOf("Livraison"), cited = true)
+    private val returns = DraftResult.Source(2, "cgv", listOf("Retours"), cited = false)
+    private val question = EvalQuestion("q01", "Question", expected = listOf("cgv > Livraison"))
+
+    private fun email(body: String) =
+        "Objet : Test\n\nBonjour,\n\n$body\n\nCordialement,\nLe service client Atelier Happiness"
+
+    @Test
+    fun `a correct draft passes every rule`() {
+        val checks = DraftRules.check(question, DraftResult(email("Sous 5 jours [1]."), listOf(delivery, returns)))
+
+        assertEquals(
+            mapOf(
+                DraftRule.FORMAT to true,
+                DraftRule.PASSAGE_GIVEN to true,
+                DraftRule.PASSAGE_CITED to true,
+                DraftRule.VALID_CITATIONS to true,
+            ),
+            checks,
+        )
+    }
+
+    @Test
+    fun `the right passage given but not cited is told apart`() {
+        val draft = DraftResult(email("Voir [2]."), listOf(delivery.copy(cited = false), returns.copy(cited = true)))
+
+        val checks = DraftRules.check(question, draft)
+
+        assertEquals(true, checks[DraftRule.PASSAGE_GIVEN])
+        assertEquals(false, checks[DraftRule.PASSAGE_CITED])
+    }
+
+    @Test
+    fun `a citation of a passage that was never given is invalid`() {
+        val checks = DraftRules.check(question, DraftResult(email("Sous 5 jours [1][7]."), listOf(delivery)))
+
+        assertEquals(false, checks[DraftRule.VALID_CITATIONS])
+    }
+
+    @Test
+    fun `a missing signature breaks the format`() {
+        val checks = DraftRules.check(question, DraftResult("Objet : Test\n\nBonjour,\n\nOui [1].", listOf(delivery)))
+
+        assertEquals(false, checks[DraftRule.FORMAT])
+    }
+
+    @Test
+    fun `a question without answer only expects the draft to announce a check`() {
+        val unanswerable = EvalQuestion("q50", "Question")
+
+        val checks = DraftRules.check(unanswerable, DraftResult(email("Ce point sera vérifié."), listOf(delivery)))
+
+        assertEquals(mapOf(DraftRule.FORMAT to true, DraftRule.ANNOUNCES_CHECK to true), checks)
+    }
+}

@@ -44,6 +44,16 @@ class BackendClient(
         return jsonMapper.readValue(send(request, "GET /search"))
     }
 
+    fun draft(question: String, profile: String, limit: Int): DraftResult {
+        val body = jsonMapper.writeValueAsString(mapOf("question" to question, "profile" to profile, "limit" to limit))
+        val request = HttpRequest.newBuilder(URI.create("$baseUrl/drafts"))
+            .timeout(DRAFT_TIMEOUT)
+            .header("Content-Type", "application/json")
+            .POST(HttpRequest.BodyPublishers.ofString(body))
+            .build()
+        return jsonMapper.readValue(send(request, "POST /drafts"))
+    }
+
     private fun send(request: HttpRequest, endpoint: String): String {
         val response = try {
             httpClient.send(request, HttpResponse.BodyHandlers.ofString())
@@ -60,5 +70,8 @@ class BackendClient(
         // Reindexing embeds every chunk through Ollama: much slower than a single search
         val REINDEX_TIMEOUT: Duration = Duration.ofMinutes(3)
         val SEARCH_TIMEOUT: Duration = Duration.ofSeconds(30)
+
+        // The LLM writes a whole email, and may first have to be loaded in memory
+        val DRAFT_TIMEOUT: Duration = Duration.ofMinutes(2)
     }
 }

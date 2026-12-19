@@ -42,6 +42,10 @@ private fun runEvaluation(options: EvalOptions) {
     val stack = options.externalBackendUrl?.let { ExternalBackend(it) } ?: DockerStack()
     val reports = try {
         val backendClient = BackendClient(stack.start(), httpClient, jsonMapper())
+        if (options.drafts) {
+            DraftEvaluation(backendClient, questions, options.totalsOnly).run(header, RESULTS_DIR)
+            return
+        }
         Evaluation(backendClient, questions, formatter, options.totalsOnly).run()
     } finally {
         stack.stop()
@@ -66,6 +70,7 @@ private fun writeResults(header: RunHeader, reports: List<ProfileReport>, format
 
 private fun jsonMapper() = JsonMapper.builder()
     .addModule(kotlinModule())
+    .disable(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES)
     .build()
 
 // questions.yaml also holds fields for the generation eval (related, facts, trap) that this eval ignores
