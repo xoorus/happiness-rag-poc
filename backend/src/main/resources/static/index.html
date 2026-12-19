@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Atelier Happiness – Assistant support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="brand">
+        <span class="logo" aria-hidden="true">AH</span>
+        <div>
+            <h1>Assistant support</h1>
+            <p>Atelier Happiness</p>
+        </div>
+    </div>
+    <nav>
+        <button type="button" data-view="ask" class="active">Question</button>
+        <button type="button" data-view="documents">Documents</button>
+    </nav>
+</header>
+
+<main id="view-ask">
+    <form id="ask-form" class="card">
+        <label for="question">Message du client</label>
+        <textarea id="question" rows="4" maxlength="4000" required
+                  placeholder="Collez ici le message reçu…"></textarea>
+        <div class="options">
+            <label>Recherche <select id="profile"><option>baseline</option></select></label>
+            <label>Passages <input id="limit" type="number" min="1" max="20" value="5" required></label>
+            <button type="submit" id="submit" class="primary">Proposer un email</button>
+        </div>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="result" hidden>
+        <div class="card">
+            <div class="card-head">
+                <h2>Brouillon à relire</h2>
+                <button type="button" id="copy">Copier sans les numéros de sources</button>
+            </div>
+            <p id="warning" hidden>Aucune source citée : vérifiez tout avant d'envoyer.</p>
+            <div id="email"></div>
+        </div>
+        <h2 class="section-title">Sources</h2>
+        <ol id="sources"></ol>
+    </section>
+</main>
+
+<main id="view-documents" hidden>
+    <ul id="document-list" class="card"></ul>
+    <article class="card">
+        <h2 id="document-title">Choisissez un document</h2>
+        <pre id="document-content"></pre>
+    </article>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
