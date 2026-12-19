@@ -17,8 +17,11 @@ Bon passage dans le top 5 :
 |---|---|---|---|
 | Recherche vectorielle simple | 39/46 (84 %) | **44/46 (95 %)** | environ 0,03 s |
 | Question reformulée par le LLM + fusion RRF | **41/46 (89 %)** | 42/46 (91 %) | 1 à 1,4 s |
+| Hybride : recherche par le sens + par mots-clés, fusion RRF | 35/46 (76 %) | **44/46 (95 %)** | environ 0,05 s |
 
-La reformulation semblait gagner sur les questions qui ont servi à la régler. Sur des questions nouvelles, l'avantage disparaît : au total, les deux approches font 83/92, mais l'une est environ 40 fois plus lente.
+La reformulation semblait gagner sur les questions qui ont servi à la régler. Sur des questions nouvelles, l'avantage disparaît : au total, la recherche simple et la reformulation font 83/92, mais l'une est environ 40 fois plus lente.
+
+L'hybride fait l'inverse : il perd sur les questions de réglage (surtout des règles des CGV), mais il égale la recherche simple sur les questions nouvelles (surtout des fiches produits), en classant la bonne réponse plus haut.
 
 Chaque jeu contient 50 questions, dont 4 sans réponse dans les documents, d'où les totaux sur 46.
 
@@ -152,7 +155,8 @@ Il y a deux jeux de questions :
 - [x] Phase 2 : ingestion documentaire (découpage, embeddings, stockage)
 - [x] Phase 3 : recherche vectorielle
 - [x] Évaluation de la recherche, avec comparaison des approches
-- [ ] Autres approches de recherche : hybride (vecteurs + mots-clés), reranking, autres modèles d'embedding et découpages
+- [x] Recherche hybride (vecteurs + mots-clés)
+- [ ] Autres approches de recherche : hybride pondérée, reranking, autres modèles d'embedding et découpages
 - [ ] Phase 4 : génération avec le LLM (prompt, historique client, sources)
 - [ ] Phase 5 : interface Angular
 - [ ] Phase 6 : évaluation des réponses générées

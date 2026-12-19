@@ -90,7 +90,8 @@ class ReportFormatter(private val recallK: Int) {
     private fun percentOf(recall: Recall): Int =
         if (recall.total == 0) 0 else recall.hits * 100 / recall.total
 
-    private fun formatDistance(distance: Double): String = String.format(Locale.ROOT, "%.3f", distance)
+    private fun formatDistance(distance: Double?): String =
+        if (distance == null) "—".padEnd(5) else String.format(Locale.ROOT, "%.3f", distance)
 
     private fun formatScore(score: Double?): String =
         if (score == null) "—".padEnd(6) else String.format(Locale.ROOT, "%.4f", score)

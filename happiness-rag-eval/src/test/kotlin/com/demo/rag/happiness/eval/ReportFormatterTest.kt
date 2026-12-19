@@ -62,6 +62,26 @@ class ReportFormatterTest {
         )
     }
 
+    @Test
+    fun `a passage without distance keeps the columns aligned`() {
+        val report = report("q01", QuestionOutcome.NotFound, latencyMs = 40).copy(
+            topResults = listOf(
+                SearchResult("fiche-a", listOf("Garantie"), "Contenu", distance = 0.4521, score = 0.0325),
+                SearchResult("fiche-b", listOf("Garantie"), "Contenu", distance = null, score = 0.0164),
+            ),
+        )
+
+        val results = formatter.questionBlock(report).takeLast(2)
+
+        assertEquals(
+            listOf(
+                "   1. 0.0325  0.452  fiche-a > Garantie",
+                "   2. 0.0164  —      fiche-b > Garantie",
+            ),
+            results,
+        )
+    }
+
     private fun report(id: String, outcome: QuestionOutcome, latencyMs: Int) = QuestionReport(
         ScoredQuestion(EvalQuestion(id, "question $id", expected = null), outcome),
         topResults = emptyList(),

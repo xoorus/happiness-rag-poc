@@ -48,11 +48,18 @@ class VectorStoreServiceImpl(
         limit: Long
     ): List<RetrievedChunk> {
         return jdbcClient.sql("""
-                SELECT id, document_id, headings, content
-                FROM chunks, (SELECT replace(plainto_tsquery('french', ?)::text, '&', '|')::tsquery AS query) q
-                WHERE to_tsvector('french', content) @@ query
-                ORDER BY ts_rank(to_tsvector('french', content), query) DESC
-                LIMIT ?""".trimIndent()).params(question, limit).query { row, _ ->
+            SELECT c.id, c.document_id, c.headings, c.content
+            FROM chunks c
+            JOIN documents d ON d.id = c.document_id
+            CROSS JOIN LATERAL (
+                SELECT to_tsvector('french', d.title || ' ' || array_to_string(c.headings, ' ') || ' ' || c.content) AS words
+            ) p
+            CROSS JOIN (
+                SELECT replace(plainto_tsquery('french', ?)::text, '&', '|')::tsquery AS query
+            ) q
+            WHERE p.words @@ q.query
+            ORDER BY ts_rank(p.words, q.query) DESC, c.id
+            LIMIT ?""".trimIndent()).params(question, limit).query { row, _ ->
             RetrievedChunk(
                 id = row.getLong("id"),
                 documentId = row.getString("document_id"),

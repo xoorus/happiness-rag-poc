@@ -8,6 +8,7 @@ Sur les questions de réglage :
 |---|---|---|---|---|---|
 | 0 | Recherche vectorielle simple (référence) | `baseline` | 39/46 (84 %) | 0,734 | 0,02 s |
 | 1 | [Reformulation par le LLM + RRF](01-reformulation-rrf.md) | `multiquery-rrf` | 41/46 (89 %) | 0,751 | 1,00 s |
+| 2 | [Hybride : sens + mots-clés, avec RRF](02-hybride-rrf.md) | `hybrid-rrf` | 35/46 (76 %) | 0,679 | 0,04 s |
 
 Sur les questions gardées de côté, jamais utilisées pour régler (18 décembre 2026) :
 
@@ -15,6 +16,7 @@ Sur les questions gardées de côté, jamais utilisées pour régler (18 décemb
 |---|---|---|---|---|
 | 0 | Recherche vectorielle simple (référence) | 44/46 (95 %) | 0,776 | 0,03 s |
 | 1 | Reformulation par le LLM + RRF | 42/46 (91 %) | 0,737 | 1,38 s |
+| 2 | Hybride : sens + mots-clés, avec RRF | 44/46 (95 %) | 0,824 | 0,06 s |
 
 - **Recall@5** : le nombre de questions où la réponse est dans les 5 premiers résultats. Si la réponse demande plusieurs passages, il les faut tous.
 - **MRR** : la moyenne de 1/rang. Il voit si la réponse est 1re ou 5e, ce que le Recall@5 ne voit pas.
@@ -35,7 +37,7 @@ Les deux lignes ne se comparent pas directement : 15 questions nomment maintenan
 
 Ce qu'on voit :
 - **L'avantage du RRF fond** : 2 questions de mieux au lieu de 4, toujours pour environ 1 s de plus. Sur 46 questions, un écart de 2 peut être de la chance.
-- **La recherche confond la PV-18 et la PV-18 Pro.** Sur "garantie batterie pv18", c'est la fiche de la Pro qui sort 1re, avec les deux profils. La bonne fiche est 2e, donc l'éval dit que c'est réussi, mais un LLM pourrait répondre 6 mois au lieu de 3.
+- **La recherche confond la PV-18 et la PV-18 Pro.** Sur "garantie batterie pv18", c'est la fiche de la Pro qui sort 1re, avec ces deux profils (et l'hybride ne corrige pas ça). La bonne fiche est 2e, donc l'éval dit que c'est réussi, mais un LLM pourrait répondre 6 mois au lieu de 3.
 
 ## Deux jeux de questions
 
@@ -44,9 +46,11 @@ Ce qu'on voit :
 
 ## Ce que le jeu gardé de côté m'a appris
 
-Sur les questions de réglage, la reformulation + RRF gagne de 2 questions. Sur les questions nouvelles, elle **perd** de 2 questions. En additionnant les deux jeux, c'est une égalité parfaite : 83/92 partout, pour environ 1 s de plus par recherche.
+Sur les questions de réglage, la reformulation + RRF gagne de 2 questions. Sur les questions nouvelles, elle **perd** de 2 questions. En additionnant les deux jeux, c'est une égalité parfaite avec la recherche simple : 83/92 chacune, pour environ 1 s de plus par recherche.
 
 Je ne peux donc pas dire que la reformulation améliore ma recherche. Sans le jeu de côté, j'aurais conclu l'inverse.
+
+Même leçon avec l'hybride, mais à l'envers. Sur les questions de réglage, il perd 4 questions. Sur les questions nouvelles, il fait jeu égal avec la recherche simple, avec le meilleur MRR des trois (0,824). Au total, il fait 79/92 : moins bien, mais loin de l'échec que montrait le premier jeu tout seul.
 
 À ne pas surinterpréter :
 - 2 questions d'écart sur 46, ça peut être de la chance, dans un sens comme dans l'autre.

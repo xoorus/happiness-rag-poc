@@ -8,7 +8,8 @@ data class SearchResult(
     val documentId: String,
     val headings: List<String>,
     val content: String,
-    val distance: Double,
+    /** Cosine distance; null when only the keyword search found the passage. */
+    val distance: Double?,
     /** Reciprocal rank fusion score; null when the profile sorts by distance, without any fusion. */
     val score: Double?,
 ) {

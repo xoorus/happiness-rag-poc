@@ -33,6 +33,18 @@ class ReciprocalRankFusionImplTest {
     }
 
     @Test
+    fun `a passage also found by words keeps its distance whatever the order of the searches`() {
+        val foundByMeaning = listOf(chunk(id = 8, distance = 0.452))
+        val foundByWords = listOf(chunk(id = 8, distance = null))
+
+        val meaningFirst = fusion.merge(listOf(foundByMeaning, foundByWords), limit = 5)
+        val wordsFirst = fusion.merge(listOf(foundByWords, foundByMeaning), limit = 5)
+
+        assertEquals(listOf(0.452), meaningFirst.map { it.chunk.distance })
+        assertEquals(listOf(0.452), wordsFirst.map { it.chunk.distance })
+    }
+
+    @Test
     fun `the fused list is cut at the requested limit`() {
         val rawResults = fillers(1..20)
         val refinedResults = fillers(21..40)
@@ -44,7 +56,7 @@ class ReciprocalRankFusionImplTest {
 
     private fun fillers(ids: IntRange): List<RetrievedChunk> = ids.map { chunk(id = it.toLong(), distance = 0.9) }
 
-    private fun chunk(id: Long, distance: Double) = RetrievedChunk(
+    private fun chunk(id: Long, distance: Double?) = RetrievedChunk(
         id = id,
         documentId = "doc-$id",
         headings = listOf("Section $id"),
