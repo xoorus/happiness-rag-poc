@@ -20,8 +20,6 @@ ollama:
   embedding-model: embeddinggemma:300m
   chat-model: qwen3:8b
   truncate: false
-  connect-timeout: 5s
-  read-timeout: 60s
   query-template: "task: search result | query: {text}"
   document-template: "title: {title} | text: {text}"
 

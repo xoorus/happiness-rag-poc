@@ -22,6 +22,6 @@ data class Embedding(
     }
 
     override fun toString(): String {
-        return "\"Embedding(dimension=\$dimension, first=\${values.take(3)})"
+        return "Embedding(dimension=$dimension, first=${values.take(3)})"
     }
 }

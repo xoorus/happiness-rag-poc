@@ -9,7 +9,9 @@ L'objectif premier du projet est **d'apprendre et de maîtriser un pipeline RAG 
 
 ## Où j'en suis
 
-La recherche fonctionne et elle est mesurée sur 20 documents (184 passages) et 100 questions de clients : claires, vagues, avec des fautes ou piégeuses. La génération du brouillon n'est pas encore faite.
+La recherche fonctionne et elle est mesurée sur 20 documents (184 passages) et 100 questions de clients : claires, vagues, avec des fautes ou piégeuses.
+
+La génération du brouillon fonctionne aussi : à partir du message du client et des passages retrouvés, le LLM rédige un email qui cite ses sources, à relire dans une petite page web. La qualité de ces brouillons n'est pas encore mesurée, et l'historique du client n'est pas encore pris en compte.
 
 Bon passage dans le top 5 :
 
@@ -26,6 +28,17 @@ L'hybride fait l'inverse : il perd sur les questions de réglage, mais il égale
 Chaque jeu contient 50 questions, dont 4 sans réponse dans les documents, d'où les totaux sur 46.
 
 Chaque approche a sa fiche avec ce qui a marché et ce qui a raté : [journal des expériences](docs/experiences/README.md).
+
+## L'histoire du dépôt
+
+| Date (2026) | Étape |
+|---|---|
+| 22 novembre | Mise en place : PostgreSQL + pgvector, Ollama, squelette Spring Boot, premiers embeddings et premiers documents |
+| 23 novembre au 1er décembre | Ingestion : découpage des documents en passages, stockage des vecteurs en base |
+| 15 décembre | Recherche vectorielle, et une application d'évaluation à part pour mesurer chaque changement |
+| 16 décembre | Reformulation de la question par le LLM + fusion RRF, jeu porté à une cinquantaine de questions |
+| 18 décembre | Profils de recherche comparables, corpus porté à 20 documents, second jeu de questions gardé de côté |
+| 19 décembre | Recherche hybride, puis génération du brouillon et page web |
 
 ## Principe (RAG, en deux mots)
 
@@ -84,7 +97,7 @@ Choix d'architecture importants :
 | Composant | Technologie                                                |
 |---|------------------------------------------------------------|
 | Backend | Kotlin + Spring Boot                                       |
-| Frontend | Angular (pas commencé)                                     |
+| Frontend | Page HTML / CSS / JavaScript servie par le backend         |
 | Base de données | PostgreSQL + pgvector                                      |
 | LLM local | Ollama + Qwen3 8B                                          |
 | Embeddings | embeddinggemma via Ollama                                  |
@@ -121,7 +134,9 @@ curl -X POST http://localhost:8080/api/reindex
 curl -G http://localhost:8080/api/search --data-urlencode "question=La perceuse livrée hier ne démarre pas du tout. Vous faites quoi ?"
 ```
 
-Pour choisir l'approche de recherche, ajouter `-d profile=baseline`. La liste est sur `GET /api/search/profiles`.
+La recherche utilise le profil `baseline` par défaut. Pour en essayer un autre, ajouter par exemple `-d profile=hybrid-rrf`. La liste est sur `GET /api/search/profiles`.
+
+Pour obtenir un brouillon de réponse, ouvrir <http://localhost:8080/api/> : on y colle le message du client, on choisit l'approche de recherche, et on relit le brouillon avec ses sources. La page appelle `POST /api/drafts`.
 
 La base est exposée uniquement sur `127.0.0.1:5433`. Sous PowerShell, écrire chaque commande sur une seule ligne.
 
@@ -142,7 +157,7 @@ Il y a deux jeux de questions :
 
 | Dossier | Contenu |
 |---|---|
-| `backend/` | L'API : ingestion, embeddings, recherche |
+| `backend/` | L'API (ingestion, embeddings, recherche, génération) et la page web |
 | `happiness-rag-eval/` | L'évaluation, une appli à part qui interroge l'API de l'extérieur, et ses questions |
 | `data/documents/` | Les 20 documents indexés : CGV, fiches produits, FAQ, guide de retour, dépannage |
 | `docs/experiences/` | Le journal des approches testées |
@@ -157,8 +172,9 @@ Il y a deux jeux de questions :
 - [x] Évaluation de la recherche, avec comparaison des approches
 - [x] Recherche hybride (vecteurs + mots-clés)
 - [ ] Autres approches de recherche : hybride pondérée, reranking, autres modèles d'embedding et découpages
-- [ ] Phase 4 : génération avec le LLM (prompt, historique client, sources)
-- [ ] Phase 5 : interface Angular
+- [x] Phase 4 : génération avec le LLM (prompt, sources citées)
+- [ ] Historique du client, isolé par client
+- [x] Phase 5 : interface web (en JavaScript simple, plutôt qu'Angular comme prévu au départ)
 - [ ] Phase 6 : évaluation des réponses générées
 
 ## Mesures de vitesse du LLM

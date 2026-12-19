@@ -20,7 +20,7 @@ class SearchController(
     fun search(
         @RequestParam @NotBlank @Size(max = 1000) question: String,
         @RequestParam(defaultValue = "5") @Min(1) @Max(20) limit: Long,
-        @RequestParam(defaultValue = "multiquery-rrf") profile: String,
+        @RequestParam(defaultValue = "baseline") profile: String,
     ): List<SearchResultDto> {
         return searchProfileService.search(profile, question, limit).map { SearchResultDto.from(it) }
     }
