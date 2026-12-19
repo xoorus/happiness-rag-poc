@@ -29,7 +29,7 @@ class OllamaLlmClient(
                 OllamaMessageDto(role = "system", content = systemPrompt),
                 OllamaMessageDto(role = "user", content = userMessage),
             ),
-            options = OllamaOptionsDto(temperature = TEMPERATURE, seed = SEED),
+            options = OllamaOptionsDto(temperature = TEMPERATURE, seed = SEED, numCtx = CONTEXT_WINDOW),
         )
 
         val response = try {
@@ -53,5 +53,6 @@ class OllamaLlmClient(
     companion object {
         private const val TEMPERATURE = 0.0
         private const val SEED = 42
+        private const val CONTEXT_WINDOW = 8192
     }
 }

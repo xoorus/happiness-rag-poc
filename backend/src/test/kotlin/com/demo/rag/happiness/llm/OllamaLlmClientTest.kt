@@ -46,7 +46,7 @@ class OllamaLlmClientTest {
                       "model": "$MODEL",
                       "stream": false,
                       "think": false,
-                      "options": { "temperature": 0.0, "seed": 42 },
+                      "options": { "temperature": 0.0, "seed": 42, "num_ctx": 8192 },
                       "messages": [
                         { "role": "system", "content": "Reformule la question." },
                         { "role": "user", "content": "La perceuse ne démarre pas." }
