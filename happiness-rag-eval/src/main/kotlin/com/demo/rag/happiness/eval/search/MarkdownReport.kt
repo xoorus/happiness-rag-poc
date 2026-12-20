@@ -4,10 +4,15 @@ import com.demo.rag.happiness.eval.report.CommitInfo
 import com.demo.rag.happiness.eval.report.RunHeader
 
 /** Builds results/actual.md: header, previous summary, current summary, then the per-question details. */
-class MarkdownReport(private val formatter: ReportFormatter) {
-
-    fun render(header: RunHeader, previousSummary: List<String>?, reports: List<ProfileReport>): String {
-        return buildString {
+class MarkdownReport(
+    private val formatter: ReportFormatter,
+) {
+    fun render(
+        header: RunHeader,
+        previousSummary: List<String>?,
+        reports: List<ProfileReport>,
+    ): String =
+        buildString {
             appendLine("- Commit : ${commitLabel(header.commit)}")
             appendLine("- Date : ${header.commit.date}")
             appendLine("- Modèle : ${header.embeddingModel}")
@@ -27,7 +32,6 @@ class MarkdownReport(private val formatter: ReportFormatter) {
                 appendCodeBlock(report.questions.flatMap { formatter.questionBlock(it) + "" }.dropLast(1))
             }
         }
-    }
 
     private fun commitLabel(commit: CommitInfo): String {
         val label = "${commit.subject} (${commit.hash})"

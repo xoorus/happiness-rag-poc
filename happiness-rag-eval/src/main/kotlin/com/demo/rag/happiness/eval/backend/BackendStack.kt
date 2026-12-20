@@ -9,8 +9,9 @@ interface BackendStack {
 }
 
 /** Fast iteration: evaluate a backend you already started yourself. Nothing to start, nothing to stop. */
-class ExternalBackend(private val backendUrl: String) : BackendStack {
-
+class ExternalBackend(
+    private val backendUrl: String,
+) : BackendStack {
     override fun start(): String {
         println("▶ Backend externe : $backendUrl (aucun conteneur démarré)")
         return backendUrl
@@ -21,7 +22,6 @@ class ExternalBackend(private val backendUrl: String) : BackendStack {
 
 /** Reproducible run: fresh postgres + backend image, started and removed by the evaluation. */
 class DockerStack : BackendStack {
-
     override fun start(): String {
         println("▶ Démarrage de la pile (postgres + backend)")
         println("  (à venir : Testcontainers)")

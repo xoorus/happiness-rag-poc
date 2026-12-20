@@ -12,20 +12,23 @@ data class CommitInfo(
     val hasUncommittedBackendChanges: Boolean,
 )
 
-class GitCommitReader(private val repositoryDir: Path) {
-
+class GitCommitReader(
+    private val repositoryDir: Path,
+) {
     fun read(): CommitInfo {
-        val (hash, subject, date) = git("log", "-1", "--format=%h%n%s%n%cd", "--date=format:%Y-%m-%d %H:%M:%S")
-            .lines()
+        val (hash, subject, date) =
+            git("log", "-1", "--format=%h%n%s%n%cd", "--date=format:%Y-%m-%d %H:%M:%S")
+                .lines()
         val backendStatus = git("status", "--porcelain", "--", "backend")
         return CommitInfo(hash, subject, date, hasUncommittedBackendChanges = backendStatus.isNotBlank())
     }
 
     private fun git(vararg arguments: String): String {
-        val process = ProcessBuilder("git", *arguments)
-            .directory(repositoryDir.toFile())
-            .redirectErrorStream(true)
-            .start()
+        val process =
+            ProcessBuilder("git", *arguments)
+                .directory(repositoryDir.toFile())
+                .redirectErrorStream(true)
+                .start()
         val output = process.inputStream.bufferedReader().readText()
         if (!process.waitFor(10, TimeUnit.SECONDS) || process.exitValue() != 0) {
             throw PrerequisiteException("git ${arguments.first()} a échoué dans ${repositoryDir.toAbsolutePath()} : $output")
@@ -34,4 +37,8 @@ class GitCommitReader(private val repositoryDir: Path) {
     }
 }
 
-data class RunHeader(val commit: CommitInfo, val embeddingModel: String, val questionsFileName: String)
+data class RunHeader(
+    val commit: CommitInfo,
+    val embeddingModel: String,
+    val questionsFileName: String,
+)

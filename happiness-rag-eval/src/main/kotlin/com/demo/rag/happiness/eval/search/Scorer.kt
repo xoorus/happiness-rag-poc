@@ -3,7 +3,9 @@ package com.demo.rag.happiness.eval.search
 /** Where the expected passage landed for one question. */
 sealed interface QuestionOutcome {
     /** Found among the fetched results, at this rank (1 = first). */
-    data class Found(val rank: Int) : QuestionOutcome
+    data class Found(
+        val rank: Int,
+    ) : QuestionOutcome
 
     /** Not among the fetched results at all: a poor search, or `expected` keys that match no passage. */
     data object NotFound : QuestionOutcome
@@ -12,18 +14,27 @@ sealed interface QuestionOutcome {
     data object NoExpectedAnswer : QuestionOutcome
 }
 
-data class Recall(val k: Int, val hits: Int, val total: Int)
+data class Recall(
+    val k: Int,
+    val hits: Int,
+    val total: Int,
+)
 
 object Scorer {
-
     /** The rank at which every need is met: one passage per need is enough, whichever comes first. */
-    fun outcomeOf(needs: List<List<String>>?, resultKeys: List<String>): QuestionOutcome {
+    fun outcomeOf(
+        needs: List<List<String>>?,
+        resultKeys: List<String>,
+    ): QuestionOutcome {
         if (needs == null) return QuestionOutcome.NoExpectedAnswer
         val indexes = needs.map { alternatives -> resultKeys.indexOfFirst { it in alternatives } }
         return if (indexes.any { it < 0 }) QuestionOutcome.NotFound else QuestionOutcome.Found(indexes.max() + 1)
     }
 
-    fun recallAt(k: Int, outcomes: List<QuestionOutcome>): Recall {
+    fun recallAt(
+        k: Int,
+        outcomes: List<QuestionOutcome>,
+    ): Recall {
         val scoredOutcomes = outcomes.filterNot { it == QuestionOutcome.NoExpectedAnswer }
         val hits = scoredOutcomes.count { it is QuestionOutcome.Found && it.rank <= k }
         return Recall(k, hits, scoredOutcomes.size)

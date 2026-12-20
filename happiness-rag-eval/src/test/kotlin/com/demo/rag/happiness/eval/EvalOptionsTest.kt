@@ -5,7 +5,6 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 
 class EvalOptionsTest {
-
     @Test
     fun `the tuning set is reported in full unless other options are given`() {
         val defaultOptions = EvalOptions.parse(arrayOf("--backend-url=http://localhost:8080/api/"))

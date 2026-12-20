@@ -13,7 +13,7 @@ Le découpage actuel (un passage par section, avec son fil d'Ariane) est-il le b
 
 ## Étapes
 
-- [ ] 1. Une interface pour les découpages, sans changer le comportement
+- [x] 1. Une interface pour les découpages, sans changer le comportement
 - [ ] 2. Découpage à taille fixe
 - [ ] 3. Chevauchement
 - [ ] 4. Choisir le découpage à l'indexation
@@ -24,3 +24,10 @@ Le découpage actuel (un passage par section, avec son fil d'Ariane) est-il le b
 ## Journal
 
 Une entrée par étape : le concept, le choix fait, ce qui a surpris.
+
+### Étape 1 : une interface pour les découpages
+
+- **Concept** : un découpage (*chunking*) est la règle qui transforme un document en passages.
+- **Choix** : une seule méthode, `ChunkMethod.chunk(documentId, content)`. Les réglages (taille, chevauchement, en caractères) vont dans le constructeur de chaque classe.
+- **Ce qui a surpris** : une classe annotée `@Service` avec un `Int` dans son constructeur empêche l'application de démarrer.
+- **Reste ouvert** : le catalogue dépend d'un découpage seulement pour lire le titre.

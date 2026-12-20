@@ -3,6 +3,8 @@ package com.demo.rag.happiness.eval.backend
 import com.demo.rag.happiness.eval.BackendCallException
 import com.demo.rag.happiness.eval.draft.DraftResult
 import com.demo.rag.happiness.eval.search.SearchResult
+import tools.jackson.databind.ObjectMapper
+import tools.jackson.module.kotlin.readValue
 import java.io.IOException
 import java.net.URI
 import java.net.URLEncoder
@@ -11,8 +13,6 @@ import java.net.http.HttpRequest
 import java.net.http.HttpResponse
 import java.nio.charset.StandardCharsets
 import java.time.Duration
-import tools.jackson.databind.ObjectMapper
-import tools.jackson.module.kotlin.readValue
 
 /** Calls the backend HTTP API, like any other client would. */
 class BackendClient(
@@ -20,49 +20,68 @@ class BackendClient(
     private val httpClient: HttpClient,
     private val jsonMapper: ObjectMapper,
 ) {
-
     fun reindex() {
-        val request = HttpRequest.newBuilder(URI.create("$baseUrl/reindex"))
-            .timeout(REINDEX_TIMEOUT)
-            .POST(HttpRequest.BodyPublishers.noBody())
-            .build()
+        val request =
+            HttpRequest
+                .newBuilder(URI.create("$baseUrl/reindex"))
+                .timeout(REINDEX_TIMEOUT)
+                .POST(HttpRequest.BodyPublishers.noBody())
+                .build()
         send(request, "POST /reindex")
     }
 
     fun profiles(): List<String> {
-        val request = HttpRequest.newBuilder(URI.create("$baseUrl/search/profiles"))
-            .timeout(SEARCH_TIMEOUT)
-            .GET()
-            .build()
+        val request =
+            HttpRequest
+                .newBuilder(URI.create("$baseUrl/search/profiles"))
+                .timeout(SEARCH_TIMEOUT)
+                .GET()
+                .build()
         return jsonMapper.readValue(send(request, "GET /search/profiles"))
     }
 
-    fun search(question: String, profile: String, limit: Int): List<SearchResult> {
+    fun search(
+        question: String,
+        profile: String,
+        limit: Int,
+    ): List<SearchResult> {
         val encodedQuestion = URLEncoder.encode(question, StandardCharsets.UTF_8)
         val encodedProfile = URLEncoder.encode(profile, StandardCharsets.UTF_8)
-        val request = HttpRequest.newBuilder(URI.create("$baseUrl/search?question=$encodedQuestion&profile=$encodedProfile&limit=$limit"))
-            .timeout(SEARCH_TIMEOUT)
-            .GET()
-            .build()
+        val request =
+            HttpRequest
+                .newBuilder(URI.create("$baseUrl/search?question=$encodedQuestion&profile=$encodedProfile&limit=$limit"))
+                .timeout(SEARCH_TIMEOUT)
+                .GET()
+                .build()
         return jsonMapper.readValue(send(request, "GET /search"))
     }
 
-    fun draft(question: String, profile: String, limit: Int): DraftResult {
+    fun draft(
+        question: String,
+        profile: String,
+        limit: Int,
+    ): DraftResult {
         val body = jsonMapper.writeValueAsString(mapOf("question" to question, "profile" to profile, "limit" to limit))
-        val request = HttpRequest.newBuilder(URI.create("$baseUrl/drafts"))
-            .timeout(DRAFT_TIMEOUT)
-            .header("Content-Type", "application/json")
-            .POST(HttpRequest.BodyPublishers.ofString(body))
-            .build()
+        val request =
+            HttpRequest
+                .newBuilder(URI.create("$baseUrl/drafts"))
+                .timeout(DRAFT_TIMEOUT)
+                .header("Content-Type", "application/json")
+                .POST(HttpRequest.BodyPublishers.ofString(body))
+                .build()
         return jsonMapper.readValue(send(request, "POST /drafts"))
     }
 
-    private fun send(request: HttpRequest, endpoint: String): String {
-        val response = try {
-            httpClient.send(request, HttpResponse.BodyHandlers.ofString())
-        } catch (e: IOException) {
-            throw BackendCallException("$endpoint : backend injoignable sur $baseUrl", e)
-        }
+    private fun send(
+        request: HttpRequest,
+        endpoint: String,
+    ): String {
+        val response =
+            try {
+                httpClient.send(request, HttpResponse.BodyHandlers.ofString())
+            } catch (e: IOException) {
+                throw BackendCallException("$endpoint : backend injoignable sur $baseUrl", e)
+            }
         if (response.statusCode() !in 200..299) {
             throw BackendCallException("$endpoint : le backend a répondu HTTP ${response.statusCode()}")
         }

@@ -11,8 +11,9 @@ import kotlin.io.path.readLines
 import kotlin.io.path.writeText
 
 /** results/actual.md holds the latest run; every earlier run is kept in results/archived/<timestamp>.md. */
-class ResultsArchive(resultsDir: Path) {
-
+class ResultsArchive(
+    resultsDir: Path,
+) {
     private val actualFile = resultsDir.resolve("actual.md")
     private val archivedDir = resultsDir.resolve("archived")
 
@@ -22,7 +23,8 @@ class ResultsArchive(resultsDir: Path) {
         val lines = actualFile.readLines()
         val titleIndex = lines.indexOf(MarkdownReport.RESULTS_TITLE)
         if (titleIndex < 0) return null
-        return lines.drop(titleIndex + 1)
+        return lines
+            .drop(titleIndex + 1)
             .dropWhile { it != MarkdownReport.FENCE }
             .drop(1)
             .takeWhile { it != MarkdownReport.FENCE }

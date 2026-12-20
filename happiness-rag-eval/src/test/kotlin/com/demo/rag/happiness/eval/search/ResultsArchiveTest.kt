@@ -1,5 +1,6 @@
 package com.demo.rag.happiness.eval.search
 
+import org.junit.jupiter.api.io.TempDir
 import java.nio.file.Path
 import java.nio.file.attribute.FileTime
 import java.time.LocalDateTime
@@ -11,10 +12,8 @@ import kotlin.io.path.setLastModifiedTime
 import kotlin.io.path.writeText
 import kotlin.test.Test
 import kotlin.test.assertEquals
-import org.junit.jupiter.api.io.TempDir
 
 class ResultsArchiveTest {
-
     @TempDir
     lateinit var resultsDir: Path
 
@@ -56,7 +55,7 @@ class ResultsArchiveTest {
             ```
             q01 ❌ rang 7 (hors top 5)
             ```
-            """.trimIndent()
+            """.trimIndent(),
         )
 
         val previousSummary = ResultsArchive(resultsDir).previousSummary()
