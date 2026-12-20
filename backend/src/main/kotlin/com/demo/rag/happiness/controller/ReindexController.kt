@@ -11,7 +11,7 @@ class ReindexController(
     private val documentIngestionService: DocumentIngestionService,
 ) {
     @PostMapping
-    fun reindex(){
+    fun reindex() {
         documentIngestionService.ingestAll()
     }
 }

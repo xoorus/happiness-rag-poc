@@ -21,7 +21,6 @@ import kotlin.test.assertFailsWith
 import kotlin.test.assertIs
 
 class EmbeddingServiceImplTest {
-
     private lateinit var server: MockRestServiceServer
     private lateinit var service: EmbeddingServiceImpl
 
@@ -31,21 +30,23 @@ class EmbeddingServiceImplTest {
         // 1. Brancher le faux serveur AVANT que le service appelle builder.build()
         server = MockRestServiceServer.bindTo(builder).build()
         // 2. Puis construire le service
-        service = EmbeddingServiceImpl(
-            restClientBuilder = builder,
-            ollamaUrl = OLLAMA_URL,
-            queryTemplate = "task: search result | query: {text}",
-            documentTemplate = "title: {title} | text: {text}",
-            truncate = false,
-            embeddingModel = MODEL,
-        )
+        service =
+            EmbeddingServiceImpl(
+                restClientBuilder = builder,
+                ollamaUrl = OLLAMA_URL,
+                queryTemplate = "task: search result | query: {text}",
+                documentTemplate = "title: {title} | text: {text}",
+                truncate = false,
+                embeddingModel = MODEL,
+            )
     }
 
     // ---------- embedQuery ----------
 
     @Test
     fun `embedQuery sends the prefixed query and returns the embedding`() {
-        server.expect(requestTo("$OLLAMA_URL/api/embed"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/embed"))
             .andExpect(method(HttpMethod.POST))
             .andExpect(
                 content().json(
@@ -55,10 +56,9 @@ class EmbeddingServiceImplTest {
                       "input": ["task: search result | query: Puis-je retourner un album ?"],
                       "truncate": false
                     }
-                    """
-                )
-            )
-            .andRespond(withSuccess("""{"embeddings": [[0.1, 0.2, 0.3]]}""", MediaType.APPLICATION_JSON))
+                    """,
+                ),
+            ).andRespond(withSuccess("""{"embeddings": [[0.1, 0.2, 0.3]]}""", MediaType.APPLICATION_JSON))
 
         val embedding = service.embedQuery("Puis-je retourner un album ?")
 
@@ -77,7 +77,8 @@ class EmbeddingServiceImplTest {
 
     @Test
     fun `embedQuery wraps an Ollama server error in an EmbeddingException`() {
-        server.expect(requestTo("$OLLAMA_URL/api/embed"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/embed"))
             .andRespond(withServerError())
 
         val exception = assertFailsWith<EmbeddingException> { service.embedQuery("question") }
@@ -88,7 +89,8 @@ class EmbeddingServiceImplTest {
 
     @Test
     fun `embedQuery wraps an unreachable Ollama in an EmbeddingException`() {
-        server.expect(requestTo("$OLLAMA_URL/api/embed"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/embed"))
             .andRespond(withException(IOException("Connection refused")))
 
         val exception = assertFailsWith<EmbeddingException> { service.embedQuery("question") }
@@ -99,7 +101,8 @@ class EmbeddingServiceImplTest {
 
     @Test
     fun `embedQuery fails when Ollama returns more embeddings than inputs`() {
-        server.expect(requestTo("$OLLAMA_URL/api/embed"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/embed"))
             .andRespond(withSuccess("""{"embeddings": [[0.1, 0.2], [0.3, 0.4]]}""", MediaType.APPLICATION_JSON))
 
         assertFailsWith<EmbeddingException> { service.embedQuery("question") }
@@ -109,7 +112,8 @@ class EmbeddingServiceImplTest {
 
     @Test
     fun `embedQuery fails when Ollama returns an empty body`() {
-        server.expect(requestTo("$OLLAMA_URL/api/embed"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/embed"))
             .andRespond(withSuccess())
 
         assertFailsWith<EmbeddingException> { service.embedQuery("question") }
@@ -121,7 +125,8 @@ class EmbeddingServiceImplTest {
 
     @Test
     fun `embedDocuments sends all documents in one call with the document template and keeps the order`() {
-        server.expect(requestTo("$OLLAMA_URL/api/embed"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/embed"))
             .andExpect(method(HttpMethod.POST))
             .andExpect(
                 content().json(
@@ -134,17 +139,17 @@ class EmbeddingServiceImplTest {
                       ],
                       "truncate": false
                     }
-                    """
-                )
-            )
-            .andRespond(withSuccess("""{"embeddings": [[0.1, 0.2], [0.3, 0.4]]}""", MediaType.APPLICATION_JSON))
+                    """,
+                ),
+            ).andRespond(withSuccess("""{"embeddings": [[0.1, 0.2], [0.3, 0.4]]}""", MediaType.APPLICATION_JSON))
 
-        val embeddings = service.embedDocuments(
-            listOf(
-                EmbeddingDocument("CGV > Article 7 > Retours", "Vous disposez de 14 jours."),
-                EmbeddingDocument("Album photo > Formats", "Trois formats disponibles."),
+        val embeddings =
+            service.embedDocuments(
+                listOf(
+                    EmbeddingDocument("CGV > Article 7 > Retours", "Vous disposez de 14 jours."),
+                    EmbeddingDocument("Album photo > Formats", "Trois formats disponibles."),
+                ),
             )
-        )
 
         assertEquals(2, embeddings.size)
         assertContentEquals(floatArrayOf(0.1f, 0.2f), embeddings[0].values)
@@ -162,7 +167,8 @@ class EmbeddingServiceImplTest {
 
     @Test
     fun `embedDocuments fails when Ollama returns fewer embeddings than documents`() {
-        server.expect(requestTo("$OLLAMA_URL/api/embed"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/embed"))
             .andRespond(withSuccess("""{"embeddings": [[0.1, 0.2]]}""", MediaType.APPLICATION_JSON))
 
         assertFailsWith<EmbeddingException> {
@@ -170,7 +176,7 @@ class EmbeddingServiceImplTest {
                 listOf(
                     EmbeddingDocument("Titre 1", "Texte 1"),
                     EmbeddingDocument("Titre 2", "Texte 2"),
-                )
+                ),
             )
         }
 

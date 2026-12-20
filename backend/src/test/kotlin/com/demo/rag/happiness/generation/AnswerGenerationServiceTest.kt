@@ -7,16 +7,15 @@ import com.demo.rag.happiness.search.SearchHit
 import com.demo.rag.happiness.search.SearchPipeline
 import com.demo.rag.happiness.search.SearchProfileService
 import com.demo.rag.happiness.vectorstore.RetrievedChunk
+import org.junit.jupiter.api.Test
+import org.junit.jupiter.api.io.TempDir
 import java.nio.file.Path
 import kotlin.io.path.writeText
 import kotlin.test.assertContains
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
-import org.junit.jupiter.api.Test
-import org.junit.jupiter.api.io.TempDir
 
 class AnswerGenerationServiceTest {
-
     @TempDir
     lateinit var directory: Path
 
@@ -48,18 +47,30 @@ class AnswerGenerationServiceTest {
 
     private fun chunk(id: Long) = RetrievedChunk(id, "cgv", listOf("Section $id"), "Contenu $id", 0.5)
 
-    private fun service(answer: String, chunks: List<RetrievedChunk>): AnswerGenerationService {
-        val pipeline = object : SearchPipeline {
-            override val profile = "baseline"
-            override fun search(question: String, limit: Long) = chunks.map { SearchHit(it, score = null) }
-        }
-        val llm = object : LlmClient {
-            override fun prompt(systemPrompt: String, userMessage: String): String {
-                llmCalls++
-                this@AnswerGenerationServiceTest.userMessage = userMessage
-                return answer
+    private fun service(
+        answer: String,
+        chunks: List<RetrievedChunk>,
+    ): AnswerGenerationService {
+        val pipeline =
+            object : SearchPipeline {
+                override val profile = "baseline"
+
+                override fun search(
+                    question: String,
+                    limit: Long,
+                ) = chunks.map { SearchHit(it, score = null) }
             }
-        }
+        val llm =
+            object : LlmClient {
+                override fun prompt(
+                    systemPrompt: String,
+                    userMessage: String,
+                ): String {
+                    llmCalls++
+                    this@AnswerGenerationServiceTest.userMessage = userMessage
+                    return answer
+                }
+            }
         val catalog = DocumentCatalog(directory.toString(), SectionChunking())
         return AnswerGenerationService(SearchProfileService(listOf(pipeline)), catalog, PromptBuilder(), llm)
     }

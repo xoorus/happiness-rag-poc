@@ -1,17 +1,16 @@
 package com.demo.rag.happiness.documents
 
 import com.demo.rag.happiness.ingestion.SectionChunking
+import org.junit.jupiter.api.BeforeEach
+import org.junit.jupiter.api.Test
+import org.junit.jupiter.api.io.TempDir
 import java.nio.file.Path
 import kotlin.io.path.createDirectory
 import kotlin.io.path.writeText
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
-import org.junit.jupiter.api.BeforeEach
-import org.junit.jupiter.api.Test
-import org.junit.jupiter.api.io.TempDir
 
 class DocumentCatalogTest {
-
     @TempDir
     lateinit var root: Path
 

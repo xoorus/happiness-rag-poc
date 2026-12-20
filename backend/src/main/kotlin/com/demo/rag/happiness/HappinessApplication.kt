@@ -7,5 +7,5 @@ import org.springframework.boot.runApplication
 class HappinessApplication
 
 fun main(args: Array<String>) {
-	runApplication<HappinessApplication>(*args)
+    runApplication<HappinessApplication>(*args)
 }

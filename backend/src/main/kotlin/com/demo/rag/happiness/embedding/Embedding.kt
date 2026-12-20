@@ -3,7 +3,6 @@ package com.demo.rag.happiness.embedding
 data class Embedding(
     val values: FloatArray,
 ) {
-
     val dimension: Int get() = values.size
 
     override fun equals(other: Any?): Boolean {
@@ -17,11 +16,7 @@ data class Embedding(
         return true
     }
 
-    override fun hashCode(): Int {
-        return values.contentHashCode()
-    }
+    override fun hashCode(): Int = values.contentHashCode()
 
-    override fun toString(): String {
-        return "Embedding(dimension=$dimension, first=${values.take(3)})"
-    }
+    override fun toString(): String = "Embedding(dimension=$dimension, first=${values.take(3)})"
 }

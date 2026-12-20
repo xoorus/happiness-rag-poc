@@ -1,5 +1,6 @@
 package com.demo.rag.happiness
 
+import com.demo.rag.happiness.controller.DraftController
 import com.demo.rag.happiness.generation.AnswerGenerationService
 import com.demo.rag.happiness.generation.Draft
 import com.demo.rag.happiness.llm.LlmException
@@ -14,12 +15,10 @@ import org.springframework.test.web.servlet.MockMvc
 import org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post
 import org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath
 import org.springframework.test.web.servlet.result.MockMvcResultMatchers.status
-import com.demo.rag.happiness.controller.DraftController
 
 // Contrat HTTP de POST /drafts, sans base ni Ollama
 @WebMvcTest(DraftController::class)
 class DraftApiTest {
-
     @Autowired
     lateinit var mockMvc: MockMvc
 
@@ -51,6 +50,5 @@ class DraftApiTest {
             .andExpect(jsonPath("$.detail").value("Ollama injoignable"))
     }
 
-    private fun postDraft(body: String) =
-        mockMvc.perform(post("/drafts").contentType(MediaType.APPLICATION_JSON).content(body))
+    private fun postDraft(body: String) = mockMvc.perform(post("/drafts").contentType(MediaType.APPLICATION_JSON).content(body))
 }

@@ -19,7 +19,6 @@ class DocumentIngestionServiceImpl(
     private val embeddingService: EmbeddingService,
     private val vectorStore: VectorStoreService,
 ) : DocumentIngestionService {
-
     private val log = LoggerFactory.getLogger(javaClass)
 
     override fun ingestAll() {
@@ -35,14 +34,15 @@ class DocumentIngestionServiceImpl(
 
             // 2. Vectoriser tous les passages du document en un seul appel
             //    (embeddings[i] correspond à chunkedDocument.chunks[i])
-            val embeddings = embeddingService.embedDocuments(
-                chunkedDocument.chunks.map { chunk ->
-                    EmbeddingDocument(
-                        title = (listOf(chunkedDocument.title) + chunk.headings).joinToString(" > "),
-                        content = chunk.content,
-                    )
-                }
-            )
+            val embeddings =
+                embeddingService.embedDocuments(
+                    chunkedDocument.chunks.map { chunk ->
+                        EmbeddingDocument(
+                            title = (listOf(chunkedDocument.title) + chunk.headings).joinToString(" > "),
+                            content = chunk.content,
+                        )
+                    },
+                )
 
             // 3. Enregistrer les passages et leurs vecteurs en base (remplace l'ancienne version du document)
             vectorStore.save(documentId, chunkedDocument, embeddings)

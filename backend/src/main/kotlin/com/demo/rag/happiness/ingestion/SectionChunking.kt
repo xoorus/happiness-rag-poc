@@ -4,19 +4,28 @@ import org.springframework.stereotype.Service
 
 @Service
 class SectionChunking : ChunkMethod {
-
-    override fun chunk(documentId: String, content: String): ChunkedDocument {
+    override fun chunk(
+        documentId: String,
+        content: String,
+    ): ChunkedDocument {
         val documentTitle = retrieveDocumentTitle(documentId, content)
         return ChunkedDocument(documentTitle, split(documentId, content))
     }
 
-    private fun retrieveDocumentTitle(documentId: String, content: String): String {
-        val titleLine = content.lines().firstOrNull { DOCUMENT_TITLE.matches(it) }
-            ?: throw IllegalArgumentException("Document $documentId sans titre (ligne \"# …\" absente)")
+    private fun retrieveDocumentTitle(
+        documentId: String,
+        content: String,
+    ): String {
+        val titleLine =
+            content.lines().firstOrNull { DOCUMENT_TITLE.matches(it) }
+                ?: throw IllegalArgumentException("Document $documentId sans titre (ligne \"# …\" absente)")
         return titleLine.removePrefix("# ").trim()
     }
 
-    internal fun split(documentId: String, markdown: String): List<Chunk> {
+    internal fun split(
+        documentId: String,
+        markdown: String,
+    ): List<Chunk> {
         val chunks = mutableListOf<Chunk>()
         // Pile des titres en cours : headings[0] = titre ##, headings[1] = titre ###, etc.
         // Vide avant le premier ## : on est alors dans l'introduction du document.
@@ -41,7 +50,7 @@ class SectionChunking : ChunkMethod {
             if (heading != null) {
                 closeCurrentSection()
                 val level = heading.groupValues[1].length // 2 pour ##, 3 pour ###
-                val depth = level - 2                     // place du titre dans la pile
+                val depth = level - 2 // place du titre dans la pile
                 // Couper la pile : on ne garde que les titres de niveau supérieur
                 if (headings.size > depth) {
                     headings.subList(depth, headings.size).clear()
