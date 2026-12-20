@@ -3,6 +3,7 @@ plugins {
 	kotlin("plugin.spring") version "2.4.21"
 	id("org.springframework.boot") version "4.2.0"
 	id("io.spring.dependency-management") version "1.1.7"
+	id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
 }
 
 group = "com.demo.rag"
@@ -46,6 +47,17 @@ kotlin {
 	}
 }
 
+// Spring's dependency management would force our Kotlin version on ktlint, which then fails to parse any file
+configurations.matching { it.name.startsWith("ktlint") }.configureEach {
+	resolutionStrategy.eachDependency {
+		if (requested.group == "org.jetbrains.kotlin") useVersion("2.1.0")
+	}
+}
+
 tasks.withType<Test> {
 	useJUnitPlatform()
+	testLogging {
+		events("passed", "skipped", "failed")
+		exceptionFormat = org.gradle.api.tasks.testing.logging.TestExceptionFormat.FULL
+	}
 }

@@ -1,6 +1,7 @@
 plugins {
 	kotlin("jvm") version "2.4.21"
 	application
+	id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
 }
 
 group = "com.demo.rag"
@@ -24,6 +25,10 @@ dependencies {
 
 tasks.test {
 	useJUnitPlatform()
+	testLogging {
+		events("passed", "skipped", "failed")
+		exceptionFormat = org.gradle.api.tasks.testing.logging.TestExceptionFormat.FULL
+	}
 }
 
 application {
