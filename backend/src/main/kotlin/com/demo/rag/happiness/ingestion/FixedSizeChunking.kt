@@ -1,14 +1,12 @@
 package com.demo.rag.happiness.ingestion
 
-/** Cuts the text every [sizeInChars] characters at most, ignoring its structure. */
 class FixedSizeChunking(
     private val sizeInChars: Int,
     private val overlapInChars: Int,
 ) : ChunkMethod {
     init {
         require(sizeInChars > 0) { "La taille doit être positive" }
-        // Refusé plutôt qu'ignoré en silence tant que le chevauchement n'est pas écrit
-        require(overlapInChars == 0) { "Le chevauchement n'est pas encore géré" }
+        require(overlapInChars in 0 until sizeInChars) { "Le chevauchement doit être positif et inférieur à la taille" }
     }
 
     override fun chunk(
@@ -31,11 +29,27 @@ class FixedSizeChunking(
         while (start < text.length) {
             val end = cutPoint(text, start)
             chunks.add(Chunk(documentId, emptyList(), text.substring(start, end).trim()))
-            start = end
-
-            while (start < text.length && text[start].isWhitespace()) start++
+            if (end == text.length) break
+            start = nextStart(text, start, end)
         }
         return chunks
+    }
+
+    private fun nextStart(
+        text: String,
+        start: Int,
+        end: Int,
+    ): Int {
+        // start + 1 : la boucle avance toujours, même si le passage est plus court que le chevauchement
+        val overlapStart =
+            (maxOf(end - overlapInChars, start + 1) until end)
+                .firstOrNull { !text[it].isWhitespace() && text[it - 1].isWhitespace() }
+        // Un passage qui ne dépasserait pas le précédent ne ferait que le répéter
+        if (overlapStart != null && cutPoint(text, overlapStart) > end) return overlapStart
+
+        var next = end
+        while (next < text.length && text[next].isWhitespace()) next++
+        return next
     }
 
     private fun cutPoint(
