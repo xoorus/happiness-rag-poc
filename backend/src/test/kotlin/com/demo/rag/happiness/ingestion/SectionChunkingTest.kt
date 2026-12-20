@@ -5,9 +5,9 @@ import kotlin.test.assertContains
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
 
-class MarkdownChunkerTest {
+class SectionChunkingTest {
 
-    private val chunker = MarkdownChunker()
+    private val chunker = SectionChunking()
 
     // ---------- chunk : API publique appelée par le service d'ingestion ----------
 

@@ -3,9 +3,9 @@ package com.demo.rag.happiness.ingestion
 import org.springframework.stereotype.Service
 
 @Service
-class MarkdownChunker {
+class SectionChunking : ChunkMethod {
 
-    fun chunk(documentId: String, content: String): ChunkedDocument {
+    override fun chunk(documentId: String, content: String): ChunkedDocument {
         val documentTitle = retrieveDocumentTitle(documentId, content)
         return ChunkedDocument(documentTitle, split(documentId, content))
     }
@@ -58,6 +58,7 @@ class MarkdownChunker {
 
     private companion object {
         val DOCUMENT_TITLE = Regex("^# .+$")
+
         // Titres de niveau 2 à 6
         val HEADING = Regex("^(#{2,6}) (.+)$")
     }

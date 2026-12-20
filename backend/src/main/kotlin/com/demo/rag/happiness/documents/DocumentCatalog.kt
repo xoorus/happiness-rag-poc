@@ -1,6 +1,6 @@
 package com.demo.rag.happiness.documents
 
-import com.demo.rag.happiness.ingestion.MarkdownChunker
+import com.demo.rag.happiness.ingestion.SectionChunking
 import org.springframework.beans.factory.annotation.Value
 import org.springframework.stereotype.Service
 import java.nio.file.Path
@@ -18,7 +18,7 @@ data class Document(val id: String, val title: String, val content: String)
 class DocumentCatalog(
     @Value("\${ingestion.document-dir}")
     private val documentDir: String,
-    private val markdownChunker: MarkdownChunker,
+    private val sectionChunking: SectionChunking,
 ) {
 
     fun list(): List<DocumentSummary> = files().map { read(it) }.map { DocumentSummary(it.id, it.title) }
@@ -33,6 +33,6 @@ class DocumentCatalog(
     private fun read(file: Path): Document {
         val id = file.nameWithoutExtension
         val content = file.readText()
-        return Document(id, markdownChunker.chunk(id, content).title, content)
+        return Document(id, sectionChunking.chunk(id, content).title, content)
     }
 }

@@ -1,7 +1,7 @@
 package com.demo.rag.happiness.generation
 
 import com.demo.rag.happiness.documents.DocumentCatalog
-import com.demo.rag.happiness.ingestion.MarkdownChunker
+import com.demo.rag.happiness.ingestion.SectionChunking
 import com.demo.rag.happiness.llm.LlmClient
 import com.demo.rag.happiness.search.SearchHit
 import com.demo.rag.happiness.search.SearchPipeline
@@ -60,7 +60,7 @@ class AnswerGenerationServiceTest {
                 return answer
             }
         }
-        val catalog = DocumentCatalog(directory.toString(), MarkdownChunker())
+        val catalog = DocumentCatalog(directory.toString(), SectionChunking())
         return AnswerGenerationService(SearchProfileService(listOf(pipeline)), catalog, PromptBuilder(), llm)
     }
 }

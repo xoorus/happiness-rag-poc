@@ -15,7 +15,7 @@ import kotlin.io.path.readText
 class DocumentIngestionServiceImpl(
     @Value("\${ingestion.document-dir}")
     private val documentDir: String,
-    private val markdownChunker: MarkdownChunker,
+    private val chunkMethod: ChunkMethod,
     private val embeddingService: EmbeddingService,
     private val vectorStore: VectorStoreService,
 ) : DocumentIngestionService {
@@ -31,7 +31,7 @@ class DocumentIngestionServiceImpl(
             val documentId = file.nameWithoutExtension
 
             // 1. Découper le texte en passages
-            val chunkedDocument = markdownChunker.chunk(documentId, file.readText())
+            val chunkedDocument = chunkMethod.chunk(documentId, file.readText())
 
             // 2. Vectoriser tous les passages du document en un seul appel
             //    (embeddings[i] correspond à chunkedDocument.chunks[i])
