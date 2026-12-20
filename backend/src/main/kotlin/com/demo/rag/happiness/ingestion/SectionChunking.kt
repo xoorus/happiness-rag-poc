@@ -8,18 +8,8 @@ class SectionChunking : ChunkMethod {
         documentId: String,
         content: String,
     ): ChunkedDocument {
-        val documentTitle = retrieveDocumentTitle(documentId, content)
-        return ChunkedDocument(documentTitle, split(documentId, content))
-    }
-
-    private fun retrieveDocumentTitle(
-        documentId: String,
-        content: String,
-    ): String {
-        val titleLine =
-            content.lines().firstOrNull { DOCUMENT_TITLE.matches(it) }
-                ?: throw IllegalArgumentException("Document $documentId sans titre (ligne \"# …\" absente)")
-        return titleLine.removePrefix("# ").trim()
+        val title = documentTitle(documentId, content)
+        return ChunkedDocument(title, split(documentId, content))
     }
 
     internal fun split(
@@ -63,12 +53,5 @@ class SectionChunking : ChunkMethod {
         closeCurrentSection()
 
         return chunks
-    }
-
-    private companion object {
-        val DOCUMENT_TITLE = Regex("^# .+$")
-
-        // Titres de niveau 2 à 6
-        val HEADING = Regex("^(#{2,6}) (.+)$")
     }
 }
