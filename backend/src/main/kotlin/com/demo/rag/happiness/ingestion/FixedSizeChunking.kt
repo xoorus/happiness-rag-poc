@@ -24,15 +24,19 @@ class FixedSizeChunking(
                 .filterNot { DOCUMENT_TITLE.matches(it) || HEADING.matches(it) }
                 .joinToString("\n")
                 .trim()
-        val chunks = mutableListOf<Chunk>()
+        return cut(text).map { Chunk(documentId, emptyList(), it) }
+    }
+
+    internal fun cut(text: String): List<String> {
+        val pieces = mutableListOf<String>()
         var start = 0
         while (start < text.length) {
             val end = cutPoint(text, start)
-            chunks.add(Chunk(documentId, emptyList(), text.substring(start, end).trim()))
+            pieces.add(text.substring(start, end).trim())
             if (end == text.length) break
             start = nextStart(text, start, end)
         }
-        return chunks
+        return pieces
     }
 
     private fun nextStart(
