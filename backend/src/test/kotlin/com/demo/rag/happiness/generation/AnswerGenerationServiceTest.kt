@@ -2,11 +2,13 @@ package com.demo.rag.happiness.generation
 
 import com.demo.rag.happiness.documents.DocumentCatalog
 import com.demo.rag.happiness.ingestion.SectionChunking
+import com.demo.rag.happiness.llm.LlmCall
 import com.demo.rag.happiness.llm.LlmClient
 import com.demo.rag.happiness.search.SearchHit
 import com.demo.rag.happiness.search.SearchPipeline
 import com.demo.rag.happiness.search.SearchProfileService
 import com.demo.rag.happiness.vectorstore.RetrievedChunk
+import io.micrometer.core.instrument.simple.SimpleMeterRegistry
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.io.TempDir
 import java.nio.file.Path
@@ -65,6 +67,7 @@ class AnswerGenerationServiceTest {
                 override fun prompt(
                     systemPrompt: String,
                     userMessage: String,
+                    call: LlmCall,
                 ): String {
                     llmCalls++
                     this@AnswerGenerationServiceTest.userMessage = userMessage
@@ -72,6 +75,8 @@ class AnswerGenerationServiceTest {
                 }
             }
         val catalog = DocumentCatalog(directory.toString(), SectionChunking())
-        return AnswerGenerationService(SearchProfileService(listOf(pipeline)), catalog, PromptBuilder(), llm)
+        val registry = SimpleMeterRegistry()
+        val search = SearchProfileService(listOf(pipeline), registry)
+        return AnswerGenerationService(search, catalog, PromptBuilder(), llm, registry)
     }
 }

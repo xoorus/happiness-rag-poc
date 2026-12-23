@@ -42,8 +42,9 @@ les tokens hors cache.
 - **Prometheus** relève les métriques à intervalles réguliers, **Grafana** trace
   les courbes. Les deux tournent dans Docker Compose.
 - **windows_exporter** est installé sur Windows, avec le collecteur `gpu` activé.
-- **Le rapport d'évaluation** garde les chiffres exacts par question et par
-  recherche. Les mesures passent par la réponse de `/drafts`.
+- **Le backend** enregistre les temps et les tokens avec Micrometer, étiquetés par
+  modèle, recherche et type d'appel. Prometheus les lit.
+- **L'évaluation** produit la charge et donne le Recall@5.
 
 ```mermaid
 flowchart LR
@@ -51,19 +52,20 @@ flowchart LR
     B --> O[Ollama]
     O --> B
     B --> E
-    E --> R[Rapport Markdown]
+    E --> R[Rapport : Recall@5]
     P[Prometheus] -->|interroge| B
     P -->|interroge| W[windows_exporter : CPU, GPU]
     G[Grafana] -->|lit| P
 ```
 
-Pourquoi : les courbes montrent ce qui se passe dans le temps, le rapport donne
-les chiffres à citer et à rejouer. Prometheus et Grafana sont aussi des outils
-courants en backend.
+Pourquoi : des métriques numériques couvrent les deux jeux de questions sans rien
+écrire du jeu gardé de côté. En contrepartie, les percentiles sont approchés et
+il n'y a pas de détail question par question. Prometheus et Grafana sont aussi des
+outils courants en backend.
 
 ### 3. Protocole
 
-- **Machine : le PC Windows** (AMD RX 7700, 12 Go de mémoire vidéo).
+- **Machine : le PC Windows** (AMD RX 7700 XT, 12 Go de mémoire vidéo).
 - **100 questions** (`questions.yaml` et `questions-test.yaml`) **× 3 recherches**
   (`baseline`, `multiquery-rrf`, `hybrid-rrf`), soit 300 brouillons.
 - Pour le jeu gardé de côté (`questions-test.yaml`), seuls des totaux et des
@@ -103,6 +105,8 @@ Deux appels identiques hors pipeline, le 2026-12-23, `temperature=0`, `seed=42` 
 - Environ 11 tokens/s, contre environ 65 mesurés au début du projet. Cause
   inconnue. Le rapport des brouillons du 2026-12-19 donne une latence médiane de
   6,5 s par brouillon.
+- Plus tard le même jour, via le backend instrumenté : 34 à 38 tokens/s. La
+  vitesse varie donc fortement d'un moment à l'autre, sans explication à ce stade.
 - Les deux réponses diffèrent malgré les mêmes réglages. Le cache du prompt est
   une piste, non vérifiée.
 

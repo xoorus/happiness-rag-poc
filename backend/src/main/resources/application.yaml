@@ -23,6 +23,12 @@ ollama:
   query-template: "task: search result | query: {text}"
   document-template: "title: {title} | text: {text}"
 
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus
+
 logging:
   level:
     com.demo.rag.happiness: DEBUG

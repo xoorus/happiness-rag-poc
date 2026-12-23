@@ -1,6 +1,8 @@
 package com.demo.rag.happiness.search.pipelines
 
+import com.demo.rag.happiness.llm.LlmCall
 import com.demo.rag.happiness.llm.LlmClient
+import com.demo.rag.happiness.llm.LlmOperation
 import com.demo.rag.happiness.search.SearchHit
 import com.demo.rag.happiness.search.SearchPipeline
 import com.demo.rag.happiness.search.retrieval.VectorRetrievalService
@@ -47,7 +49,7 @@ class MultiQueryPipeline(
         return fused.map { SearchHit(it.chunk, it.score) }
     }
 
-    private fun rewriteQuestion(question: String): String = llmClient.prompt(prompt, question)
+    private fun rewriteQuestion(question: String): String = llmClient.prompt(prompt, question, LlmCall(profile, LlmOperation.REWRITE))
 
     companion object {
         // Wider than the final limit: a passage ranked 9th by one query must reach the fusion

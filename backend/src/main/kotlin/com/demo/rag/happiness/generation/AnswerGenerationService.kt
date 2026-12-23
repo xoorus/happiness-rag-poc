@@ -1,8 +1,12 @@
 package com.demo.rag.happiness.generation
 
 import com.demo.rag.happiness.documents.DocumentCatalog
+import com.demo.rag.happiness.llm.LlmCall
 import com.demo.rag.happiness.llm.LlmClient
+import com.demo.rag.happiness.llm.LlmOperation
 import com.demo.rag.happiness.search.SearchProfileService
+import io.micrometer.core.instrument.MeterRegistry
+import io.micrometer.core.instrument.Timer
 import org.springframework.stereotype.Service
 
 @Service
@@ -11,12 +15,14 @@ class AnswerGenerationService(
     private val documentCatalog: DocumentCatalog,
     private val promptBuilder: PromptBuilder,
     private val llmClient: LlmClient,
+    private val meterRegistry: MeterRegistry,
 ) {
     fun draft(
         question: String,
         profile: String,
         limit: Long,
     ): Draft {
+        val sample = Timer.start(meterRegistry)
         val chunks = searchProfileService.search(profile, question, limit).map { it.chunk }
         if (chunks.isEmpty()) {
             throw EmptyIndexException()
@@ -24,7 +30,12 @@ class AnswerGenerationService(
 
         val titles = documentCatalog.list().associate { it.id to it.title }
         val passages = chunks.map { Passage(titles[it.documentId] ?: it.documentId, it.headings, it.content) }
-        val email = llmClient.prompt(promptBuilder.systemPrompt, promptBuilder.userMessage(question, passages))
+        val email =
+            llmClient.prompt(
+                promptBuilder.systemPrompt,
+                promptBuilder.userMessage(question, passages),
+                LlmCall(profile, LlmOperation.DRAFT),
+            )
 
         val cited = citedNumbers(email)
         val sources =
@@ -32,6 +43,13 @@ class AnswerGenerationService(
                 val number = index + 1
                 DraftSource(number, chunk.documentId, passage.documentTitle, passage.headings, passage.content, number in cited)
             }
+        sample.stop(
+            Timer
+                .builder("rag.draft")
+                .tag("profile", profile)
+                .publishPercentileHistogram()
+                .register(meterRegistry),
+        )
         return Draft(email, sources)
     }
 

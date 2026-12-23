@@ -9,18 +9,21 @@ import org.springframework.http.MediaType
 import org.springframework.stereotype.Service
 import org.springframework.web.client.RestClient
 import org.springframework.web.client.RestClientException
+import java.time.Duration
 
 @Service
 class OllamaLlmClient(
     restClientBuilder: RestClient.Builder,
     @Value("\${ollama.url}") ollamaUrl: String,
     @Value("\${ollama.chat-model}") private val chatModel: String,
+    private val metrics: LlmMetrics,
 ) : LlmClient {
     private val restClient = restClientBuilder.baseUrl(ollamaUrl).build()
 
     override fun prompt(
         systemPrompt: String,
         userMessage: String,
+        call: LlmCall,
     ): String {
         require(systemPrompt.isNotBlank()) { "System prompt must not be blank" }
         require(userMessage.isNotBlank()) { "User message must not be blank" }
@@ -36,6 +39,7 @@ class OllamaLlmClient(
                 options = OllamaOptionsDto(temperature = TEMPERATURE, seed = SEED, numCtx = CONTEXT_WINDOW),
             )
 
+        val start = System.nanoTime()
         val response =
             try {
                 restClient
@@ -49,12 +53,26 @@ class OllamaLlmClient(
                 throw LlmException("Ollama /api/chat call failed with model $chatModel", e)
             }
 
+        // Recorded even when the answer is empty: the machine did the work
+        response?.let { metrics.record(chatModel, call, Duration.ofNanos(System.nanoTime() - start), it.usage()) }
+
         val content = response?.message?.content
         if (content.isNullOrBlank()) {
             throw LlmException("Ollama /api/chat returned no content with model $chatModel")
         }
         return content.trim()
     }
+
+    private fun OllamaPromptResponseDto.usage() =
+        LlmUsage(
+            load = loadDuration?.let(Duration::ofNanos),
+            promptEval = promptEvalDuration?.let(Duration::ofNanos),
+            generation = evalDuration?.let(Duration::ofNanos),
+            promptTokens = promptEvalCount,
+            cachedPromptTokens = promptEvalCachedCount,
+            outputTokens = evalCount,
+            doneReason = doneReason,
+        )
 
     companion object {
         private const val TEMPERATURE = 0.0
