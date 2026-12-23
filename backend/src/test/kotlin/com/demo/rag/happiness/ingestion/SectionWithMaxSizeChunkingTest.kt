@@ -62,6 +62,21 @@ class SectionWithMaxSizeChunkingTest {
     }
 
     @Test
+    fun `overlaps the pieces of one section but never across sections`() {
+        val chunking = SectionWithMaxSizeChunking(maxSizeInChars = 7, overlapInChars = 3)
+        val markdown = "# Titre\n\n## A\naaa bbb ccc\n\n## B\nddd"
+
+        assertEquals(
+            listOf(
+                Chunk("doc", listOf("A"), "aaa bbb"),
+                Chunk("doc", listOf("A"), "bbb ccc"),
+                Chunk("doc", listOf("B"), "ddd"),
+            ),
+            chunking.chunk("doc", markdown).chunks,
+        )
+    }
+
+    @Test
     fun `rejects a size that is not positive`() {
         assertFailsWith<IllegalArgumentException> { SectionWithMaxSizeChunking(maxSizeInChars = 0) }
     }
