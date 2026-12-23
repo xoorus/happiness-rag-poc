@@ -5,13 +5,11 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 
 class DraftRulesTest {
-
     private val delivery = DraftResult.Source(1, "cgv", listOf("Livraison"), cited = true)
     private val returns = DraftResult.Source(2, "cgv", listOf("Retours"), cited = false)
     private val question = EvalQuestion("q01", "Question", expected = listOf("cgv > Livraison"))
 
-    private fun email(body: String) =
-        "Objet : Test\n\nBonjour,\n\n$body\n\nCordialement,\nLe service client Atelier Happiness"
+    private fun email(body: String) = "Objet : Test\n\nBonjour,\n\n$body\n\nCordialement,\nLe service client Atelier Happiness"
 
     @Test
     fun `a correct draft passes every rule`() {

@@ -8,10 +8,12 @@ import org.springframework.stereotype.Service
 @Service
 class VectorRetrievalService(
     private val embeddingService: EmbeddingService,
-    private val vectorStoreService: VectorStoreService
+    private val vectorStoreService: VectorStoreService,
 ) {
-
-    fun search(question: String, limit: Long): List<RetrievedChunk> {
+    fun search(
+        question: String,
+        limit: Long,
+    ): List<RetrievedChunk> {
         val embeddedQuery = embeddingService.embedQuery(question)
         return vectorStoreService.search(embeddedQuery, limit)
     }

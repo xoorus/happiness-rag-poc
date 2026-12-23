@@ -2,11 +2,10 @@ package com.demo.rag.happiness.search
 
 import com.demo.rag.happiness.search.rrf.ReciprocalRankFusionImpl
 import com.demo.rag.happiness.vectorstore.RetrievedChunk
-import kotlin.test.assertEquals
 import org.junit.jupiter.api.Test
+import kotlin.test.assertEquals
 
 class ReciprocalRankFusionImplTest {
-
     private val fusion = ReciprocalRankFusionImpl()
 
     @Test
@@ -56,7 +55,10 @@ class ReciprocalRankFusionImplTest {
 
     private fun fillers(ids: IntRange): List<RetrievedChunk> = ids.map { chunk(id = it.toLong(), distance = 0.9) }
 
-    private fun chunk(id: Long, distance: Double?) = RetrievedChunk(
+    private fun chunk(
+        id: Long,
+        distance: Double?,
+    ) = RetrievedChunk(
         id = id,
         documentId = "doc-$id",
         headings = listOf("Section $id"),

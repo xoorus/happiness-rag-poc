@@ -10,7 +10,6 @@ class Evaluation(
     private val formatter: ReportFormatter,
     private val totalsOnly: Boolean,
 ) {
-
     fun run(): List<ProfileReport> {
         println("▶ Réindexation des documents")
         backendClient.reindex()
@@ -29,11 +28,15 @@ class Evaluation(
         return ProfileReport(profile, questions.map { evaluateQuestion(it, profile) })
     }
 
-    private fun evaluateQuestion(question: EvalQuestion, profile: String): QuestionReport {
+    private fun evaluateQuestion(
+        question: EvalQuestion,
+        profile: String,
+    ): QuestionReport {
         // Fetch more than RECALL_K to show how far a missed passage landed
-        val (results, latency) = measureTimedValue {
-            backendClient.search(question.question, profile, FETCHED_RESULTS)
-        }
+        val (results, latency) =
+            measureTimedValue {
+                backendClient.search(question.question, profile, FETCHED_RESULTS)
+            }
         val scored = ScoredQuestion(question, Scorer.outcomeOf(question.needs, results.map { it.key }))
         val report = QuestionReport(scored, results.take(RECALL_K), latency)
 

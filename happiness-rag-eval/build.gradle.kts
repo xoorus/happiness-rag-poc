@@ -1,36 +1,41 @@
 plugins {
-	kotlin("jvm") version "2.4.21"
-	application
+    kotlin("jvm") version "2.4.21"
+    application
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
 }
 
 group = "com.demo.rag"
 version = "0.0.1-SNAPSHOT"
 
 java {
-	toolchain {
-		languageVersion = JavaLanguageVersion.of(21)
-	}
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
 }
 
 repositories {
-	mavenCentral()
+    mavenCentral()
 }
 
 dependencies {
-	implementation("tools.jackson.module:jackson-module-kotlin:3.1.8")
-	implementation("tools.jackson.dataformat:jackson-dataformat-yaml:3.1.8")
-	testImplementation(kotlin("test"))
+    implementation("tools.jackson.module:jackson-module-kotlin:3.1.8")
+    implementation("tools.jackson.dataformat:jackson-dataformat-yaml:3.1.8")
+    testImplementation(kotlin("test"))
 }
 
 tasks.test {
-	useJUnitPlatform()
+    useJUnitPlatform()
+    testLogging {
+        events("passed", "skipped", "failed")
+        exceptionFormat = org.gradle.api.tasks.testing.logging.TestExceptionFormat.FULL
+    }
 }
 
 application {
-	mainClass = "com.demo.rag.happiness.eval.MainKt"
+    mainClass = "com.demo.rag.happiness.eval.MainKt"
 }
 
 tasks.named<JavaExec>("run") {
-	// Relative paths (data/…) resolve from the project folder, whatever directory Gradle is launched from
-	workingDir = projectDir
+    // Relative paths (data/…) resolve from the project folder, whatever directory Gradle is launched from
+    workingDir = projectDir
 }

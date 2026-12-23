@@ -16,32 +16,38 @@ class OllamaLlmClient(
     @Value("\${ollama.url}") ollamaUrl: String,
     @Value("\${ollama.chat-model}") private val chatModel: String,
 ) : LlmClient {
-
     private val restClient = restClientBuilder.baseUrl(ollamaUrl).build()
 
-    override fun prompt(systemPrompt: String, userMessage: String): String {
+    override fun prompt(
+        systemPrompt: String,
+        userMessage: String,
+    ): String {
         require(systemPrompt.isNotBlank()) { "System prompt must not be blank" }
         require(userMessage.isNotBlank()) { "User message must not be blank" }
 
-        val request = OllamaPromptRequestDto(
-            model = chatModel,
-            messages = listOf(
-                OllamaMessageDto(role = "system", content = systemPrompt),
-                OllamaMessageDto(role = "user", content = userMessage),
-            ),
-            options = OllamaOptionsDto(temperature = TEMPERATURE, seed = SEED, numCtx = CONTEXT_WINDOW),
-        )
+        val request =
+            OllamaPromptRequestDto(
+                model = chatModel,
+                messages =
+                    listOf(
+                        OllamaMessageDto(role = "system", content = systemPrompt),
+                        OllamaMessageDto(role = "user", content = userMessage),
+                    ),
+                options = OllamaOptionsDto(temperature = TEMPERATURE, seed = SEED, numCtx = CONTEXT_WINDOW),
+            )
 
-        val response = try {
-            restClient.post()
-                .uri("/api/chat")
-                .contentType(MediaType.APPLICATION_JSON)
-                .body(request)
-                .retrieve()
-                .body(OllamaPromptResponseDto::class.java)
-        } catch (e: RestClientException) {
-            throw LlmException("Ollama /api/chat call failed with model $chatModel", e)
-        }
+        val response =
+            try {
+                restClient
+                    .post()
+                    .uri("/api/chat")
+                    .contentType(MediaType.APPLICATION_JSON)
+                    .body(request)
+                    .retrieve()
+                    .body(OllamaPromptResponseDto::class.java)
+            } catch (e: RestClientException) {
+                throw LlmException("Ollama /api/chat call failed with model $chatModel", e)
+            }
 
         val content = response?.message?.content
         if (content.isNullOrBlank()) {

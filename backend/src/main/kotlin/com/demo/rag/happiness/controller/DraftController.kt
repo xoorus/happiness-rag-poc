@@ -24,8 +24,8 @@ data class DraftRequestDto(
 class DraftController(
     private val answerGenerationService: AnswerGenerationService,
 ) {
-
     @PostMapping
-    fun draft(@Valid @RequestBody request: DraftRequestDto): Draft =
-        answerGenerationService.draft(request.question, request.profile, request.limit)
+    fun draft(
+        @Valid @RequestBody request: DraftRequestDto,
+    ): Draft = answerGenerationService.draft(request.question, request.profile, request.limit)
 }

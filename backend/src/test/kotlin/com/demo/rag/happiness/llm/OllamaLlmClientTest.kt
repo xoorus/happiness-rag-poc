@@ -20,7 +20,6 @@ import kotlin.test.assertFailsWith
 import kotlin.test.assertIs
 
 class OllamaLlmClientTest {
-
     private lateinit var server: MockRestServiceServer
     private lateinit var client: OllamaLlmClient
 
@@ -28,16 +27,18 @@ class OllamaLlmClientTest {
     fun setUp() {
         val builder = RestClient.builder()
         server = MockRestServiceServer.bindTo(builder).build()
-        client = OllamaLlmClient(
-            restClientBuilder = builder,
-            ollamaUrl = OLLAMA_URL,
-            chatModel = MODEL,
-        )
+        client =
+            OllamaLlmClient(
+                restClientBuilder = builder,
+                ollamaUrl = OLLAMA_URL,
+                chatModel = MODEL,
+            )
     }
 
     @Test
     fun `prompt sends the system prompt and the user message and returns the answer`() {
-        server.expect(requestTo("$OLLAMA_URL/api/chat"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/chat"))
             .andExpect(method(HttpMethod.POST))
             .andExpect(
                 content().json(
@@ -52,14 +53,13 @@ class OllamaLlmClientTest {
                         { "role": "user", "content": "La perceuse ne démarre pas." }
                       ]
                     }
-                    """
-                )
-            )
-            .andRespond(
+                    """,
+                ),
+            ).andRespond(
                 withSuccess(
                     """{"message": {"role": "assistant", "content": "  Produit défectueux à la livraison ?\n"}}""",
                     MediaType.APPLICATION_JSON,
-                )
+                ),
             )
 
         val answer = client.prompt("Reformule la question.", "La perceuse ne démarre pas.")
@@ -77,7 +77,8 @@ class OllamaLlmClientTest {
 
     @Test
     fun `prompt wraps an Ollama server error in an LlmException`() {
-        server.expect(requestTo("$OLLAMA_URL/api/chat"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/chat"))
             .andRespond(withServerError())
 
         val exception = assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question") }
@@ -88,7 +89,8 @@ class OllamaLlmClientTest {
 
     @Test
     fun `prompt wraps an unreachable Ollama in an LlmException`() {
-        server.expect(requestTo("$OLLAMA_URL/api/chat"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/chat"))
             .andRespond(withException(IOException("Connection refused")))
 
         val exception = assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question") }
@@ -99,9 +101,10 @@ class OllamaLlmClientTest {
 
     @Test
     fun `prompt fails when Ollama returns an empty answer`() {
-        server.expect(requestTo("$OLLAMA_URL/api/chat"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/chat"))
             .andRespond(
-                withSuccess("""{"message": {"role": "assistant", "content": "   "}}""", MediaType.APPLICATION_JSON)
+                withSuccess("""{"message": {"role": "assistant", "content": "   "}}""", MediaType.APPLICATION_JSON),
             )
 
         val exception = assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question") }
@@ -112,7 +115,8 @@ class OllamaLlmClientTest {
 
     @Test
     fun `prompt fails when Ollama returns an empty body`() {
-        server.expect(requestTo("$OLLAMA_URL/api/chat"))
+        server
+            .expect(requestTo("$OLLAMA_URL/api/chat"))
             .andRespond(withSuccess())
 
         assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question") }

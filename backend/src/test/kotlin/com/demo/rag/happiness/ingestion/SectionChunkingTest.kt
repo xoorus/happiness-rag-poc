@@ -5,15 +5,15 @@ import kotlin.test.assertContains
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
 
-class MarkdownChunkerTest {
-
-    private val chunker = MarkdownChunker()
+class SectionChunkingTest {
+    private val chunker = SectionChunking()
 
     // ---------- chunk : API publique appelée par le service d'ingestion ----------
 
     @Test
     fun `chunk tags every chunk of the document with its documentId`() {
-        val markdown = """
+        val markdown =
+            """
             # Conditions générales de vente
 
             ## Article 6 – Livraison
@@ -21,17 +21,18 @@ class MarkdownChunkerTest {
 
             ## Article 9 – Échange de taille
             Échange sous 15 jours.
-        """.trimIndent()
+            """.trimIndent()
 
         val chunkedDocument = chunker.chunk("cgv", markdown)
 
         assertEquals(
             ChunkedDocument(
                 title = "Conditions générales de vente",
-                chunks = listOf(
-                    Chunk("cgv", listOf("Article 6 – Livraison"), "Livraison en France métropolitaine."),
-                    Chunk("cgv", listOf("Article 9 – Échange de taille"), "Échange sous 15 jours."),
-                ),
+                chunks =
+                    listOf(
+                        Chunk("cgv", listOf("Article 6 – Livraison"), "Livraison en France métropolitaine."),
+                        Chunk("cgv", listOf("Article 9 – Échange de taille"), "Échange sous 15 jours."),
+                    ),
             ),
             chunkedDocument,
         )
@@ -39,10 +40,11 @@ class MarkdownChunkerTest {
 
     @Test
     fun `chunk rejects a document without a title line`() {
-        val markdown = """
+        val markdown =
+            """
             ## Article 6 – Livraison
             Livraison en France métropolitaine.
-        """.trimIndent()
+            """.trimIndent()
 
         val exception = assertFailsWith<IllegalArgumentException> { chunker.chunk("sans-titre", markdown) }
 
@@ -53,14 +55,15 @@ class MarkdownChunkerTest {
 
     @Test
     fun `split cuts the markdown into one chunk per level 2 heading`() {
-        val markdown = """
+        val markdown =
+            """
             ## Article 6 – Livraison
             Livraison en France métropolitaine.
             Frais : 6,90 €.
 
             ## Article 9 – Échange de taille
             Échange sous 15 jours.
-        """.trimIndent()
+            """.trimIndent()
 
         val chunks = chunker.split(DOCUMENT_ID, markdown)
 
@@ -83,7 +86,8 @@ class MarkdownChunkerTest {
 
     @Test
     fun `split keeps the full heading path for level 3 headings`() {
-        val markdown = """
+        val markdown =
+            """
             ## Article 6 – Livraison
             Livraison en France métropolitaine.
 
@@ -97,7 +101,7 @@ class MarkdownChunkerTest {
 
             ## Article 8 – Produit défectueux
             Relivraison du même produit.
-        """.trimIndent()
+            """.trimIndent()
 
         val chunks = chunker.split(DOCUMENT_ID, markdown)
 
@@ -115,14 +119,15 @@ class MarkdownChunkerTest {
 
     @Test
     fun `split keeps the text before the first level 2 heading as a chunk without headings`() {
-        val markdown = """
+        val markdown =
+            """
             # Perceuse-visseuse sans fil Hapi PV-18
 
             Référence : HT-PV18-2B. Prix : 129,90 € TTC.
 
             ## Présentation
             Perceuse-visseuse 18 V.
-        """.trimIndent()
+            """.trimIndent()
 
         val chunks = chunker.split(DOCUMENT_ID, markdown)
 
@@ -138,14 +143,15 @@ class MarkdownChunkerTest {
 
     @Test
     fun `split ignores sections without content`() {
-        val markdown = """
+        val markdown =
+            """
             # Conditions générales de vente
 
             ## Article 7 – Rétractation et retours
 
             ### 7.1 Droit de rétractation
             Rétractation sous 6 semaines.
-        """.trimIndent()
+            """.trimIndent()
 
         val chunks = chunker.split(DOCUMENT_ID, markdown)
 

@@ -14,17 +14,20 @@ class DraftEvaluation(
     private val questions: List<EvalQuestion>,
     private val totalsOnly: Boolean,
 ) {
-
-    fun run(header: RunHeader, resultsDir: Path) {
+    fun run(
+        header: RunHeader,
+        resultsDir: Path,
+    ) {
         println("▶ Réindexation des documents")
         backendClient.reindex()
 
         println("▶ Rédaction de ${questions.size} brouillons (profil $PROFILE)")
-        val drafts = questions.mapIndexed { index, question ->
-            val (draft, latency) = measureTimedValue { backendClient.draft(question.question, PROFILE, PASSAGES) }
-            println("  ${index + 1}/${questions.size}")
-            ScoredDraft(question, draft, DraftRules.check(question, draft), latency)
-        }
+        val drafts =
+            questions.mapIndexed { index, question ->
+                val (draft, latency) = measureTimedValue { backendClient.draft(question.question, PROFILE, PASSAGES) }
+                println("  ${index + 1}/${questions.size}")
+                ScoredDraft(question, draft, DraftRules.check(question, draft), latency)
+            }
 
         val totals = DraftReport.totals(drafts)
         println()
@@ -35,19 +38,20 @@ class DraftEvaluation(
             println("▶ Totaux seulement : aucun rapport écrit")
             return
         }
-        val report = buildString {
-            appendLine("- Commit : ${header.commit.subject} (${header.commit.hash})")
-            appendLine("- Date : ${header.commit.date}")
-            appendLine("- Questions : ${header.questionsFileName}")
-            appendLine()
-            appendLine("```")
-            totals.forEach { appendLine(it) }
-            appendLine("```")
-            drafts.forEach {
+        val report =
+            buildString {
+                appendLine("- Commit : ${header.commit.subject} (${header.commit.hash})")
+                appendLine("- Date : ${header.commit.date}")
+                appendLine("- Questions : ${header.questionsFileName}")
                 appendLine()
-                append(DraftReport.details(it))
+                appendLine("```")
+                totals.forEach { appendLine(it) }
+                appendLine("```")
+                drafts.forEach {
+                    appendLine()
+                    append(DraftReport.details(it))
+                }
             }
-        }
         resultsDir.createDirectories()
         val file = resultsDir.resolve("drafts.md")
         file.writeText(report)

@@ -5,8 +5,10 @@ import org.springframework.stereotype.Component
 
 @Component
 class ReciprocalRankFusionImpl : ReciprocalRankFusion {
-
-    override fun merge(resultLists: List<List<RetrievedChunk>>, limit: Long): List<FusedChunk> {
+    override fun merge(
+        resultLists: List<List<RetrievedChunk>>,
+        limit: Long,
+    ): List<FusedChunk> {
         val scores = mutableMapOf<Long, Double>()
         val closestChunks = mutableMapOf<Long, RetrievedChunk>()
 
@@ -14,7 +16,15 @@ class ReciprocalRankFusionImpl : ReciprocalRankFusion {
             results.forEachIndexed { index, chunk ->
                 val rank = index + 1
                 scores.merge(chunk.id, 1.0 / (RANK_CONSTANT + rank), Double::plus)
-                closestChunks.merge(chunk.id, chunk) { kept, other -> if (other.distance != null && (kept.distance == null || other.distance < kept.distance)) other else kept }
+                closestChunks.merge(chunk.id, chunk) { kept, other ->
+                    if (other.distance != null &&
+                        (kept.distance == null || other.distance < kept.distance)
+                    ) {
+                        other
+                    } else {
+                        kept
+                    }
+                }
             }
         }
 

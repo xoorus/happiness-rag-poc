@@ -15,7 +15,6 @@ class EmbeddingServiceImpl(
     @Value("\${ollama.truncate}") private val truncate: Boolean,
     @Value("\${ollama.embedding-model}") private val embeddingModel: String,
 ) : EmbeddingService {
-
     private val restClient = restClientBuilder.baseUrl(ollamaUrl).build()
 
     override fun embedQuery(query: String): Embedding {
@@ -30,28 +29,30 @@ class EmbeddingServiceImpl(
         require(documents.isNotEmpty()) { "Documents must not be empty" }
 
         return callOllama(
-            documents.map { documentTemplate.replace("{title}", it.title).replace("{text}", it.content) }
+            documents.map { documentTemplate.replace("{title}", it.title).replace("{text}", it.content) },
         )
     }
 
     private fun callOllama(inputs: List<String>): List<Embedding> {
-        val response = try {
-            restClient.post()
-                .uri("/api/embed")
-                .contentType(MediaType.APPLICATION_JSON)
-                .body(OllamaEmbedRequestDto(embeddingModel, inputs, truncate))
-                .retrieve()
-                .body(OllamaEmbedResponseDto::class.java)
-        } catch (e: RestClientException) {
-            throw EmbeddingException("Ollama /api/embed call failed for ${inputs.size} input(s)", e)
-        }
+        val response =
+            try {
+                restClient
+                    .post()
+                    .uri("/api/embed")
+                    .contentType(MediaType.APPLICATION_JSON)
+                    .body(OllamaEmbedRequestDto(embeddingModel, inputs, truncate))
+                    .retrieve()
+                    .body(OllamaEmbedResponseDto::class.java)
+            } catch (e: RestClientException) {
+                throw EmbeddingException("Ollama /api/embed call failed for ${inputs.size} input(s)", e)
+            }
 
         if (response == null) {
             throw EmbeddingException("Ollama /api/embed returned an empty body for ${inputs.size} input(s)")
         }
         if (response.embeddings.size != inputs.size) {
             throw EmbeddingException(
-                "Ollama /api/embed returned ${response.embeddings.size} embedding(s) for ${inputs.size} input(s)"
+                "Ollama /api/embed returned ${response.embeddings.size} embedding(s) for ${inputs.size} input(s)",
             )
         }
 

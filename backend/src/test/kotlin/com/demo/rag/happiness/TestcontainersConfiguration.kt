@@ -8,11 +8,8 @@ import org.testcontainers.utility.DockerImageName
 
 @TestConfiguration(proxyBeanMethods = false)
 class TestcontainersConfiguration {
-
-	@Bean
-	@ServiceConnection
-	fun postgresContainer(): PostgreSQLContainer {
-		return PostgreSQLContainer(DockerImageName.parse("pgvector/pgvector:0.8.7-pg19-trixie").asCompatibleSubstituteFor("postgres"))
-	}
-
+    @Bean
+    @ServiceConnection
+    fun postgresContainer(): PostgreSQLContainer =
+        PostgreSQLContainer(DockerImageName.parse("pgvector/pgvector:0.8.7-pg19-trixie").asCompatibleSubstituteFor("postgres"))
 }

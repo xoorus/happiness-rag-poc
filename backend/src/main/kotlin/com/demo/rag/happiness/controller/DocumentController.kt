@@ -13,10 +13,11 @@ import org.springframework.web.bind.annotation.RestController
 class DocumentController(
     private val documentCatalog: DocumentCatalog,
 ) {
-
     @GetMapping
     fun list(): List<DocumentSummary> = documentCatalog.list()
 
     @GetMapping("/{id}")
-    fun get(@PathVariable id: String): Document = documentCatalog.get(id)
+    fun get(
+        @PathVariable id: String,
+    ): Document = documentCatalog.get(id)
 }

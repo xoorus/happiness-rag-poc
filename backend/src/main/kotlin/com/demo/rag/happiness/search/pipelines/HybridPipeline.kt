@@ -1,10 +1,10 @@
 package com.demo.rag.happiness.search.pipelines
 
-import com.demo.rag.happiness.search.rrf.ReciprocalRankFusion
-import com.demo.rag.happiness.search.retrieval.VectorRetrievalService
 import com.demo.rag.happiness.search.SearchHit
 import com.demo.rag.happiness.search.SearchPipeline
+import com.demo.rag.happiness.search.retrieval.VectorRetrievalService
 import com.demo.rag.happiness.search.retrieval.WordingRetrievalService
+import com.demo.rag.happiness.search.rrf.ReciprocalRankFusion
 import org.slf4j.LoggerFactory
 import org.springframework.stereotype.Service
 
@@ -14,13 +14,14 @@ class HybridPipeline(
     private val wordingRetrieval: WordingRetrievalService,
     private val reciprocalRankFusion: ReciprocalRankFusion,
 ) : SearchPipeline {
-
     override val profile = "hybrid-rrf"
 
     private val log = LoggerFactory.getLogger(javaClass)
 
-    override fun search(question: String, limit: Long): List<SearchHit> {
-
+    override fun search(
+        question: String,
+        limit: Long,
+    ): List<SearchHit> {
         val rawQuestionResults = vectorRetrievalService.search(question, CANDIDATES_PER_QUERY)
 
         val wordingRetrievalResults = wordingRetrieval.searchByWords(question, CANDIDATES_PER_QUERY)
@@ -36,5 +37,4 @@ class HybridPipeline(
         // to be lifted by the other one. 20 is also the backend's own maximum for `limit`.
         private const val CANDIDATES_PER_QUERY = 20L
     }
-
 }

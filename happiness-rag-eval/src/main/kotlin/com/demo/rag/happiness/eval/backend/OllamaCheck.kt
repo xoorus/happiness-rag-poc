@@ -14,7 +14,6 @@ class OllamaCheck(
     private val embeddingModel: String,
     private val httpClient: HttpClient,
 ) {
-
     fun verify() {
         println("▶ Vérification d'Ollama ($ollamaUrl)")
         val installedModels = fetchInstalledModels()
@@ -25,15 +24,18 @@ class OllamaCheck(
     }
 
     private fun fetchInstalledModels(): String {
-        val request = HttpRequest.newBuilder(URI.create("$ollamaUrl/api/tags"))
-            .timeout(Duration.ofSeconds(5))
-            .GET()
-            .build()
-        val response = try {
-            httpClient.send(request, HttpResponse.BodyHandlers.ofString())
-        } catch (e: IOException) {
-            throw PrerequisiteException("Ollama ne répond pas sur $ollamaUrl. Lance-le puis relance l'éval.", e)
-        }
+        val request =
+            HttpRequest
+                .newBuilder(URI.create("$ollamaUrl/api/tags"))
+                .timeout(Duration.ofSeconds(5))
+                .GET()
+                .build()
+        val response =
+            try {
+                httpClient.send(request, HttpResponse.BodyHandlers.ofString())
+            } catch (e: IOException) {
+                throw PrerequisiteException("Ollama ne répond pas sur $ollamaUrl. Lance-le puis relance l'éval.", e)
+            }
         if (response.statusCode() != 200) {
             throw PrerequisiteException("Ollama a répondu ${response.statusCode()} sur /api/tags")
         }

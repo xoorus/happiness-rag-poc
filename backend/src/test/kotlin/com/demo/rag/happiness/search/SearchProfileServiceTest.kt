@@ -1,12 +1,11 @@
 package com.demo.rag.happiness.search
 
 import com.demo.rag.happiness.vectorstore.RetrievedChunk
+import org.junit.jupiter.api.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
-import org.junit.jupiter.api.Test
 
 class SearchProfileServiceTest {
-
     private val baseline = FakePipeline("baseline", hit(id = 1))
     private val multiQuery = FakePipeline("multiquery-rrf", hit(id = 2))
     private val service = SearchProfileService(listOf(multiQuery, baseline))
@@ -21,9 +20,10 @@ class SearchProfileServiceTest {
 
     @Test
     fun `an unknown profile is rejected without running any search`() {
-        val exception = assertFailsWith<UnknownSearchProfileException> {
-            service.search("multiquery", "question", limit = 5)
-        }
+        val exception =
+            assertFailsWith<UnknownSearchProfileException> {
+                service.search("multiquery", "question", limit = 5)
+            }
 
         assertEquals("Unknown search profile \"multiquery\" (available: baseline, multiquery-rrf)", exception.message)
         assertEquals(0, baseline.calls + multiQuery.calls)
@@ -31,10 +31,16 @@ class SearchProfileServiceTest {
 
     private fun hit(id: Long) = SearchHit(RetrievedChunk(id, "doc", listOf("Section"), "Contenu", 0.5), score = null)
 
-    private class FakePipeline(override val profile: String, private val hit: SearchHit) : SearchPipeline {
+    private class FakePipeline(
+        override val profile: String,
+        private val hit: SearchHit,
+    ) : SearchPipeline {
         var calls = 0
 
-        override fun search(question: String, limit: Long): List<SearchHit> {
+        override fun search(
+            question: String,
+            limit: Long,
+        ): List<SearchHit> {
             calls++
             return listOf(hit)
         }

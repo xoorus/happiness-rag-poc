@@ -5,11 +5,11 @@ import com.demo.rag.happiness.vectorstore.VectorStoreService
 import org.springframework.stereotype.Component
 
 @Component
-class WordingRetrievalService (
-    private val vectorStoreService: VectorStoreService
+class WordingRetrievalService(
+    private val vectorStoreService: VectorStoreService,
 ) {
-
-    fun searchByWords(question: String, limit: Long): List<RetrievedChunk> {
-        return vectorStoreService.searchByWords(question, limit)
-    }
+    fun searchByWords(
+        question: String,
+        limit: Long,
+    ): List<RetrievedChunk> = vectorStoreService.searchByWords(question, limit)
 }

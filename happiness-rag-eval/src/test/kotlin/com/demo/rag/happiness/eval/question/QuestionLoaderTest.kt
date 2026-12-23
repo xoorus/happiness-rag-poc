@@ -1,14 +1,13 @@
 package com.demo.rag.happiness.eval.question
 
 import com.demo.rag.happiness.eval.yamlMapper
+import org.junit.jupiter.api.io.TempDir
 import java.nio.file.Path
 import kotlin.io.path.writeText
 import kotlin.test.Test
 import kotlin.test.assertEquals
-import org.junit.jupiter.api.io.TempDir
 
 class QuestionLoaderTest {
-
     @TempDir
     private lateinit var directory: Path
 

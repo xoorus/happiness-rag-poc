@@ -4,7 +4,6 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 
 class ScorerTest {
-
     @Test
     fun `outcome is the rank of the expected key among the results`() {
         val needs = listOf(listOf("cgv > Article 9 – Échange de taille"))
@@ -57,12 +56,13 @@ class ScorerTest {
 
     @Test
     fun `recall counts hits within k and leaves out questions without an expected answer`() {
-        val outcomes = listOf(
-            QuestionOutcome.Found(rank = 1),
-            QuestionOutcome.Found(rank = 9),
-            QuestionOutcome.NotFound,
-            QuestionOutcome.NoExpectedAnswer,
-        )
+        val outcomes =
+            listOf(
+                QuestionOutcome.Found(rank = 1),
+                QuestionOutcome.Found(rank = 9),
+                QuestionOutcome.NotFound,
+                QuestionOutcome.NoExpectedAnswer,
+            )
 
         val recall = Scorer.recallAt(5, outcomes)
 
@@ -71,12 +71,13 @@ class ScorerTest {
 
     @Test
     fun `mean reciprocal rank counts a passage never found as zero and leaves out questions without an expected answer`() {
-        val outcomes = listOf(
-            QuestionOutcome.Found(rank = 1),
-            QuestionOutcome.Found(rank = 2),
-            QuestionOutcome.NotFound,
-            QuestionOutcome.NoExpectedAnswer,
-        )
+        val outcomes =
+            listOf(
+                QuestionOutcome.Found(rank = 1),
+                QuestionOutcome.Found(rank = 2),
+                QuestionOutcome.NotFound,
+                QuestionOutcome.NoExpectedAnswer,
+            )
 
         val meanReciprocalRank = Scorer.meanReciprocalRank(outcomes)
 
