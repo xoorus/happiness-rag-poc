@@ -2,11 +2,13 @@ package com.demo.rag.happiness.generation
 
 import com.demo.rag.happiness.documents.DocumentCatalog
 import com.demo.rag.happiness.ingestion.SectionChunking
+import com.demo.rag.happiness.llm.LlmCall
 import com.demo.rag.happiness.llm.LlmClient
 import com.demo.rag.happiness.search.SearchHit
 import com.demo.rag.happiness.search.SearchPipeline
 import com.demo.rag.happiness.search.SearchProfileService
 import com.demo.rag.happiness.vectorstore.RetrievedChunk
+import io.micrometer.core.instrument.simple.SimpleMeterRegistry
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.io.TempDir
 import java.nio.file.Path
@@ -21,6 +23,7 @@ class AnswerGenerationServiceTest {
 
     private var llmCalls = 0
     private var userMessage = ""
+    private val registry = SimpleMeterRegistry()
 
     @Test
     fun `draft returns the email and marks the cited passages`() {
@@ -34,6 +37,18 @@ class AnswerGenerationServiceTest {
         assertEquals(listOf(true, false, true), draft.sources.map { it.cited })
         assertEquals("Conditions générales", draft.sources.first().documentTitle)
         assertContains(userMessage, "[2] Conditions générales > Section 2\nContenu 2")
+    }
+
+    @Test
+    fun `a number absent from the search is counted as needing a human review`() {
+        directory.resolve("cgv.md").writeText("# Conditions générales\n\nTexte.")
+        val service = service(answer = "Garantie de 2 ans [1].", chunks = listOf(chunk(1)))
+
+        val draft = service.draft("Garanti ?", "baseline", 5)
+
+        assertEquals(ReviewStatus.NEED_HUMAN_REVIEW, draft.review.status)
+        val counter = registry.get("rag.draft.review").tags("model", "test-model", "status", "NEED_HUMAN_REVIEW").counter()
+        assertEquals(1.0, counter.count())
     }
 
     @Test
@@ -62,9 +77,12 @@ class AnswerGenerationServiceTest {
             }
         val llm =
             object : LlmClient {
+                override val model = "test-model"
+
                 override fun prompt(
                     systemPrompt: String,
                     userMessage: String,
+                    call: LlmCall,
                 ): String {
                     llmCalls++
                     this@AnswerGenerationServiceTest.userMessage = userMessage
@@ -72,6 +90,7 @@ class AnswerGenerationServiceTest {
                 }
             }
         val catalog = DocumentCatalog(directory.toString(), SectionChunking())
-        return AnswerGenerationService(SearchProfileService(listOf(pipeline)), catalog, PromptBuilder(), llm)
+        val search = SearchProfileService(listOf(pipeline), registry)
+        return AnswerGenerationService(search, catalog, PromptBuilder(), llm, DraftValidator(), registry)
     }
 }

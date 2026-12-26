@@ -1,6 +1,7 @@
 package com.demo.rag.happiness.search
 
 import com.demo.rag.happiness.vectorstore.RetrievedChunk
+import io.micrometer.core.instrument.simple.SimpleMeterRegistry
 import org.junit.jupiter.api.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
@@ -8,7 +9,7 @@ import kotlin.test.assertFailsWith
 class SearchProfileServiceTest {
     private val baseline = FakePipeline("baseline", hit(id = 1))
     private val multiQuery = FakePipeline("multiquery-rrf", hit(id = 2))
-    private val service = SearchProfileService(listOf(multiQuery, baseline))
+    private val service = SearchProfileService(listOf(multiQuery, baseline), SimpleMeterRegistry())
 
     @Test
     fun `search runs only the pipeline of the requested profile`() {

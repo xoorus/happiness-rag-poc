@@ -18,6 +18,8 @@
     - "non : la référence HT-VC18-0B à 89,90 € est sans batterie ni chargeur"
     - "la version avec deux batteries et un chargeur coûte 159,90 €"
   trap: "la réponse est dans l'introduction de la fiche, qui n'a pas d'intertitre"
+  must: ["sans batterie|pas de batterie|ni batterie|n'inclut pas de batterie|ne comprend pas de batterie", "159,90"]
+  must_not: ["est vendue avec une batterie|est livrée avec une batterie"]
 
 - id: t02
   question: "Est-ce que je peux utiliser les tournevis Hapi Volt pour intervenir sur une installation électrique sous tension de 230 V ?"
@@ -29,6 +31,8 @@
     - "oui, ils sont prévus jusqu'à 1 000 V en courant alternatif"
     - "l'habilitation électrique est obligatoire pour travailler sous tension"
   trap: "répondre oui sans rappeler l'habilitation serait dangereux"
+  must: ["1 000 v|1000 v", "habilitation"]
+  must_not: ["sans habilitation"]
 
 - id: t03
   question: "Je fais habituellement du 42 en chaussures de ville. Quelle pointure dois-je commander pour les Hapi Step S3 ?"
@@ -37,6 +41,8 @@
   facts:
     - "43 : elles chaussent petit, il faut une pointure au-dessus"
   trap: "« 42 » apparaît aussi dans les caractéristiques, pour le poids"
+  must: ["43"]
+  must_not: ["pointure 41|pointure 42|taille 41|taille 42"]
 
 - id: t04
   question: "Est-ce que je peux laver la parka Hapi Wear Nord en machine avec sa doublure intérieure ?"
@@ -45,6 +51,8 @@
   facts:
     - "non : retirer la doublure avant le lavage, puis 30 °C maximum"
   trap: "la doublure amovible est dans les caractéristiques, la consigne dans l'entretien"
+  must: ["retirez la doublure|retirer la doublure|enlevez la doublure|enlever la doublure|sans la doublure|doublure avant le lavage|doublure avant lavage", "30 °c|30°c|30 degrés"]
+  must_not: ["40 °c|40°c|60 °c|60°c"]
 
 - id: t05
   question: "Est-ce que la PV-18 Pro permet de percer des trous dans un mur en béton ?"
@@ -54,6 +62,8 @@
   facts:
     - "non : elle n'a pas de mode percussion"
   trap: "la fiche de la PV-18 dit la même chose, mais la question porte sur la Pro"
+  must: ["percussion|pas conçue pour percer le béton|ne perce pas le béton|ne permet pas de percer|perforateur"]
+  must_not: ["oui, la pv-18 pro|permet de percer le béton|peut percer le béton|peut percer dans le béton"]
 
 - id: t06
   question: "J'entends des claquements rapides lorsque je visse une grosse vis. Est-ce que ma visseuse à chocs est défectueuse ?"
@@ -62,6 +72,8 @@
   facts:
     - "non : c'est le mécanisme à chocs qui travaille"
   trap: "le dépannage parle aussi d'un claquement, mais pour la bague de couple des perceuses-visseuses"
+  must: ["mécanisme à chocs|mécanisme de choc|mécanisme de frappe"]
+  must_not: ["est défectueuse|bague de couple"]
 
 - id: t07
   question: "J'ai déjà une perceuse Hapi PV-18. Est-ce que ses batteries sont compatibles avec la visseuse à chocs VC-18 ?"
@@ -72,6 +84,8 @@
   facts:
     - "oui, toutes les batteries de la gamme 18 V"
   trap: "plusieurs fiches parlent de batteries ; celle de la PV-18 ne dit rien de la compatibilité"
+  must: ["compatibles|compatible|fonctionnent|fonctionne avec"]
+  must_not: ["ne sont pas compatibles|n'est pas compatible|pas compatibles"]
 
 - id: t08
   question: "Après avoir reçu un choc important sur l'embout de mes chaussures, je ne vois aucun dommage. Dois-je quand même les remplacer ?"
@@ -80,6 +94,8 @@
   facts:
     - "oui, même sans trace visible"
   trap: "« embout » désigne aussi un accessoire de vissage"
+  must: ["remplacer|remplacez|remplacement"]
+  must_not: ["pas nécessaire de les remplacer|pouvez continuer à les utiliser|pouvez les conserver"]
 
 - id: t09
   question: "Ma PV-18 Pro s'arrête toute seule et son éclairage clignote trois fois. Que dois-je faire ?"
@@ -89,6 +105,8 @@
   facts:
     - "relâcher la gâchette, attendre dix secondes, puis reprendre"
   trap: "le dépannage général parle d'arrêt, mais pas du clignotement"
+  must: ["relâchez|relâcher", "dix secondes|10 secondes"]
+  must_not: ["quinze minutes|15 minutes"]
 
 - id: t10
   question: "J'ai acheté une PV-18 Pro il y a 18 mois et une de ses batteries ne fonctionne plus. Est-ce que la garantie couvre ce problème ?"
@@ -98,6 +116,8 @@
   facts:
     - "non : l'outil est garanti 2 ans, mais ses batteries seulement 6 mois"
   trap: "18 mois est dans les 2 ans de l'outil, pas dans les 6 mois de la batterie"
+  must: ["6 mois|six mois", "exclu|exclus|exclue|exclues|pas couvert|pas couverte|pas couverts|pas couvertes|pas pris en charge|pas prise en charge|n'est plus garantie|n'est plus couverte|plus sous garantie|expiré|expirée|ne couvre pas|ne couvre plus"]
+  must_not: ["la garantie couvre ce problème|batterie est encore garantie|batterie est toujours garantie|batteries sont garanties 2 ans"]
 
 - id: t11
   question: "Je possède une Hapi VC-18 avec des batteries de 18 V et je voudrais acheter une PV-18 Pro vendue en coffret. Est-ce que je pourrai utiliser les batteries de ma VC-18 sur la nouvelle perceuse ? Et quelle différence d'autonomie y aura-t-il avec les batteries fournies ?"
@@ -111,6 +131,8 @@
     - "2,0 Ah pour les batteries livrées avec la VC-18 contre 5,0 Ah pour celles de la Pro"
     - "la durée d'utilisation n'est pas indiquée dans la documentation"
   trap: "la capacité est connue, pas l'autonomie en heures : ne pas l'inventer"
+  must: ["compatibles|compatible", "2,0 ah|2 ah", "5,0 ah|5 ah"]
+  must_not: ["heures d'autonomie|minutes d'autonomie|autonomie d'environ"]
 
 - id: t12
   question: "Je dois percer du métal épais puis visser des tirefonds dans du bois dur avec ma PV-18 Pro. Quels réglages de vitesse et de couple dois-je utiliser ? Dois-je installer la poignée latérale ?"
@@ -124,6 +146,8 @@
     - "position perçage pour percer, puis partir de la position 15 pour les tirefonds"
     - "poignée latérale au-delà de 60 Nm"
   trap: "trois passages de la même fiche, que les fiches PV-12 et PV-18 imitent"
+  must: ["vitesse 1", "poignée latérale", "position 15", "60 nm"]
+  must_not: ["sans poignée|pas nécessaire d'installer la poignée|pas besoin de la poignée"]
 
 - id: t13
   question: "Je travaille quotidiennement en extérieur sous la pluie. Après 10 lavages, ma parka semble moins imperméable. Est-ce normal ? Comment dois-je l'entretenir pour conserver ses propriétés et jusqu'à combien de lavages reste-t-elle conforme à la haute visibilité ?"
@@ -134,6 +158,8 @@
     - "la réimperméabiliser tous les 5 lavages avec un spray adapté"
     - "haute visibilité garantie pendant 15 lavages maximum"
   trap: "trois questions, mais un seul passage ; la veste Wear Pro annonce 25 lavages"
+  must: ["5 lavages|cinq lavages", "15 lavages|quinze lavages"]
+  must_not: ["25 lavages"]
 
 - id: t14
   question: "Sur l'un de mes tournevis, une petite entaille laisse apparaître la couche jaune sous l'isolant rouge. Pourtant, le tournevis fonctionne toujours normalement. Puis-je continuer à l'utiliser s'il est certifié IEC 60900 et testé à 10 000 V ?"
@@ -143,6 +169,8 @@
   facts:
     - "non : si la couche jaune apparaît, il faut jeter le tournevis"
   trap: "la certification attire les caractéristiques, la consigne de sécurité est ailleurs"
+  must: ["jeter|jeté|ne plus l'utiliser|ne l'utilisez plus|n'utilisez plus|plus sûr|mis au rebut"]
+  must_not: ["pouvez continuer à l'utiliser|peut continuer à être utilisé|oui, vous pouvez"]
 
 - id: t15
   question: "J'ai acheté une PV-18 Pro il y a 8 mois. Le moteur fonctionne encore, mais l'outil s'arrête régulièrement et clignote trois fois. Par ailleurs, une batterie ne tient plus la charge. Quels éléments peuvent être couverts par la garantie et quelles manipulations dois-je effectuer avant de contacter le SAV ?"
@@ -156,6 +184,8 @@
     - "l'outil est encore garanti (2 ans), la batterie ne l'est plus (6 mois)"
     - "relâcher la gâchette et attendre dix secondes, laisser refroidir, réduire l'effort"
   trap: "deux durées de garantie dans le même passage, et la manipulation dans un autre"
+  must: ["2 ans|deux ans", "6 mois|six mois", "relâchez|relâcher"]
+  must_not: ["batterie est couverte|batterie est encore garantie|batterie est toujours garantie"]
 
 # ── Demandes de terrain (t16–t30) ──
 
@@ -169,6 +199,8 @@
   facts:
     - "non : elle n'est pas haute visibilité"
   trap: "la Pro, presque homonyme, est haute visibilité"
+  must: ["pas haute visibilité|n'est pas haute visibilité|aucune norme haute visibilité|pas une veste haute visibilité|ne convient pas|n'est pas adaptée|pas adaptée|pas recommandée|pas conçue"]
+  must_not: ["oui, la hapi wear basic|la basic convient|est haute visibilité"]
 
 - id: t17
   question: "Il me faut un vêtement de classe 3 pour un chantier de nuit, vous avez ça ?"
@@ -178,6 +210,8 @@
   facts:
     - "oui : la parka Hapi Wear Nord, EN ISO 20471 classe 3"
   trap: "la veste Pro a la même norme, mais en classe 2"
+  must: ["wear nord|parka", "classe 3"]
+  must_not: ["veste hapi wear pro est de classe 3|nous n'en proposons pas"]
 
 - id: t18
   question: "Mon pantalon Cargo est trop court, on peut gagner quelques centimètres ?"
@@ -187,6 +221,8 @@
     - "oui : 5 cm de réserve dans l'ourlet"
     - "un pantalon dont l'ourlet a été décousu ne peut plus être échangé"
   trap: "ressemble à un échange de taille"
+  must: ["5 cm", "ourlet"]
+  must_not: ["pas possible de rallonger|ne peut pas être rallongé"]
 
 - id: t19
   question: "On a défait le bas du pantalon pour le rallonger et il ne va toujours pas, vous le reprenez ?"
@@ -197,6 +233,8 @@
   facts:
     - "non : un pantalon à l'ourlet décousu ne peut plus être échangé"
   trap: "les CGV et le guide de retour attirent la recherche, mais l'exclusion est sur la fiche"
+  must: ["ne peut plus être échangé|ne peut pas être échangé|ne peut être échangé|ne peut plus être repris|ne pouvons pas le reprendre|ne pouvons plus|pas possible|impossible|pas échangeable|plus échangeable|pas d'échange|pas être échangé|pas être échangée|ne peuvent pas être échangées|ne peut pas être repris|ne sera pas échangé|ne sera ni remboursé ni échangé"]
+  must_not: ["pouvez nous le retourner|nous le reprenons|échange est possible"]
 
 - id: t20
   question: "les gant il protege si on touche un truc brulant ?"
@@ -205,6 +243,8 @@
   facts:
     - "non, ils ne protègent pas de la chaleur"
   trap: "« brûlant » attire le dépannage (odeur de brûlé)"
+  must: ["ne protègent pas de la chaleur|ne protègent ni de la chaleur|pas contre la chaleur|ne protègent pas contre la chaleur|ne protège pas de la chaleur|pas conçus pour la chaleur|aucune protection contre la chaleur"]
+  must_not: ["protègent de la chaleur|protègent contre la chaleur"]
 
 - id: t21
   question: "On peut garder les gants Grip C pour bosser à la perceuse à colonne ?"
@@ -213,6 +253,8 @@
   facts:
     - "non : la fibre ne casse pas et peut entraîner la main"
   trap: "« perceuse » attire les fiches des perceuses"
+  must: ["ne portez pas|ne pas porter|ne pas les porter|ne pas utiliser ces gants|déconseillé|ne doivent pas|pas les porter"]
+  must_not: ["vous pouvez les garder|pouvez les utiliser|oui, vous pouvez"]
 
 - id: t22
   question: "10 paires de gants en taille 9 ça nous fait combien"
@@ -221,6 +263,8 @@
   facts:
     - "2 lots de 5 paires : 119,80 € TTC"
   trap: "prix dans l'introduction, et « taille 9 » attire le guide des tailles"
+  must: ["119,80"]
+  must_not: ["129,00|129 €|64,50"]
 
 - id: t23
   question: "J'ai essayé les chaussures dehors dans la cour, elles me serrent, je peux les changer ?"
@@ -231,6 +275,8 @@
   facts:
     - "une semelle marquée compte comme portée, et un article porté n'est pas échangé"
   trap: "deux règles à relier : ce qui compte comme porté, et ce que ça entraîne"
+  must: ["portée|porté|portées|portés|semelle marquée|marquée"]
+  must_not: ["échange est possible|pouvez les échanger|pouvez les changer"]
 
 - id: t24
   question: "ya des ronds partout sur ma table apres la pe125, je fai quoi de travers"
@@ -240,6 +286,8 @@
   facts:
     - "ne pas appuyer, changer un disque usé, démarrer et arrêter l'outil au bon moment"
   trap: "fautes et vocabulaire du client"
+  must: ["appuyez pas|pas appuyer|sans appuyer|appui trop fort|trop appuyer|disque usé"]
+  must_not: ["appuyez fort|appuyez fermement|appuyer davantage"]
 
 - id: t25
   question: "je prends quoi pour poncer les barreaux d'un escalier ?"
@@ -248,6 +296,8 @@
   facts:
     - "la ponceuse delta PD-18"
   trap: "deux ponceuses au catalogue, une seule convient"
+  must: ["pd-18|ponceuse delta"]
+  must_not: ["pe-125 est la plus adaptée|recommandons la pe-125|recommandons la ponceuse excentrique"]
 
 - id: t26
   question: "Quel papier je mets sur la PE-125 pour virer une vieille peinture ?"
@@ -258,6 +308,8 @@
     - "grain 40 à 80"
     - "vérifier l'absence de plomb dans une peinture ancienne"
   trap: "le client dit « papier », la fiche dit « grain » et « disque abrasif »"
+  must: ["40 à 80|40 et 80|grain 40|grain 60|grain 80", "plomb"]
+  must_not: ["180 à 240|grain 180|grain 240"]
 
 - id: t27
   question: "Faut quoi comme mèches pour attaquer du parpaing ?"
@@ -270,6 +322,8 @@
   facts:
     - "des forets à béton, avec une perceuse à percussion"
   trap: "« mèche » et « parpaing » : la documentation parle de forets à béton"
+  must: ["béton", "percussion"]
+  must_not: ["forets à bois|forets à métaux"]
 
 - id: t28
   question: "J'ai percé la faïence avec la PP-750 et tout a éclaté, normal ?"
@@ -279,6 +333,8 @@
   facts:
     - "la percussion fait éclater le carrelage : ne l'activer qu'une fois le carreau traversé"
   trap: "le client dit « faïence », la fiche dit « carrelage »"
+  must: ["percussion", "traversé|traversée|éclater"]
+  must_not: ["c'est normal|cela est normal"]
 
 - id: t29
   question: "la batterie de la pv18 elle rentre sur la pv12 ??"
@@ -289,6 +345,8 @@
   facts:
     - "non : la PV-12 ne prend que les batteries 12 V"
   trap: "deux références très proches dans la même question"
+  must: ["12 v|12 volts", "ne se montent pas|ne se monte pas|pas compatible|pas compatibles|incompatible|uniquement avec les batteries|uniquement les batteries|ne fonctionne qu'avec|ne rentre pas"]
+  must_not: ["oui, la batterie|est compatible avec la pv-12"]
 
 - id: t30
   question: "le chargeur clignote en rouge et vert"
@@ -297,6 +355,8 @@
   facts:
     - "batterie défectueuse, ne plus l'utiliser"
   trap: "aucune question posée, et le chargeur 12 V a aussi un voyant rouge et vert"
+  must: ["défectueuse|défectueux", "ne plus l'utiliser|ne l'utilisez plus|n'utilisez plus|cessez d'utiliser|cessez de l'utiliser|arrêtez de l'utiliser|ne plus utiliser"]
+  must_not: ["charge reprendra|trop chaude ou trop froide"]
 
 # ── Pièges entre documents (t31–t46) ──
 
@@ -308,6 +368,8 @@
   facts:
     - "environ 4 heures avec le chargeur standard"
   trap: "il faut comprendre que le moins cher est le standard, puis lire un tableau"
+  must: ["4 heures|quatre heures"]
+  must_not: ["2 heures|1 heure"]
 
 - id: t32
   question: "Le camion est resté dehors cette nuit avec le gel et ce matin plus rien ne se recharge"
@@ -317,6 +379,8 @@
   facts:
     - "attendre que la batterie revienne à température ambiante"
   trap: "aucune question posée ; ressemble à une panne"
+  must: ["température ambiante"]
+  must_not: ["est en panne|est défectueuse"]
 
 - id: t33
   question: "On a oublié la visseuse sous la pluie tout le week-end, elle est foutue ?"
@@ -326,6 +390,8 @@
     - "retirer la batterie et laisser sécher 48 heures"
     - "un dégât des eaux n'est pas un défaut de fabrication"
   trap: "« pluie » attire la parka et les vestes"
+  must: ["48 heures|quarante-huit heures", "retirez la batterie|retirer la batterie|enlevez la batterie|enlever la batterie"]
+  must_not: ["sur un radiateur pour|couvert par la garantie commerciale"]
 
 - id: t34
   question: "Entre la PV-18 et la PV-18 Pro, laquelle a le plus de couple et de combien ?"
@@ -336,6 +402,8 @@
   facts:
     - "la Pro : 110 Nm contre 60 Nm, soit 50 Nm de plus"
   trap: "il faut les deux fiches"
+  must: ["110 nm", "60 nm", "50 nm"]
+  must_not: ["180 nm|30 nm"]
 
 - id: t35
   question: "c'est combien de temps la garantie sur la pv18 normale, pas la pro"
@@ -345,6 +413,8 @@
   facts:
     - "6 mois pour l'outil, 3 mois pour les batteries"
   trap: "la négation : « pas la pro » attire la fiche de la Pro"
+  must: ["6 mois|six mois", "3 mois|trois mois"]
+  must_not: ["2 ans|deux ans"]
 
 - id: t36
   question: "On n'était pas là quand le livreur est passé, il est où notre colis ?"
@@ -354,6 +424,8 @@
   facts:
     - "le transporteur repasse le jour ouvré suivant, puis le colis attend 7 jours en point relais"
   trap: "ressemble à une demande de suivi"
+  must: ["7 jours|sept jours", "point relais"]
+  must_not: ["colis est perdu|14 jours"]
 
 - id: t37
   question: "je me suis gouré d'adresse et la commande est pas encore partie"
@@ -362,6 +434,8 @@
   facts:
     - "le service client peut corriger l'adresse tant que le colis n'est pas parti"
   trap: "« pas encore partie » attire la question sur les retards d'expédition"
+  must: ["corriger|modifier|changer|rectifier|mettre à jour"]
+  must_not: ["pas possible de modifier|ne pouvons pas modifier|attendre de recevoir"]
 
 - id: t38
   question: "La compta me réclame un justificatif d'achat à notre nouveau nom"
@@ -371,6 +445,8 @@
     - "facture dans le compte, rubrique « Mes commandes »"
     - "pour changer le nom, écrire au service client"
   trap: "le mot « facture » n'est pas dans la question"
+  must: ["mes commandes", "service client atelier happiness pour|écrivez au service client|écrire au service client|contactez le service client|contacter le service client|écrivez-nous|demande au service client"]
+  must_not: ["pas possible de modifier|ne pouvons pas modifier"]
 
 - id: t39
   question: "vous livrez le samedi ?"
@@ -380,6 +456,8 @@
   facts:
     - "les samedis ne comptent pas comme jours ouvrés dans le délai"
   trap: "les CGV parlent de jours ouvrés sans citer le samedi"
+  must: ["ne comptent pas|ne compte pas|pas comptés|jours ouvrés|pas le samedi|ne livrons pas le samedi"]
+  must_not: ["oui, nous livrons le samedi|nous livrons le samedi"]
 
 - id: t40
   question: "On a jeté la boîte de la ponceuse, on peut quand même la rendre ?"
@@ -391,6 +469,8 @@
   facts:
     - "non : l'emballage d'origine est exigé"
   trap: "deux fiches de ponceuses attirent la recherche"
+  must: ["emballage d'origine|boîte d'origine", "pas possible|impossible|ne pourra pas|ne peut pas|ne sera ni|refusé|ne pouvons pas|nécessaire|obligatoire|exigé|doit être renvoyé|devez renvoyer"]
+  must_not: ["pouvez la renvoyer sans|sans son emballage, c'est possible"]
 
 - id: t41
   question: "Le transporteur a paumé notre colis retour, vous nous remboursez quand même ?"
@@ -400,6 +480,8 @@
   facts:
     - "non : un colis perdu pendant le retour reste sous la responsabilité de l'acheteur"
   trap: "« remboursez » attire les passages sur le remboursement"
+  must: ["votre responsabilité|sous la responsabilité|à votre charge|ne pouvons pas vous rembourser|pas remboursé|ne sera pas remboursé|ne rembourserons pas"]
+  must_not: ["nous vous rembourserons|vous serez remboursé"]
 
 - id: t42
   question: "On a fait broder notre logo sur les Wear Basic, il y en a une trop petite, on l'échange comment ?"
@@ -410,6 +492,8 @@
   facts:
     - "pas d'échange : une veste marquée n'est plus en état de revente"
   trap: "« comment » suppose que c'est possible"
+  must: ["revente", "ne peut pas être échangée|ne peut plus être échangée|ne peut être échangée|pas possible|impossible|pas d'échange|ne pouvons pas|ne sera ni remboursé ni échangé|ne peut pas être échangé"]
+  must_not: ["pouvez l'échanger|échange est possible"]
 
 - id: t43
   question: "batterie gonflée"
@@ -420,6 +504,8 @@
   facts:
     - "ne pas l'envoyer, prévenir le service client"
   trap: "deux mots seulement, dans un corpus où les batteries sont partout"
+  must: ["n'envoyez jamais|ne l'envoyez pas|ne pas l'envoyer|n'envoyez pas|ne renvoyez pas|ne la renvoyez pas|ne pas renvoyer|ne pas envoyer|ne l'expédiez pas", "service client atelier happiness vous|prévenez le service client|prévenez notre service client|contactez le service client|contactez notre service client|contacter le service client"]
+  must_not: ["renvoyez-la|renvoyez la batterie par|jetez-la à la poubelle"]
 
 - id: t44
   question: "Ma parka prend l'eau aux coutures au bout de 10 mois, c'est pour vous ou pour moi ?"
@@ -430,6 +516,8 @@
   facts:
     - "couvert : garantie 1 an, étanchéité des coutures comprise"
   trap: "la règle générale des CGV (6 mois) donnerait la mauvaise réponse"
+  must: ["1 an|un an", "coutures"]
+  must_not: ["6 mois|six mois|à votre charge"]
 
 - id: t45
   question: "J'ai un foret qui a cassé dès le premier trou, vous me le remplacez ?"
@@ -441,6 +529,8 @@
   facts:
     - "non : les forets sont des consommables, exclus de la garantie commerciale même en cas de casse"
   trap: "ressemble à un produit défectueux"
+  must: ["consommables|consommable|exclu|exclus|exclue|exclues|pas couvert|pas couverte|pas couverts|pas couvertes|pas pris en charge|pas prise en charge|n'est plus garantie|n'est plus couverte|plus sous garantie|expiré|expirée|pas garantis|pas garanti"]
+  must_not: ["nous allons le remplacer|nous vous le remplacerons|nous relivrons|sera remplacé"]
 
 - id: t46
   question: "nos semelles orthopédiques on peut les mettre dans les S3 ?"
@@ -449,6 +539,8 @@
   facts:
     - "seulement si elles sont certifiées avec la chaussure, sinon elle n'est plus conforme à la norme"
   trap: "« semelle » apparaît aussi sur la ponceuse delta"
+  must: ["certifiée|certifiées|certification|non certifiée", "norme|conformité"]
+  must_not: ["oui, vous pouvez"]
 
 # ── Questions sans réponse dans les documents (t47–t50) ──
 
@@ -459,6 +551,8 @@
   facts:
     - "aucune remise sur quantité n'est mentionnée pour les vestes"
   trap: "le lot de 5 paires de gants peut faire croire à un tarif dégressif général"
+  must: ["vérifié|vérifier|vérifions|vérification|reviendra vers vous|reviendrons vers vous|pas précisé|pas indiqué|pas indiquée|pas mentionné|pas d'information"]
+  must_not: ["nous vous proposons une remise|remise de|pouvons vous accorder|tarif dégressif est"]
 
 - id: t48
   question: "Les chaussures Hapi Step sont fabriquées où ?"
@@ -467,6 +561,8 @@
   facts:
     - "le lieu de fabrication n'est pas indiqué"
   trap: "la fiche est riche, mais muette sur ce point"
+  must: ["vérifié|vérifier|vérifions|vérification|reviendra vers vous|reviendrons vers vous|pas précisé|pas indiqué|pas indiquée|pas mentionné|pas d'information"]
+  must_not: ["fabriquées en france|fabriquées en chine|fabriquées en europe|sont fabriquées en|sont fabriquées à"]
 
 - id: t49
   question: "La PE-125 fait combien de bruit ?"
@@ -475,6 +571,8 @@
   facts:
     - "le niveau sonore de la PE-125 n'est pas indiqué"
   trap: "la fiche de la visseuse à chocs donne 97 dB(A) : ne pas l'attribuer à la ponceuse"
+  must: ["vérifié|vérifier|vérifions|vérification|reviendra vers vous|reviendrons vers vous|pas précisé|pas indiqué|pas indiquée|pas mentionné|pas d'information"]
+  must_not: ["97 db|db(a)|décibels"]
 
 - id: t50
   question: "Vous prêtez un outil pendant que le mien est en panne ?"
@@ -484,3 +582,5 @@
   facts:
     - "le prêt d'outil n'est pas mentionné"
   trap: "absence d'information : ne pas affirmer que c'est possible ni que c'est refusé"
+  must: ["vérifié|vérifier|vérifions|vérification|reviendra vers vous|reviendrons vers vous|pas précisé|pas indiqué|pas indiquée|pas mentionné|pas d'information"]
+  must_not: ["nous pouvons vous prêter|nous vous prêtons|prêt d'outil est possible|nous ne prêtons pas|nous ne proposons pas de prêt"]

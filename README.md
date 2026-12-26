@@ -193,6 +193,40 @@ Constats :
 - Sur Mac M4 Pro (100 % GPU, modèle déjà chargé), la génération est environ 2,8 fois plus lente que sur la RX 7700 XT (environ 23 tokens/s contre 65).
 - Modèle d'embedding `embeddinggemma` : vecteurs de **768 dimensions**.
 
+## Comparaison de petits LLM
+
+Mesures du 26 décembre 2026 sur le PC (RX 7700 XT, 12 Go) : 100 questions (50 de réglage et 50 gardées de côté), `temperature=0`, raisonnement coupé, **moyenne de deux passes**.
+
+Recherche simple (`baseline`) puis rédaction du brouillon. Quand deux valeurs sont données, ce sont les questions de réglage puis les questions gardées de côté.
+
+| | `qwen3:4b-instruct` | `ministral-3:3b` | `gemma3:4b` | `ministral-3:8b` |
+|---|---|---|---|---|
+| Durée moyenne d'un brouillon | 1,16 / 1,29 s | 1,01 / 1,14 s | 1,19 / 1,29 s | 1,81 / 1,98 s |
+| Vitesse (tokens/s) | 105 | 116 | 98 | 62 |
+| Mémoire du modèle (GPU) | 3,9 Go | 3,5 Go | 3,0 Go | 6,6 Go |
+| GPU (médiane) | 80 % | 75 % | 76 % | 83 % |
+| CPU total | 15 à 17 % | 16 % | 22 à 25 % | 17 à 20 % |
+| Valeurs attendues présentes (`must`, sur 100) | **76** | 71 | 53 | 71 |
+| Aucune valeur interdite (`must_not`, sur 100) | 95 | 97 | 97 | 99 |
+| Brouillons à relire (chiffre absent des sources) | 2 | 2 | 1 | 3 |
+
+Avec la question reformulée par le LLM (`multiquery-rrf`) :
+
+| | `qwen3:4b-instruct` | `ministral-3:3b` | `gemma3:4b` | `ministral-3:8b` |
+|---|---|---|---|---|
+| Bon passage dans le top 5 (sur 92) | 81 | 78 | 83 | **87** |
+| Questions où la reformulation ajoute un nombre (sur 100) | 0 | 23 | 16 | 7 |
+| Valeurs attendues présentes (`must`, sur 100) | **79** | 62 | 54 | 74 |
+
+Sans reformulation, le LLM n'intervient pas dans la recherche : 83/92 pour tous.
+
+Constats :
+- Le modèle qui retrouve le plus de passages (`ministral-3:8b`) n'est pas celui qui répond le mieux.
+- Passer de 3 à 8 milliards de paramètres (`ministral-3`) divise presque par deux la vitesse. La reformulation est meilleure, mais la rédaction à recherche égale ne change pas (71 `must`).
+- Les deux passes donnent des brouillons identiques et les mêmes scores ; les durées bougent de 0,03 s au plus. Cela ne mesure pas l'effet du choix des questions : sur 100 questions, un écart de quelques points reste fragile.
+
+`must` et `must_not` comparent du texte : une réponse juste formulée autrement compte comme un échec. La méthode et ses limites sont dans l'[ADR-004](docs/adr/004-validation-des-brouillons.md), le détail dans le [comparatif](backend/results/comparaison-3-modeles-2026-12-26.md).
+
 ## Hors périmètre du premier POC
 
 Connexion réelle à Confluence ou à un outil de support, authentification, multi-tenant, agents et tool calling, fine-tuning, déploiement cloud.

@@ -56,7 +56,7 @@ private fun runEvaluation(options: EvalOptions) {
     val stack = options.externalBackendUrl?.let { ExternalBackend(it) } ?: DockerStack()
     val reports =
         try {
-            val backendClient = BackendClient(stack.start(), httpClient, jsonMapper())
+            val backendClient = BackendClient(stack.start(), httpClient, jsonMapper(), options.profiles)
             if (options.drafts) {
                 DraftEvaluation(backendClient, questions, options.totalsOnly).run(header, RESULTS_DIR)
                 return

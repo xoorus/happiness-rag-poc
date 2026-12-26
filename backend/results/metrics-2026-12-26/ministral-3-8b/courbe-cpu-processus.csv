@@ -1,0 +1,1397 @@
+model,timestamp,serie,valeur
+ministral-3-8b,1798301937,process=llama-server/process_id=2036,7.901562500000001
+ministral-3-8b,1798301939,process=llama-server/process_id=2036,7.132421875
+ministral-3-8b,1798301941,process=llama-server/process_id=2036,8.01444772045341
+ministral-3-8b,1798301943,process=llama-server/process_id=2036,9.377344336084022
+ministral-3-8b,1798301945,process=llama-server/process_id=2036,6.837646911727932
+ministral-3-8b,1798301947,process=llama-server/process_id=2036,8.204150518814853
+ministral-3-8b,1798301949,process=llama-server/process_id=2036,48.44355544443055
+ministral-3-8b,1798301951,process=llama-server/process_id=2036,72.8515625
+ministral-3-8b,1798301953,process=llama-server/process_id=2036,74.0234375
+ministral-3-8b,1798301955,process=llama-server/process_id=2036,71.6796875
+ministral-3-8b,1798301957,process=llama-server/process_id=2036,29.879077615298087
+ministral-3-8b,1798301959,process=llama-server/process_id=2036,10.3515625
+ministral-3-8b,1798301961,process=llama-server/process_id=2036,42.7734375
+ministral-3-8b,1798301963,process=llama-server/process_id=2036,74.4140625
+ministral-3-8b,1798301965,process=llama-server/process_id=2036,92.98037254656832
+ministral-3-8b,1798301967,process=llama-server/process_id=2036,118.53987001624797
+ministral-3-8b,1798301969,process=llama-server/process_id=2036,112.6953125
+ministral-3-8b,1798301971,process=llama-server/process_id=2036,105.48193524190526
+ministral-3-8b,1798301973,process=llama-server/process_id=2036,108.99799974996876
+ministral-3-8b,1798301975,process=llama-server/process_id=2036,101.3798599824978
+ministral-3-8b,1798301977,process=llama-server/process_id=2036,96.2890625
+ministral-3-8b,1798301979,process=llama-server/process_id=2036,106.8359375
+ministral-3-8b,1798301981,process=llama-server/process_id=2036,119.71159855018121
+ministral-3-8b,1798301983,process=llama-server/process_id=2036,117.1875
+ministral-3-8b,1798301985,process=llama-server/process_id=2036,113.0859375
+ministral-3-8b,1798301987,process=llama-server/process_id=2036,98.828125
+ministral-3-8b,1798301989,process=llama-server/process_id=2036,74.4140625
+ministral-3-8b,1798301991,process=llama-server/process_id=2036,86.5234375
+ministral-3-8b,1798301993,process=llama-server/process_id=2036,87.890625
+ministral-3-8b,1798301995,process=llama-server/process_id=2036,91.40625
+ministral-3-8b,1798301997,process=llama-server/process_id=2036,102.734375
+ministral-3-8b,1798301999,process=llama-server/process_id=2036,91.796875
+ministral-3-8b,1798302001,process=llama-server/process_id=2036,98.84048006000751
+ministral-3-8b,1798302003,process=llama-server/process_id=2036,95.91042630328792
+ministral-3-8b,1798302005,process=llama-server/process_id=2036,94.73840480060008
+ministral-3-8b,1798302007,process=llama-server/process_id=2036,92.58969871233906
+ministral-3-8b,1798302009,process=llama-server/process_id=2036,96.484375
+ministral-3-8b,1798302011,process=llama-server/process_id=2036,109.5703125
+ministral-3-8b,1798302013,process=llama-server/process_id=2036,117.1875
+ministral-3-8b,1798302015,process=llama-server/process_id=2036,121.6796875
+ministral-3-8b,1798302017,process=llama-server/process_id=2036,116.40625
+ministral-3-8b,1798302019,process=llama-server/process_id=2036,107.8125
+ministral-3-8b,1798302021,process=llama-server/process_id=2036,99.8046875
+ministral-3-8b,1798302023,process=llama-server/process_id=2036,84.77622202775348
+ministral-3-8b,1798302025,process=llama-server/process_id=2036,78.125
+ministral-3-8b,1798302027,process=llama-server/process_id=2036,75
+ministral-3-8b,1798302029,process=llama-server/process_id=2036,73.25134391798976
+ministral-3-8b,1798302031,process=llama-server/process_id=2036,85.3622327790974
+ministral-3-8b,1798302033,process=llama-server/process_id=2036,89.47549387346838
+ministral-3-8b,1798302035,process=llama-server/process_id=2036,99.82964491122782
+ministral-3-8b,1798302037,process=llama-server/process_id=2036,89.8549818727341
+ministral-3-8b,1798302039,process=llama-server/process_id=2036,100.9765625
+ministral-3-8b,1798302041,process=llama-server/process_id=2036,98.2421875
+ministral-3-8b,1798302043,process=llama-server/process_id=2036,87.109375
+ministral-3-8b,1798302045,process=llama-server/process_id=2036,90.8203125
+ministral-3-8b,1798302047,process=llama-server/process_id=2036,84.5703125
+ministral-3-8b,1798302049,process=llama-server/process_id=2036,71.484375
+ministral-3-8b,1798302051,process=llama-server/process_id=2036,51.3671875
+ministral-3-8b,1798302053,process=llama-server/process_id=2036,39.0625
+ministral-3-8b,1798302055,process=llama-server/process_id=2036,11.5234375
+ministral-3-8b,1798302057,process=llama-server/process_id=2036,37.6953125
+ministral-3-8b,1798302059,process=llama-server/process_id=2036,47.0703125
+ministral-3-8b,1798302061,process=llama-server/process_id=2036,50.989309827456864
+ministral-3-8b,1798302063,process=llama-server/process_id=2036,50.98293536692087
+ministral-3-8b,1798302065,process=llama-server/process_id=2036,15.04094261782723
+ministral-3-8b,1798302067,process=llama-server/process_id=2036,10.157519689961244
+ministral-3-8b,1798302069,process=llama-server/process_id=2036,21.09375
+ministral-3-8b,1798302071,process=llama-server/process_id=2036,47.0703125
+ministral-3-8b,1798302073,process=llama-server/process_id=2036,69.14926865858233
+ministral-3-8b,1798302075,process=llama-server/process_id=2036,88.09694961870234
+ministral-3-8b,1798302077,process=llama-server/process_id=2036,87.109375
+ministral-3-8b,1798302079,process=llama-server/process_id=2036,85.7421875
+ministral-3-8b,1798302081,process=llama-server/process_id=2036,73.828125
+ministral-3-8b,1798302083,process=llama-server/process_id=2036,75.38120234970629
+ministral-3-8b,1798302085,process=llama-server/process_id=2036,79.8828125
+ministral-3-8b,1798302087,process=llama-server/process_id=2036,78.3203125
+ministral-3-8b,1798302089,process=llama-server/process_id=2036,78.90625
+ministral-3-8b,1798302091,process=llama-server/process_id=2036,80.08813601700213
+ministral-3-8b,1798302093,process=llama-server/process_id=2036,83.59375
+ministral-3-8b,1798302095,process=llama-server/process_id=2036,70.52544386096524
+ministral-3-8b,1798302097,process=llama-server/process_id=2036,78.72077759719966
+ministral-3-8b,1798302099,process=llama-server/process_id=2036,76.171875
+ministral-3-8b,1798302101,process=llama-server/process_id=2036,74.81403925490686
+ministral-3-8b,1798302103,process=llama-server/process_id=2036,70.8984375
+ministral-3-8b,1798302105,process=llama-server/process_id=2036,76.74821897262842
+ministral-3-8b,1798302107,process=llama-server/process_id=2036,70.5078125
+ministral-3-8b,1798302109,process=llama-server/process_id=2036,71.28015248093989
+ministral-3-8b,1798302111,process=llama-server/process_id=2036,86.12204724409449
+ministral-3-8b,1798302113,process=llama-server/process_id=2036,83.203125
+ministral-3-8b,1798302115,process=llama-server/process_id=2036,75.40005000625078
+ministral-3-8b,1798302117,process=llama-server/process_id=2036,73.44668083510439
+ministral-3-8b,1798302119,process=llama-server/process_id=2036,66.015625
+ministral-3-8b,1798302121,process=llama-server/process_id=2036,64.0705088136017
+ministral-3-8b,1798302123,process=llama-server/process_id=2036,72.65625
+ministral-3-8b,1798302125,process=llama-server/process_id=2036,74.4140625
+ministral-3-8b,1798302127,process=llama-server/process_id=2036,71.29797474684337
+ministral-3-8b,1798302129,process=llama-server/process_id=2036,71.6796875
+ministral-3-8b,1798302131,process=llama-server/process_id=2036,60.3515625
+ministral-3-8b,1798302133,process=llama-server/process_id=2036,63.0859375
+ministral-3-8b,1798302135,process=llama-server/process_id=2036,72.0703125
+ministral-3-8b,1798302137,process=llama-server/process_id=2036,65.234375
+ministral-3-8b,1798302139,process=llama-server/process_id=2036,84.765625
+ministral-3-8b,1798302141,process=llama-server/process_id=2036,73.6328125
+ministral-3-8b,1798302143,process=llama-server/process_id=2036,76.171875
+ministral-3-8b,1798302145,process=llama-server/process_id=2036,71.6796875
+ministral-3-8b,1798302147,process=llama-server/process_id=2036,62.5
+ministral-3-8b,1798302149,process=llama-server/process_id=2036,71.875
+ministral-3-8b,1798302151,process=llama-server/process_id=2036,71.68864858107263
+ministral-3-8b,1798302153,process=llama-server/process_id=2036,72.07932241530192
+ministral-3-8b,1798302155,process=llama-server/process_id=2036,72.67441860465117
+ministral-3-8b,1798302157,process=llama-server/process_id=2036,62.31247655956995
+ministral-3-8b,1798302159,process=llama-server/process_id=2036,51.17827228403551
+ministral-3-8b,1798302161,process=llama-server/process_id=2036,63.0859375
+ministral-3-8b,1798302163,process=llama-server/process_id=2036,66.6015625
+ministral-3-8b,1798302165,process=llama-server/process_id=2036,76.953125
+ministral-3-8b,1798302167,process=llama-server/process_id=2036,76.9435070616173
+ministral-3-8b,1798302169,process=llama-server/process_id=2036,74.4233654206776
+ministral-3-8b,1798302171,process=llama-server/process_id=2036,70.703125
+ministral-3-8b,1798302173,process=llama-server/process_id=2036,61.726465808226024
+ministral-3-8b,1798302175,process=llama-server/process_id=2036,81.06482060257531
+ministral-3-8b,1798302177,process=llama-server/process_id=2036,74.4140625
+ministral-3-8b,1798302179,process=llama-server/process_id=2036,72.0703125
+ministral-3-8b,1798302181,process=llama-server/process_id=2036,71.493311663958
+ministral-3-8b,1798302183,process=llama-server/process_id=2036,65.24253031628955
+ministral-3-8b,1798302185,process=llama-server/process_id=2036,78.13476684585574
+ministral-3-8b,1798302187,process=llama-server/process_id=2036,84.3855481935242
+ministral-3-8b,1798302189,process=llama-server/process_id=2036,82.03125
+ministral-3-8b,1798302191,process=llama-server/process_id=2036,77.35341917739716
+ministral-3-8b,1798302193,process=llama-server/process_id=2036,74.4140625
+ministral-3-8b,1798302195,process=llama-server/process_id=2036,62.5
+ministral-3-8b,1798302197,process=llama-server/process_id=2036,75.59538692336541
+ministral-3-8b,1798302199,process=llama-server/process_id=2036,78.89638795150606
+ministral-3-8b,1798302201,process=llama-server/process_id=2036,66.80522565320665
+ministral-3-8b,1798302203,process=llama-server/process_id=2036,80.46875
+ministral-3-8b,1798302205,process=llama-server/process_id=2036,77.91994750656168
+ministral-3-8b,1798302207,process=llama-server/process_id=2036,65.8203125
+ministral-3-8b,1798302209,process=llama-server/process_id=2036,76.9435070616173
+ministral-3-8b,1798302211,process=llama-server/process_id=2036,62.890625
+ministral-3-8b,1798302213,process=llama-server/process_id=2036,61.1328125
+ministral-3-8b,1798302215,process=llama-server/process_id=2036,75.20471308913613
+ministral-3-8b,1798302217,process=llama-server/process_id=2036,61.531128891111386
+ministral-3-8b,1798302219,process=llama-server/process_id=2036,50.5859375
+ministral-3-8b,1798302221,process=llama-server/process_id=2036,31.644580572571567
+ministral-3-8b,1798302223,process=llama-server/process_id=2036,7.421875
+ministral-3-8b,1798302225,process=llama-server/process_id=2036,0.1953125
+ministral-3-8b,1798302227,process=llama-server/process_id=2036,0.1953125
+ministral-3-8b,1798302229,process=llama-server/process_id=2036,0.1953125
+ministral-3-8b,1798302231,process=llama-server/process_id=2036,0.1952880889888764
+ministral-3-8b,1798302233,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302235,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302237,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302239,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302241,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302243,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302245,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302247,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302249,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302251,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302253,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302255,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302257,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302259,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302261,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302263,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302265,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302267,process=llama-server/process_id=2036,0
+ministral-3-8b,1798302269,process=llama-server/process_id=2036,0.1953125
+ministral-3-8b,1798302271,process=llama-server/process_id=2036,0.1953613403350838
+ministral-3-8b,1798302273,process=llama-server/process_id=2036,0.3907226806701676
+ministral-3-8b,1798302275,process=llama-server/process_id=2036,0.3907226806701676
+ministral-3-8b,1798302277,process=llama-server/process_id=2036,0.19533691711463935
+ministral-3-8b,1798302279,process=llama-server/process_id=2036,0.1953125
+ministral-3-8b,1798302281,process=llama-server/process_id=2036,0.1953125
+ministral-3-8b,1798302283,process=llama-server/process_id=2036,0.1953125
+ministral-3-8b,1798302285,process=llama-server/process_id=2036,0.1953125
+ministral-3-8b,1798302287,process=llama-server/process_id=2036,0.1953125
+ministral-3-8b,1798302289,process=llama-server/process_id=2036,15.625
+ministral-3-8b,1798302291,process=llama-server/process_id=2036,22.8515625
+ministral-3-8b,1798302293,process=llama-server/process_id=2036,22.8515625
+ministral-3-8b,1798302295,process=llama-server/process_id=2036,23.043994500687415
+ministral-3-8b,1798302297,process=llama-server/process_id=2036,11.9140625
+ministral-3-8b,1798302299,process=llama-server/process_id=2036,25.78125
+ministral-3-8b,1798302301,process=llama-server/process_id=2036,48.2542510627657
+ministral-3-8b,1798302303,process=llama-server/process_id=2036,70.13472118029507
+ministral-3-8b,1798302305,process=llama-server/process_id=2036,85.9375
+ministral-3-8b,1798302307,process=llama-server/process_id=2036,88.68296037004623
+ministral-3-8b,1798302309,process=llama-server/process_id=2036,89.83252093488312
+ministral-3-8b,1798302311,process=llama-server/process_id=2036,91.40625
+ministral-3-8b,1798302313,process=llama-server/process_id=2036,96.30110013751721
+ministral-3-8b,1798302315,process=llama-server/process_id=2036,95.12907863482936
+ministral-3-8b,1798302317,process=llama-server/process_id=2036,94.53125
+ministral-3-8b,1798302319,process=llama-server/process_id=2036,92.76184226971627
+ministral-3-8b,1798302321,process=llama-server/process_id=2036,77.734375
+ministral-3-8b,1798302323,process=llama-server/process_id=2036,64.83564554430694
+ministral-3-8b,1798302325,process=llama-server/process_id=2036,52.154956869608704
+ministral-3-8b,1798302327,process=llama-server/process_id=2036,50.20158769846231
+ministral-3-8b,1798302329,process=llama-server/process_id=2036,60.34401949756278
+ministral-3-8b,1798302331,process=llama-server/process_id=2036,61.3434608652163
+ministral-3-8b,1798302333,process=llama-server/process_id=2036,73.2421875
+ministral-3-8b,1798302335,process=llama-server/process_id=2036,75
+ministral-3-8b,1798302337,process=llama-server/process_id=2036,75.8002000500125
+ministral-3-8b,1798302339,process=llama-server/process_id=2036,88.07492813398325
+ministral-3-8b,1798302341,process=llama-server/process_id=2036,96.49643705463184
+ministral-3-8b,1798302343,process=llama-server/process_id=2036,96.88711088886112
+ministral-3-8b,1798302345,process=llama-server/process_id=2036,96.484375
+ministral-3-8b,1798302347,process=llama-server/process_id=2036,84.19021127640956
+ministral-3-8b,1798302349,process=llama-server/process_id=2036,75.57649043869516
+ministral-3-8b,1798302351,process=llama-server/process_id=2036,78.70109986251718
+ministral-3-8b,1798302353,process=llama-server/process_id=2036,81.25
+ministral-3-8b,1798302355,process=llama-server/process_id=2036,94.921875
+ministral-3-8b,1798302357,process=llama-server/process_id=2036,94.15239404925616
+ministral-3-8b,1798302359,process=llama-server/process_id=2036,104.50525065633205
+ministral-3-8b,1798302361,process=llama-server/process_id=2036,103.72390298787346
+ministral-3-8b,1798302363,process=llama-server/process_id=2036,100.59851231403924
+ministral-3-8b,1798302365,process=llama-server/process_id=2036,100.40317539692461
+ministral-3-8b,1798302367,process=llama-server/process_id=2036,86.92492811601448
+ministral-3-8b,1798302369,process=llama-server/process_id=2036,87.890625
+ministral-3-8b,1798302371,process=llama-server/process_id=2036,88.27021622297212
+ministral-3-8b,1798302373,process=llama-server/process_id=2036,96.27702787151607
+ministral-3-8b,1798302375,process=llama-server/process_id=2036,101.15923009623798
+ministral-3-8b,1798302377,process=llama-server/process_id=2036,98.6328125
+ministral-3-8b,1798302379,process=llama-server/process_id=2036,102.356544568071
+ministral-3-8b,1798302381,process=llama-server/process_id=2036,97.08244780597573
+ministral-3-8b,1798302383,process=llama-server/process_id=2036,95.1171875
+ministral-3-8b,1798302385,process=llama-server/process_id=2036,97.05818022747157
+ministral-3-8b,1798302387,process=llama-server/process_id=2036,90.2230971128609
+ministral-3-8b,1798302389,process=llama-server/process_id=2036,88.671875
+ministral-3-8b,1798302391,process=llama-server/process_id=2036,88.50975365762163
+ministral-3-8b,1798302393,process=llama-server/process_id=2036,98.26675418854714
+ministral-3-8b,1798302395,process=llama-server/process_id=2036,102.17398099524881
+ministral-3-8b,1798302397,process=llama-server/process_id=2036,84.20073768442111
+ministral-3-8b,1798302399,process=llama-server/process_id=2036,59.375
+ministral-3-8b,1798302401,process=llama-server/process_id=2036,26.7578125
+ministral-3-8b,1798302403,process=llama-server/process_id=2036,8.984375
+ministral-3-8b,1798302405,process=llama-server/process_id=2036,23.82514685664292
+ministral-3-8b,1798302407,process=llama-server/process_id=2036,27.53562054743157
+ministral-3-8b,1798302409,process=llama-server/process_id=2036,27.5390625
+ministral-3-8b,1798302411,process=llama-server/process_id=2036,22.8515625
+ministral-3-8b,1798302413,process=llama-server/process_id=2036,12.109375
+ministral-3-8b,1798302415,process=llama-server/process_id=2036,18.75
+ministral-3-8b,1798302417,process=llama-server/process_id=2036,41.40625
+ministral-3-8b,1798302419,process=llama-server/process_id=2036,50.787598449806225
+ministral-3-8b,1798302421,process=llama-server/process_id=2036,66.41455181897737
+ministral-3-8b,1798302423,process=llama-server/process_id=2036,78.9161145143143
+ministral-3-8b,1798302425,process=llama-server/process_id=2036,63.28916114514315
+ministral-3-8b,1798302427,process=llama-server/process_id=2036,77.34375
+ministral-3-8b,1798302429,process=llama-server/process_id=2036,60.9375
+ministral-3-8b,1798302431,process=llama-server/process_id=2036,57.8125
+ministral-3-8b,1798302433,process=llama-server/process_id=2036,78.90625
+ministral-3-8b,1798302435,process=llama-server/process_id=2036,63.8671875
+ministral-3-8b,1798302437,process=llama-server/process_id=2036,75.390625
+ministral-3-8b,1798302439,process=llama-server/process_id=2036,77.34375
+ministral-3-8b,1798302441,process=llama-server/process_id=2036,59.375
+ministral-3-8b,1798302443,process=llama-server/process_id=2036,74.4140625
+ministral-3-8b,1798302445,process=llama-server/process_id=2036,78.7109375
+ministral-3-8b,1798302447,process=llama-server/process_id=2036,79.296875
+ministral-3-8b,1798302449,process=llama-server/process_id=2036,82.60686164229472
+ministral-3-8b,1798302451,process=llama-server/process_id=2036,78.3398974743686
+ministral-3-8b,1798302453,process=llama-server/process_id=2036,61.53882220555139
+ministral-3-8b,1798302455,process=llama-server/process_id=2036,63.28916114514315
+ministral-3-8b,1798302457,process=llama-server/process_id=2036,58.41304076019005
+ministral-3-8b,1798302459,process=llama-server/process_id=2036,60.156250000000014
+ministral-3-8b,1798302461,process=llama-server/process_id=2036,70.70312500000001
+ministral-3-8b,1798302463,process=llama-server/process_id=2036,74.22802850356295
+ministral-3-8b,1798302465,process=llama-server/process_id=2036,84.58088511063883
+ministral-3-8b,1798302467,process=llama-server/process_id=2036,73.43750000000001
+ministral-3-8b,1798302469,process=llama-server/process_id=2036,64.83564554430696
+ministral-3-8b,1798302471,process=llama-server/process_id=2036,58.593750000000014
+ministral-3-8b,1798302473,process=llama-server/process_id=2036,60.148731408573916
+ministral-3-8b,1798302475,process=llama-server/process_id=2036,63.66391701037368
+ministral-3-8b,1798302477,process=llama-server/process_id=2036,75.5859375
+ministral-3-8b,1798302479,process=llama-server/process_id=2036,74.60004999375076
+ministral-3-8b,1798302481,process=llama-server/process_id=2036,62.703150393799234
+ministral-3-8b,1798302483,process=llama-server/process_id=2036,71.68864858107263
+ministral-3-8b,1798302485,process=llama-server/process_id=2036,62.703150393799234
+ministral-3-8b,1798302487,process=llama-server/process_id=2036,67.58657332166521
+ministral-3-8b,1798302489,process=llama-server/process_id=2036,79.8927990998875
+ministral-3-8b,1798302491,process=llama-server/process_id=2036,65.43786723340418
+ministral-3-8b,1798302493,process=llama-server/process_id=2036,75.19531250000001
+ministral-3-8b,1798302495,process=llama-server/process_id=2036,73.82812500000001
+ministral-3-8b,1798302497,process=llama-server/process_id=2036,61.51574803149607
+ministral-3-8b,1798302499,process=llama-server/process_id=2036,68.1640625
+ministral-3-8b,1798302501,process=llama-server/process_id=2036,66.60156250000001
+ministral-3-8b,1798302503,process=llama-server/process_id=2036,67.58657332166521
+ministral-3-8b,1798302505,process=llama-server/process_id=2036,65.42968750000003
+ministral-3-8b,1798302507,process=llama-server/process_id=2036,74.01418572678415
+ministral-3-8b,1798302509,process=llama-server/process_id=2036,62.500000000000014
+ministral-3-8b,1798302511,process=llama-server/process_id=2036,55.475684460557574
+ministral-3-8b,1798302513,process=llama-server/process_id=2036,70.33008252063017
+ministral-3-8b,1798302515,process=llama-server/process_id=2036,61.53882220555139
+ministral-3-8b,1798302517,process=llama-server/process_id=2036,72.283695923981
+ministral-3-8b,1798302519,process=llama-server/process_id=2036,68.1640625
+ministral-3-8b,1798302521,process=llama-server/process_id=2036,65.625
+ministral-3-8b,1798302523,process=llama-server/process_id=2036,71.09375
+ministral-3-8b,1798302525,process=llama-server/process_id=2036,65.234375
+ministral-3-8b,1798302527,process=llama-server/process_id=2036,76.7578125
+ministral-3-8b,1798302529,process=llama-server/process_id=2036,80.46875
+ministral-3-8b,1798302531,process=llama-server/process_id=2036,69.71784776902888
+ministral-3-8b,1798302533,process=llama-server/process_id=2036,80.6640625
+ministral-3-8b,1798302535,process=llama-server/process_id=2036,76.171875
+ministral-3-8b,1798302537,process=llama-server/process_id=2036,71.6796875
+ministral-3-8b,1798302539,process=llama-server/process_id=2036,81.65083135391924
+ministral-3-8b,1798302541,process=llama-server/process_id=2036,81.06482060257534
+ministral-3-8b,1798302543,process=llama-server/process_id=2036,82.43217902237781
+ministral-3-8b,1798302545,process=llama-server/process_id=2036,72.07932241530193
+ministral-3-8b,1798302547,process=llama-server/process_id=2036,77.9394299287411
+ministral-3-8b,1798302549,process=llama-server/process_id=2036,63.28125
+ministral-3-8b,1798302551,process=llama-server/process_id=2036,61.5234375
+ministral-3-8b,1798302553,process=llama-server/process_id=2036,72.65625
+ministral-3-8b,1798302555,process=llama-server/process_id=2036,61.1328125
+ministral-3-8b,1798302557,process=llama-server/process_id=2036,74.0234375
+ministral-3-8b,1798302559,process=llama-server/process_id=2036,78.90625
+ministral-3-8b,1798302561,process=llama-server/process_id=2036,72.8515625
+ministral-3-8b,1798302563,process=llama-server/process_id=2036,78.90625
+ministral-3-8b,1798302565,process=llama-server/process_id=2036,67.39123640455058
+ministral-3-8b,1798302567,process=llama-server/process_id=2036,64.453125
+ministral-3-8b,1798302569,process=llama-server/process_id=2036,74.8046875
+ministral-3-8b,1798302571,process=llama-server/process_id=2036,65.0390625
+ministral-3-8b,1798302573,process=llama-server/process_id=2036,76.9435070616173
+ministral-3-8b,1798302575,process=llama-server/process_id=2036,77.9394299287411
+ministral-3-8b,1798302577,process=llama-server/process_id=2036,66.80522565320666
+ministral-3-8b,1798302579,process=llama-server/process_id=2036,78.13476684585574
+ministral-3-8b,1798302581,process=llama-server/process_id=2036,59.187085885735726
+ministral-3-8b,1798302583,process=llama-server/process_id=2036,35.9375
+ministral-3-8b,1798302585,process=llama-server/process_id=2036,24.0204349456318
+ministral-3-8b,1798301873,process=llama-server/process_id=5796,37.111875
+ministral-3-8b,1798301875,process=llama-server/process_id=5796,46.175
+ministral-3-8b,1798301877,process=llama-server/process_id=5796,44.787499999999994
+ministral-3-8b,1798301879,process=llama-server/process_id=5796,33.00368703912011
+ministral-3-8b,1798301881,process=llama-server/process_id=5796,12.11088886110764
+ministral-3-8b,1798301883,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301885,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798301887,process=llama-server/process_id=5796,0.1953613403350838
+ministral-3-8b,1798301889,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798301891,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798301893,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301895,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301897,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301899,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301901,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301903,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301905,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301907,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301909,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301911,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301913,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301915,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301917,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798301919,process=llama-server/process_id=5796,0.1952880889888764
+ministral-3-8b,1798301921,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798301923,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798301925,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301927,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301929,process=llama-server/process_id=5796,0.1952880889888764
+ministral-3-8b,1798301931,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798301933,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798301935,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798301937,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301939,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301941,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301943,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301945,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301947,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301949,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301951,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301953,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301955,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301957,process=llama-server/process_id=5796,0
+ministral-3-8b,1798301959,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798301961,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798301963,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798301965,process=llama-server/process_id=5796,0.586010751343918
+ministral-3-8b,1798301967,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798301969,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798301971,process=llama-server/process_id=5796,0.586010751343918
+ministral-3-8b,1798301973,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798301975,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798301977,process=llama-server/process_id=5796,1.3671875
+ministral-3-8b,1798301979,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798301981,process=llama-server/process_id=5796,0.7811523559555054
+ministral-3-8b,1798301983,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798301985,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798301987,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798301989,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798301991,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798301993,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798301995,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798301997,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798301999,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302001,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798302003,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798302005,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302007,process=llama-server/process_id=5796,1.3673584198024753
+ministral-3-8b,1798302009,process=llama-server/process_id=5796,1.3671875
+ministral-3-8b,1798302011,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302013,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302015,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302017,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302019,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302021,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302023,process=llama-server/process_id=5796,0.586010751343918
+ministral-3-8b,1798302025,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302027,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302029,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798302031,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798302033,process=llama-server/process_id=5796,1.172168042010503
+ministral-3-8b,1798302035,process=llama-server/process_id=5796,0.7814453613403352
+ministral-3-8b,1798302037,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302039,process=llama-server/process_id=5796,1.3671875
+ministral-3-8b,1798302041,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302043,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302045,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302047,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302049,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302051,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302053,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302055,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302057,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302059,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302061,process=llama-server/process_id=5796,0.7814453613403352
+ministral-3-8b,1798302063,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798302065,process=llama-server/process_id=5796,0.3906738342292787
+ministral-3-8b,1798302067,process=llama-server/process_id=5796,0.586010751343918
+ministral-3-8b,1798302069,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302071,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302073,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302075,process=llama-server/process_id=5796,1.172021502687836
+ministral-3-8b,1798302077,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302079,process=llama-server/process_id=5796,1.3671875
+ministral-3-8b,1798302081,process=llama-server/process_id=5796,1.3671875
+ministral-3-8b,1798302083,process=llama-server/process_id=5796,0.976440444944382
+ministral-3-8b,1798302085,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302087,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302089,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302091,process=llama-server/process_id=5796,1.1720215026878362
+ministral-3-8b,1798302093,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302095,process=llama-server/process_id=5796,0.976806701675419
+ministral-3-8b,1798302097,process=llama-server/process_id=5796,0.586010751343918
+ministral-3-8b,1798302099,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302101,process=llama-server/process_id=5796,0.586010751343918
+ministral-3-8b,1798302103,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302105,process=llama-server/process_id=5796,1.1717285339332584
+ministral-3-8b,1798302107,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302109,process=llama-server/process_id=5796,1.3670166229221348
+ministral-3-8b,1798302111,process=llama-server/process_id=5796,1.3670166229221348
+ministral-3-8b,1798302113,process=llama-server/process_id=5796,1.3671875
+ministral-3-8b,1798302115,process=llama-server/process_id=5796,1.172021502687836
+ministral-3-8b,1798302117,process=llama-server/process_id=5796,1.1720215026878362
+ministral-3-8b,1798302119,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302121,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798302123,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302125,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302127,process=llama-server/process_id=5796,1.172021502687836
+ministral-3-8b,1798302129,process=llama-server/process_id=5796,1.5625
+ministral-3-8b,1798302131,process=llama-server/process_id=5796,1.5625
+ministral-3-8b,1798302133,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302135,process=llama-server/process_id=5796,1.5625
+ministral-3-8b,1798302137,process=llama-server/process_id=5796,1.3671875
+ministral-3-8b,1798302139,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302141,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302143,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302145,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302147,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302149,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302151,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302153,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302155,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302157,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302159,process=llama-server/process_id=5796,0.3906738342292787
+ministral-3-8b,1798302161,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302163,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302165,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302167,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798302169,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798302171,process=llama-server/process_id=5796,1.3671875
+ministral-3-8b,1798302173,process=llama-server/process_id=5796,1.5626953369171148
+ministral-3-8b,1798302175,process=llama-server/process_id=5796,1.7580322540317543
+ministral-3-8b,1798302177,process=llama-server/process_id=5796,1.5625
+ministral-3-8b,1798302179,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302181,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798302183,process=llama-server/process_id=5796,0.586010751343918
+ministral-3-8b,1798302185,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302187,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302189,process=llama-server/process_id=5796,1.3671875
+ministral-3-8b,1798302191,process=llama-server/process_id=5796,1.5626953369171144
+ministral-3-8b,1798302193,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302195,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302197,process=llama-server/process_id=5796,1.1720215026878358
+ministral-3-8b,1798302199,process=llama-server/process_id=5796,1.1717285339332584
+ministral-3-8b,1798302201,process=llama-server/process_id=5796,0.9766845855731964
+ministral-3-8b,1798302203,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302205,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798302207,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302209,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798302211,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302213,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302215,process=llama-server/process_id=5796,0.1953369171146393
+ministral-3-8b,1798302217,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302219,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302221,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302223,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302225,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302227,process=llama-server/process_id=5796,12.890625
+ministral-3-8b,1798302229,process=llama-server/process_id=5796,29.8828125
+ministral-3-8b,1798302231,process=llama-server/process_id=5796,29.879077615298087
+ministral-3-8b,1798302233,process=llama-server/process_id=5796,29.6875
+ministral-3-8b,1798302235,process=llama-server/process_id=5796,16.994311788973622
+ministral-3-8b,1798302237,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302239,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302241,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302243,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302245,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302247,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302249,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302251,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302253,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302255,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302257,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302259,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302261,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302263,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302265,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302267,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302269,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302271,process=llama-server/process_id=5796,0.1953613403350838
+ministral-3-8b,1798302273,process=llama-server/process_id=5796,0.1953613403350838
+ministral-3-8b,1798302275,process=llama-server/process_id=5796,0.1953613403350838
+ministral-3-8b,1798302277,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302279,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302281,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302283,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302285,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302287,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302289,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302291,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302293,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302295,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302297,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302299,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302301,process=llama-server/process_id=5796,0.3907226806701676
+ministral-3-8b,1798302303,process=llama-server/process_id=5796,0.3907226806701676
+ministral-3-8b,1798302305,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302307,process=llama-server/process_id=5796,0.9766845855731964
+ministral-3-8b,1798302309,process=llama-server/process_id=5796,1.171728533933258
+ministral-3-8b,1798302311,process=llama-server/process_id=5796,1.3671875
+ministral-3-8b,1798302313,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302315,process=llama-server/process_id=5796,0.586010751343918
+ministral-3-8b,1798302317,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302319,process=llama-server/process_id=5796,0.585864266966629
+ministral-3-8b,1798302321,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302323,process=llama-server/process_id=5796,0.3905761779777527
+ministral-3-8b,1798302325,process=llama-server/process_id=5796,0.3906738342292787
+ministral-3-8b,1798302327,process=llama-server/process_id=5796,0.3906738342292787
+ministral-3-8b,1798302329,process=llama-server/process_id=5796,0.7811523559555054
+ministral-3-8b,1798302331,process=llama-server/process_id=5796,0.7814453613403352
+ministral-3-8b,1798302333,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302335,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302337,process=llama-server/process_id=5796,0.3907226806701676
+ministral-3-8b,1798302339,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798302341,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302343,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302345,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302347,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302349,process=llama-server/process_id=5796,0.1952880889888764
+ministral-3-8b,1798302351,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798302353,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302355,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302357,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798302359,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302361,process=llama-server/process_id=5796,1.367358419802475
+ministral-3-8b,1798302363,process=llama-server/process_id=5796,0.9766845855731964
+ministral-3-8b,1798302365,process=llama-server/process_id=5796,1.1720215026878358
+ministral-3-8b,1798302367,process=llama-server/process_id=5796,0.7813476684585572
+ministral-3-8b,1798302369,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302371,process=llama-server/process_id=5796,0.7811523559555056
+ministral-3-8b,1798302373,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798302375,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798302377,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302379,process=llama-server/process_id=5796,0.1953369171146393
+ministral-3-8b,1798302381,process=llama-server/process_id=5796,0.7813476684585572
+ministral-3-8b,1798302383,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302385,process=llama-server/process_id=5796,1.1717285339332584
+ministral-3-8b,1798302387,process=llama-server/process_id=5796,1.3670166229221348
+ministral-3-8b,1798302389,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302391,process=llama-server/process_id=5796,1.1723146179817434
+ministral-3-8b,1798302393,process=llama-server/process_id=5796,1.1721680420105027
+ministral-3-8b,1798302395,process=llama-server/process_id=5796,0.976806701675419
+ministral-3-8b,1798302397,process=llama-server/process_id=5796,0.5860840210052514
+ministral-3-8b,1798302399,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302401,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302403,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302405,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798302407,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798302409,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302411,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302413,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302415,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302417,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302419,process=llama-server/process_id=5796,0.7813476684585574
+ministral-3-8b,1798302421,process=llama-server/process_id=5796,0.3906738342292787
+ministral-3-8b,1798302423,process=llama-server/process_id=5796,0.3906738342292787
+ministral-3-8b,1798302425,process=llama-server/process_id=5796,0.586010751343918
+ministral-3-8b,1798302427,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302429,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302431,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302433,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302435,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302437,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302439,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302441,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302443,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302445,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302447,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302449,process=llama-server/process_id=5796,0.1952880889888764
+ministral-3-8b,1798302451,process=llama-server/process_id=5796,0.3907226806701676
+ministral-3-8b,1798302453,process=llama-server/process_id=5796,0.3907226806701676
+ministral-3-8b,1798302455,process=llama-server/process_id=5796,1.172021502687836
+ministral-3-8b,1798302457,process=llama-server/process_id=5796,0.976806701675419
+ministral-3-8b,1798302459,process=llama-server/process_id=5796,1.1718750000000004
+ministral-3-8b,1798302461,process=llama-server/process_id=5796,1.1718750000000004
+ministral-3-8b,1798302463,process=llama-server/process_id=5796,0.586010751343918
+ministral-3-8b,1798302465,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302467,process=llama-server/process_id=5796,0.5859375000000002
+ministral-3-8b,1798302469,process=llama-server/process_id=5796,0.585864266966629
+ministral-3-8b,1798302471,process=llama-server/process_id=5796,0.5859375000000002
+ministral-3-8b,1798302473,process=llama-server/process_id=5796,0.585864266966629
+ministral-3-8b,1798302475,process=llama-server/process_id=5796,0.9764404449443818
+ministral-3-8b,1798302477,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302479,process=llama-server/process_id=5796,0.7811523559555054
+ministral-3-8b,1798302481,process=llama-server/process_id=5796,0.3906738342292787
+ministral-3-8b,1798302483,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302485,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302487,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302489,process=llama-server/process_id=5796,0.19533691711463935
+ministral-3-8b,1798302491,process=llama-server/process_id=5796,0.3906738342292787
+ministral-3-8b,1798302493,process=llama-server/process_id=5796,0.7812500000000002
+ministral-3-8b,1798302495,process=llama-server/process_id=5796,1.3671875000000004
+ministral-3-8b,1798302497,process=llama-server/process_id=5796,1.3670166229221348
+ministral-3-8b,1798302499,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302501,process=llama-server/process_id=5796,0.7812500000000002
+ministral-3-8b,1798302503,process=llama-server/process_id=5796,0.3906738342292787
+ministral-3-8b,1798302505,process=llama-server/process_id=5796,0.3906250000000001
+ministral-3-8b,1798302507,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798302509,process=llama-server/process_id=5796,0.5859375000000002
+ministral-3-8b,1798302511,process=llama-server/process_id=5796,0.3906738342292787
+ministral-3-8b,1798302513,process=llama-server/process_id=5796,1.1721680420105027
+ministral-3-8b,1798302515,process=llama-server/process_id=5796,1.3675293823455865
+ministral-3-8b,1798302517,process=llama-server/process_id=5796,1.3675293823455865
+ministral-3-8b,1798302519,process=llama-server/process_id=5796,1.7578125
+ministral-3-8b,1798302521,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302523,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302525,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302527,process=llama-server/process_id=5796,0.1953125
+ministral-3-8b,1798302529,process=llama-server/process_id=5796,0
+ministral-3-8b,1798302531,process=llama-server/process_id=5796,0.1952880889888764
+ministral-3-8b,1798302533,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302535,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302537,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302539,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302541,process=llama-server/process_id=5796,1.3673584198024753
+ministral-3-8b,1798302543,process=llama-server/process_id=5796,1.758032254031754
+ministral-3-8b,1798302545,process=llama-server/process_id=5796,1.3673584198024753
+ministral-3-8b,1798302547,process=llama-server/process_id=5796,1.758032254031754
+ministral-3-8b,1798302549,process=llama-server/process_id=5796,0.9765625
+ministral-3-8b,1798302551,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302553,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302555,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302557,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302559,process=llama-server/process_id=5796,1.171875
+ministral-3-8b,1798302561,process=llama-server/process_id=5796,1.3671875
+ministral-3-8b,1798302563,process=llama-server/process_id=5796,1.5625
+ministral-3-8b,1798302565,process=llama-server/process_id=5796,1.172021502687836
+ministral-3-8b,1798302567,process=llama-server/process_id=5796,0.78125
+ministral-3-8b,1798302569,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302571,process=llama-server/process_id=5796,0.390625
+ministral-3-8b,1798302573,process=llama-server/process_id=5796,0.3905761779777528
+ministral-3-8b,1798302575,process=llama-server/process_id=5796,0.586010751343918
+ministral-3-8b,1798302577,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302579,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302581,process=llama-server/process_id=5796,0.9766845855731967
+ministral-3-8b,1798302583,process=llama-server/process_id=5796,0.5859375
+ministral-3-8b,1798302585,process=llama-server/process_id=5796,0.1952880889888764
+ministral-3-8b,1798301873,process=ollama/process_id=19000,9.37617202150269
+ministral-3-8b,1798301875,process=ollama/process_id=19000,11.329541192649081
+ministral-3-8b,1798301877,process=ollama/process_id=19000,9.765625
+ministral-3-8b,1798301879,process=ollama/process_id=19000,9.76440444944382
+ministral-3-8b,1798301881,process=ollama/process_id=19000,2.148706088261033
+ministral-3-8b,1798301883,process=ollama/process_id=19000,0
+ministral-3-8b,1798301885,process=ollama/process_id=19000,0
+ministral-3-8b,1798301887,process=ollama/process_id=19000,0
+ministral-3-8b,1798301889,process=ollama/process_id=19000,0
+ministral-3-8b,1798301891,process=ollama/process_id=19000,0
+ministral-3-8b,1798301893,process=ollama/process_id=19000,0
+ministral-3-8b,1798301895,process=ollama/process_id=19000,0
+ministral-3-8b,1798301897,process=ollama/process_id=19000,0
+ministral-3-8b,1798301899,process=ollama/process_id=19000,0
+ministral-3-8b,1798301901,process=ollama/process_id=19000,0
+ministral-3-8b,1798301903,process=ollama/process_id=19000,0
+ministral-3-8b,1798301905,process=ollama/process_id=19000,0
+ministral-3-8b,1798301907,process=ollama/process_id=19000,0
+ministral-3-8b,1798301909,process=ollama/process_id=19000,0
+ministral-3-8b,1798301911,process=ollama/process_id=19000,0
+ministral-3-8b,1798301913,process=ollama/process_id=19000,0
+ministral-3-8b,1798301915,process=ollama/process_id=19000,0
+ministral-3-8b,1798301917,process=ollama/process_id=19000,0
+ministral-3-8b,1798301919,process=ollama/process_id=19000,0
+ministral-3-8b,1798301921,process=ollama/process_id=19000,0
+ministral-3-8b,1798301923,process=ollama/process_id=19000,0
+ministral-3-8b,1798301925,process=ollama/process_id=19000,0
+ministral-3-8b,1798301927,process=ollama/process_id=19000,0
+ministral-3-8b,1798301929,process=ollama/process_id=19000,0
+ministral-3-8b,1798301931,process=ollama/process_id=19000,0
+ministral-3-8b,1798301933,process=ollama/process_id=19000,0
+ministral-3-8b,1798301935,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798301937,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798301939,process=ollama/process_id=19000,1.5623047119110112
+ministral-3-8b,1798301941,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798301943,process=ollama/process_id=19000,0.5860840210052514
+ministral-3-8b,1798301945,process=ollama/process_id=19000,0.1953613403350838
+ministral-3-8b,1798301947,process=ollama/process_id=19000,0.3906738342292787
+ministral-3-8b,1798301949,process=ollama/process_id=19000,0.19533691711463935
+ministral-3-8b,1798301951,process=ollama/process_id=19000,0.390625
+ministral-3-8b,1798301953,process=ollama/process_id=19000,0.5859375
+ministral-3-8b,1798301955,process=ollama/process_id=19000,0.390625
+ministral-3-8b,1798301957,process=ollama/process_id=19000,0.3905761779777528
+ministral-3-8b,1798301959,process=ollama/process_id=19000,0.390625
+ministral-3-8b,1798301961,process=ollama/process_id=19000,0.5859375
+ministral-3-8b,1798301963,process=ollama/process_id=19000,0.9765625
+ministral-3-8b,1798301965,process=ollama/process_id=19000,1.3673584198024755
+ministral-3-8b,1798301967,process=ollama/process_id=19000,1.3670166229221348
+ministral-3-8b,1798301969,process=ollama/process_id=19000,0.9765625
+ministral-3-8b,1798301971,process=ollama/process_id=19000,0.9766845855731967
+ministral-3-8b,1798301973,process=ollama/process_id=19000,0.9766845855731967
+ministral-3-8b,1798301975,process=ollama/process_id=19000,1.3673584198024753
+ministral-3-8b,1798301977,process=ollama/process_id=19000,1.953125
+ministral-3-8b,1798301979,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798301981,process=ollama/process_id=19000,1.9528808898887633
+ministral-3-8b,1798301983,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798301985,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798301987,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798301989,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798301991,process=ollama/process_id=19000,0.9765625
+ministral-3-8b,1798301993,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798301995,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798301997,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798301999,process=ollama/process_id=19000,2.5390625
+ministral-3-8b,1798302001,process=ollama/process_id=19000,2.148706088261033
+ministral-3-8b,1798302003,process=ollama/process_id=19000,2.148706088261033
+ministral-3-8b,1798302005,process=ollama/process_id=19000,2.148706088261033
+ministral-3-8b,1798302007,process=ollama/process_id=19000,1.3673584198024753
+ministral-3-8b,1798302009,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302011,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302013,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302015,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302017,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302019,process=ollama/process_id=19000,0.9765625
+ministral-3-8b,1798302021,process=ollama/process_id=19000,0.78125
+ministral-3-8b,1798302023,process=ollama/process_id=19000,0.9766845855731967
+ministral-3-8b,1798302025,process=ollama/process_id=19000,0.9765625
+ministral-3-8b,1798302027,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302029,process=ollama/process_id=19000,1.9533691711463934
+ministral-3-8b,1798302031,process=ollama/process_id=19000,1.758032254031754
+ministral-3-8b,1798302033,process=ollama/process_id=19000,2.3443360840210055
+ministral-3-8b,1798302035,process=ollama/process_id=19000,2.3443360840210055
+ministral-3-8b,1798302037,process=ollama/process_id=19000,1.5626953369171148
+ministral-3-8b,1798302039,process=ollama/process_id=19000,2.34375
+ministral-3-8b,1798302041,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302043,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302045,process=ollama/process_id=19000,2.34375
+ministral-3-8b,1798302047,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302049,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302051,process=ollama/process_id=19000,0.78125
+ministral-3-8b,1798302053,process=ollama/process_id=19000,0.390625
+ministral-3-8b,1798302055,process=ollama/process_id=19000,0.390625
+ministral-3-8b,1798302057,process=ollama/process_id=19000,0.5859375
+ministral-3-8b,1798302059,process=ollama/process_id=19000,0.5859375
+ministral-3-8b,1798302061,process=ollama/process_id=19000,0.3907226806701676
+ministral-3-8b,1798302063,process=ollama/process_id=19000,0.3906738342292787
+ministral-3-8b,1798302065,process=ollama/process_id=19000,0
+ministral-3-8b,1798302067,process=ollama/process_id=19000,0.19533691711463935
+ministral-3-8b,1798302069,process=ollama/process_id=19000,0.5859375
+ministral-3-8b,1798302071,process=ollama/process_id=19000,0.78125
+ministral-3-8b,1798302073,process=ollama/process_id=19000,1.3673584198024755
+ministral-3-8b,1798302075,process=ollama/process_id=19000,1.5626953369171148
+ministral-3-8b,1798302077,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302079,process=ollama/process_id=19000,1.953125
+ministral-3-8b,1798302081,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302083,process=ollama/process_id=19000,1.7575928008998876
+ministral-3-8b,1798302085,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302087,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302089,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302091,process=ollama/process_id=19000,1.3673584198024753
+ministral-3-8b,1798302093,process=ollama/process_id=19000,1.953125
+ministral-3-8b,1798302095,process=ollama/process_id=19000,1.758252063015754
+ministral-3-8b,1798302097,process=ollama/process_id=19000,1.5626953369171148
+ministral-3-8b,1798302099,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302101,process=ollama/process_id=19000,1.7580322540317543
+ministral-3-8b,1798302103,process=ollama/process_id=19000,1.953125
+ministral-3-8b,1798302105,process=ollama/process_id=19000,2.7340332458442695
+ministral-3-8b,1798302107,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302109,process=ollama/process_id=19000,1.7575928008998876
+ministral-3-8b,1798302111,process=ollama/process_id=19000,1.5623047119110112
+ministral-3-8b,1798302113,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302115,process=ollama/process_id=19000,1.3673584198024753
+ministral-3-8b,1798302117,process=ollama/process_id=19000,0.9766845855731967
+ministral-3-8b,1798302119,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302121,process=ollama/process_id=19000,0.7813476684585574
+ministral-3-8b,1798302123,process=ollama/process_id=19000,0.9765625
+ministral-3-8b,1798302125,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302127,process=ollama/process_id=19000,0.7813476684585574
+ministral-3-8b,1798302129,process=ollama/process_id=19000,0.5859375
+ministral-3-8b,1798302131,process=ollama/process_id=19000,0.9765625
+ministral-3-8b,1798302133,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302135,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302137,process=ollama/process_id=19000,2.34375
+ministral-3-8b,1798302139,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302141,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302143,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302145,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302147,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302149,process=ollama/process_id=19000,1.953125
+ministral-3-8b,1798302151,process=ollama/process_id=19000,1.9533691711463934
+ministral-3-8b,1798302153,process=ollama/process_id=19000,1.3673584198024755
+ministral-3-8b,1798302155,process=ollama/process_id=19000,1.3675293823455865
+ministral-3-8b,1798302157,process=ollama/process_id=19000,1.172021502687836
+ministral-3-8b,1798302159,process=ollama/process_id=19000,1.172021502687836
+ministral-3-8b,1798302161,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302163,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302165,process=ollama/process_id=19000,1.953125
+ministral-3-8b,1798302167,process=ollama/process_id=19000,1.952880889888764
+ministral-3-8b,1798302169,process=ollama/process_id=19000,1.5626953369171148
+ministral-3-8b,1798302171,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302173,process=ollama/process_id=19000,1.3673584198024755
+ministral-3-8b,1798302175,process=ollama/process_id=19000,1.5626953369171148
+ministral-3-8b,1798302177,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302179,process=ollama/process_id=19000,2.734375
+ministral-3-8b,1798302181,process=ollama/process_id=19000,2.539379922490311
+ministral-3-8b,1798302183,process=ollama/process_id=19000,2.7347168396049506
+ministral-3-8b,1798302185,process=ollama/process_id=19000,2.5393799224903115
+ministral-3-8b,1798302187,process=ollama/process_id=19000,2.148706088261033
+ministral-3-8b,1798302189,process=ollama/process_id=19000,2.34375
+ministral-3-8b,1798302191,process=ollama/process_id=19000,1.5626953369171144
+ministral-3-8b,1798302193,process=ollama/process_id=19000,1.953125
+ministral-3-8b,1798302195,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302197,process=ollama/process_id=19000,2.344043005375671
+ministral-3-8b,1798302199,process=ollama/process_id=19000,2.7340332458442695
+ministral-3-8b,1798302201,process=ollama/process_id=19000,2.3440430053756716
+ministral-3-8b,1798302203,process=ollama/process_id=19000,2.5390625
+ministral-3-8b,1798302205,process=ollama/process_id=19000,2.1481689788776404
+ministral-3-8b,1798302207,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302209,process=ollama/process_id=19000,1.5623047119110112
+ministral-3-8b,1798302211,process=ollama/process_id=19000,0.78125
+ministral-3-8b,1798302213,process=ollama/process_id=19000,0.78125
+ministral-3-8b,1798302215,process=ollama/process_id=19000,0.9766845855731964
+ministral-3-8b,1798302217,process=ollama/process_id=19000,0.7813476684585572
+ministral-3-8b,1798302219,process=ollama/process_id=19000,0.78125
+ministral-3-8b,1798302221,process=ollama/process_id=19000,0.3906738342292786
+ministral-3-8b,1798302223,process=ollama/process_id=19000,0
+ministral-3-8b,1798302225,process=ollama/process_id=19000,0
+ministral-3-8b,1798302227,process=ollama/process_id=19000,4.296875
+ministral-3-8b,1798302229,process=ollama/process_id=19000,8.203125
+ministral-3-8b,1798302231,process=ollama/process_id=19000,8.202099737532809
+ministral-3-8b,1798302233,process=ollama/process_id=19000,8.203125
+ministral-3-8b,1798302235,process=ollama/process_id=19000,3.9067383422927855
+ministral-3-8b,1798302237,process=ollama/process_id=19000,0
+ministral-3-8b,1798302239,process=ollama/process_id=19000,0
+ministral-3-8b,1798302241,process=ollama/process_id=19000,0
+ministral-3-8b,1798302243,process=ollama/process_id=19000,0
+ministral-3-8b,1798302245,process=ollama/process_id=19000,0
+ministral-3-8b,1798302247,process=ollama/process_id=19000,0
+ministral-3-8b,1798302249,process=ollama/process_id=19000,0
+ministral-3-8b,1798302251,process=ollama/process_id=19000,0
+ministral-3-8b,1798302253,process=ollama/process_id=19000,0
+ministral-3-8b,1798302255,process=ollama/process_id=19000,0
+ministral-3-8b,1798302257,process=ollama/process_id=19000,0
+ministral-3-8b,1798302259,process=ollama/process_id=19000,0
+ministral-3-8b,1798302261,process=ollama/process_id=19000,0
+ministral-3-8b,1798302263,process=ollama/process_id=19000,0
+ministral-3-8b,1798302265,process=ollama/process_id=19000,0
+ministral-3-8b,1798302267,process=ollama/process_id=19000,0
+ministral-3-8b,1798302269,process=ollama/process_id=19000,0
+ministral-3-8b,1798302271,process=ollama/process_id=19000,0
+ministral-3-8b,1798302273,process=ollama/process_id=19000,0
+ministral-3-8b,1798302275,process=ollama/process_id=19000,0
+ministral-3-8b,1798302277,process=ollama/process_id=19000,0
+ministral-3-8b,1798302279,process=ollama/process_id=19000,0
+ministral-3-8b,1798302281,process=ollama/process_id=19000,0
+ministral-3-8b,1798302283,process=ollama/process_id=19000,0
+ministral-3-8b,1798302285,process=ollama/process_id=19000,0
+ministral-3-8b,1798302287,process=ollama/process_id=19000,0
+ministral-3-8b,1798302289,process=ollama/process_id=19000,0.1953125
+ministral-3-8b,1798302291,process=ollama/process_id=19000,0.1953125
+ministral-3-8b,1798302293,process=ollama/process_id=19000,0.1953125
+ministral-3-8b,1798302295,process=ollama/process_id=19000,0.1952880889888764
+ministral-3-8b,1798302297,process=ollama/process_id=19000,0.1953125
+ministral-3-8b,1798302299,process=ollama/process_id=19000,0.390625
+ministral-3-8b,1798302301,process=ollama/process_id=19000,0.5860840210052514
+ministral-3-8b,1798302303,process=ollama/process_id=19000,1.1721680420105027
+ministral-3-8b,1798302305,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302307,process=ollama/process_id=19000,1.1720215026878358
+ministral-3-8b,1798302309,process=ollama/process_id=19000,1.5623047119110107
+ministral-3-8b,1798302311,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302313,process=ollama/process_id=19000,1.172021502687836
+ministral-3-8b,1798302315,process=ollama/process_id=19000,1.3673584198024753
+ministral-3-8b,1798302317,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302319,process=ollama/process_id=19000,1.5623047119110107
+ministral-3-8b,1798302321,process=ollama/process_id=19000,1.953125
+ministral-3-8b,1798302323,process=ollama/process_id=19000,2.343457067866516
+ministral-3-8b,1798302325,process=ollama/process_id=19000,1.758032254031754
+ministral-3-8b,1798302327,process=ollama/process_id=19000,1.3673584198024755
+ministral-3-8b,1798302329,process=ollama/process_id=19000,1.171728533933258
+ministral-3-8b,1798302331,process=ollama/process_id=19000,0.5860840210052514
+ministral-3-8b,1798302333,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302335,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302337,process=ollama/process_id=19000,1.3675293823455865
+ministral-3-8b,1798302339,process=ollama/process_id=19000,1.5623047119110112
+ministral-3-8b,1798302341,process=ollama/process_id=19000,0.9766845855731967
+ministral-3-8b,1798302343,process=ollama/process_id=19000,0.9766845855731967
+ministral-3-8b,1798302345,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302347,process=ollama/process_id=19000,1.3673584198024753
+ministral-3-8b,1798302349,process=ollama/process_id=19000,1.5623047119110112
+ministral-3-8b,1798302351,process=ollama/process_id=19000,1.7575928008998876
+ministral-3-8b,1798302353,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302355,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302357,process=ollama/process_id=19000,1.9533691711463934
+ministral-3-8b,1798302359,process=ollama/process_id=19000,1.758032254031754
+ministral-3-8b,1798302361,process=ollama/process_id=19000,1.3673584198024753
+ministral-3-8b,1798302363,process=ollama/process_id=19000,1.5626953369171144
+ministral-3-8b,1798302365,process=ollama/process_id=19000,1.5626953369171144
+ministral-3-8b,1798302367,process=ollama/process_id=19000,1.3673584198024753
+ministral-3-8b,1798302369,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302371,process=ollama/process_id=19000,2.1481689788776404
+ministral-3-8b,1798302373,process=ollama/process_id=19000,2.7340332458442695
+ministral-3-8b,1798302375,process=ollama/process_id=19000,2.929321334833146
+ministral-3-8b,1798302377,process=ollama/process_id=19000,3.125
+ministral-3-8b,1798302379,process=ollama/process_id=19000,2.5393799224903106
+ministral-3-8b,1798302381,process=ollama/process_id=19000,1.5626953369171144
+ministral-3-8b,1798302383,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302385,process=ollama/process_id=19000,0.976440444944382
+ministral-3-8b,1798302387,process=ollama/process_id=19000,0.7811523559555056
+ministral-3-8b,1798302389,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302391,process=ollama/process_id=19000,1.5630861573089911
+ministral-3-8b,1798302393,process=ollama/process_id=19000,2.1489747436859217
+ministral-3-8b,1798302395,process=ollama/process_id=19000,2.3443360840210055
+ministral-3-8b,1798302397,process=ollama/process_id=19000,1.5628907226806703
+ministral-3-8b,1798302399,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302401,process=ollama/process_id=19000,0.5859375
+ministral-3-8b,1798302403,process=ollama/process_id=19000,0.9765625
+ministral-3-8b,1798302405,process=ollama/process_id=19000,1.3670166229221348
+ministral-3-8b,1798302407,process=ollama/process_id=19000,1.5623047119110112
+ministral-3-8b,1798302409,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302411,process=ollama/process_id=19000,0.5859375
+ministral-3-8b,1798302413,process=ollama/process_id=19000,0.78125
+ministral-3-8b,1798302415,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302417,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302419,process=ollama/process_id=19000,1.9533691711463934
+ministral-3-8b,1798302421,process=ollama/process_id=19000,2.148706088261033
+ministral-3-8b,1798302423,process=ollama/process_id=19000,1.758032254031754
+ministral-3-8b,1798302425,process=ollama/process_id=19000,1.5626953369171148
+ministral-3-8b,1798302427,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302429,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302431,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302433,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302435,process=ollama/process_id=19000,0.390625
+ministral-3-8b,1798302437,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302439,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302441,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302443,process=ollama/process_id=19000,2.5390625
+ministral-3-8b,1798302445,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302447,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302449,process=ollama/process_id=19000,1.952880889888764
+ministral-3-8b,1798302451,process=ollama/process_id=19000,1.953613403350838
+ministral-3-8b,1798302453,process=ollama/process_id=19000,1.5628907226806703
+ministral-3-8b,1798302455,process=ollama/process_id=19000,2.148706088261033
+ministral-3-8b,1798302457,process=ollama/process_id=19000,1.9536134033508377
+ministral-3-8b,1798302459,process=ollama/process_id=19000,1.5625000000000004
+ministral-3-8b,1798302461,process=ollama/process_id=19000,1.9531250000000007
+ministral-3-8b,1798302463,process=ollama/process_id=19000,1.3673584198024753
+ministral-3-8b,1798302465,process=ollama/process_id=19000,0.9766845855731967
+ministral-3-8b,1798302467,process=ollama/process_id=19000,1.3671875000000004
+ministral-3-8b,1798302469,process=ollama/process_id=19000,1.171728533933258
+ministral-3-8b,1798302471,process=ollama/process_id=19000,0.9765625000000003
+ministral-3-8b,1798302473,process=ollama/process_id=19000,1.757592800899887
+ministral-3-8b,1798302475,process=ollama/process_id=19000,1.9528808898887633
+ministral-3-8b,1798302477,process=ollama/process_id=19000,1.953125
+ministral-3-8b,1798302479,process=ollama/process_id=19000,1.9528808898887635
+ministral-3-8b,1798302481,process=ollama/process_id=19000,1.3673584198024755
+ministral-3-8b,1798302483,process=ollama/process_id=19000,0.7813476684585574
+ministral-3-8b,1798302485,process=ollama/process_id=19000,1.7580322540317543
+ministral-3-8b,1798302487,process=ollama/process_id=19000,1.758032254031754
+ministral-3-8b,1798302489,process=ollama/process_id=19000,1.7580322540317543
+ministral-3-8b,1798302491,process=ollama/process_id=19000,1.5626953369171148
+ministral-3-8b,1798302493,process=ollama/process_id=19000,0.3906250000000001
+ministral-3-8b,1798302495,process=ollama/process_id=19000,1.5625000000000004
+ministral-3-8b,1798302497,process=ollama/process_id=19000,1.5623047119110112
+ministral-3-8b,1798302499,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302501,process=ollama/process_id=19000,1.7578125000000004
+ministral-3-8b,1798302503,process=ollama/process_id=19000,1.3673584198024755
+ministral-3-8b,1798302505,process=ollama/process_id=19000,1.5625000000000004
+ministral-3-8b,1798302507,process=ollama/process_id=19000,2.1481689788776404
+ministral-3-8b,1798302509,process=ollama/process_id=19000,2.539062500000001
+ministral-3-8b,1798302511,process=ollama/process_id=19000,1.758032254031754
+ministral-3-8b,1798302513,process=ollama/process_id=19000,1.758252063015754
+ministral-3-8b,1798302515,process=ollama/process_id=19000,1.3675293823455865
+ministral-3-8b,1798302517,process=ollama/process_id=19000,1.1721680420105027
+ministral-3-8b,1798302519,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302521,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302523,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302525,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302527,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302529,process=ollama/process_id=19000,1.953125
+ministral-3-8b,1798302531,process=ollama/process_id=19000,1.952880889888764
+ministral-3-8b,1798302533,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302535,process=ollama/process_id=19000,1.953125
+ministral-3-8b,1798302537,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302539,process=ollama/process_id=19000,1.3673584198024755
+ministral-3-8b,1798302541,process=ollama/process_id=19000,0.7813476684585574
+ministral-3-8b,1798302543,process=ollama/process_id=19000,1.5626953369171148
+ministral-3-8b,1798302545,process=ollama/process_id=19000,1.5626953369171148
+ministral-3-8b,1798302547,process=ollama/process_id=19000,2.148706088261033
+ministral-3-8b,1798302549,process=ollama/process_id=19000,2.5390625
+ministral-3-8b,1798302551,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302553,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302555,process=ollama/process_id=19000,1.3671875
+ministral-3-8b,1798302557,process=ollama/process_id=19000,1.171875
+ministral-3-8b,1798302559,process=ollama/process_id=19000,1.5625
+ministral-3-8b,1798302561,process=ollama/process_id=19000,1.7578125
+ministral-3-8b,1798302563,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302565,process=ollama/process_id=19000,2.5393799224903115
+ministral-3-8b,1798302567,process=ollama/process_id=19000,2.1484375
+ministral-3-8b,1798302569,process=ollama/process_id=19000,2.734375
+ministral-3-8b,1798302571,process=ollama/process_id=19000,2.34375
+ministral-3-8b,1798302573,process=ollama/process_id=19000,1.952880889888764
+ministral-3-8b,1798302575,process=ollama/process_id=19000,2.3440430053756725
+ministral-3-8b,1798302577,process=ollama/process_id=19000,1.5626953369171148
+ministral-3-8b,1798302579,process=ollama/process_id=19000,1.3673584198024753
+ministral-3-8b,1798302581,process=ollama/process_id=19000,1.172021502687836
+ministral-3-8b,1798302583,process=ollama/process_id=19000,0.1953125
+ministral-3-8b,1798302585,process=ollama/process_id=19000,0
+ministral-3-8b,1798301873,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301875,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301877,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301879,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301881,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301883,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301885,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301887,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301889,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301891,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301893,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301895,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301897,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301899,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301901,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301903,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301905,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301907,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301909,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301911,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301913,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301915,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301917,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301919,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301921,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301923,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301925,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301927,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301929,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301931,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301933,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301935,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301937,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301939,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301941,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301943,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301945,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301947,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301949,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301951,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301953,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301955,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301957,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301959,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301961,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301963,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301965,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301967,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301969,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301971,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301973,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301975,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301977,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301979,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301981,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301983,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301985,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301987,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301989,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301991,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301993,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301995,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301997,process=ollama app/process_id=18864,0
+ministral-3-8b,1798301999,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302001,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302003,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302005,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302007,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302009,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302011,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302013,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302015,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302017,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302019,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302021,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302023,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302025,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302027,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302029,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302031,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302033,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302035,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302037,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302039,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302041,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302043,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302045,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302047,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302049,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302051,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302053,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302055,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302057,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302059,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302061,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302063,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302065,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302067,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302069,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302071,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302073,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302075,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302077,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302079,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302081,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302083,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302085,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302087,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302089,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302091,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302093,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302095,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302097,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302099,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302101,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302103,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302105,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302107,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302109,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302111,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302113,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302115,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302117,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302119,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302121,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302123,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302125,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302127,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302129,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302131,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302133,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302135,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302137,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302139,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302141,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302143,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302145,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302147,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302149,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302151,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302153,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302155,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302157,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302159,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302161,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302163,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302165,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302167,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302169,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302171,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302173,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302175,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302177,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302179,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302181,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302183,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302185,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302187,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302189,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302191,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302193,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302195,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302197,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302199,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302201,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302203,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302205,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302207,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302209,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302211,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302213,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302215,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302217,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302219,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302221,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302223,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302225,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302227,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302229,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302231,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302233,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302235,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302237,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302239,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302241,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302243,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302245,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302247,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302249,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302251,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302253,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302255,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302257,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302259,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302261,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302263,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302265,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302267,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302269,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302271,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302273,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302275,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302277,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302279,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302281,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302283,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302285,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302287,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302289,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302291,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302293,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302295,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302297,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302299,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302301,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302303,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302305,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302307,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302309,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302311,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302313,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302315,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302317,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302319,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302321,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302323,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302325,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302327,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302329,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302331,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302333,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302335,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302337,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302339,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302341,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302343,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302345,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302347,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302349,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302351,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302353,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302355,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302357,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302359,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302361,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302363,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302365,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302367,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302369,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302371,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302373,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302375,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302377,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302379,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302381,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302383,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302385,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302387,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302389,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302391,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302393,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302395,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302397,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302399,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302401,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302403,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302405,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302407,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302409,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302411,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302413,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302415,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302417,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302419,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302421,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302423,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302425,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302427,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302429,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302431,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302433,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302435,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302437,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302439,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302441,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302443,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302445,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302447,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302449,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302451,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302453,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302455,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302457,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302459,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302461,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302463,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302465,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302467,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302469,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302471,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302473,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302475,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302477,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302479,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302481,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302483,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302485,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302487,process=ollama app/process_id=18864,0.3906738342292787
+ministral-3-8b,1798302489,process=ollama app/process_id=18864,0.3906738342292787
+ministral-3-8b,1798302491,process=ollama app/process_id=18864,0.3906738342292787
+ministral-3-8b,1798302493,process=ollama app/process_id=18864,0.3906250000000001
+ministral-3-8b,1798302495,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302497,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302499,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302501,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302503,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302505,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302507,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302509,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302511,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302513,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302515,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302517,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302519,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302521,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302523,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302525,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302527,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302529,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302531,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302533,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302535,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302537,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302539,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302541,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302543,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302545,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302547,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302549,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302551,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302553,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302555,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302557,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302559,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302561,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302563,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302565,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302567,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302569,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302571,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302573,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302575,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302577,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302579,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302581,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302583,process=ollama app/process_id=18864,0
+ministral-3-8b,1798302585,process=ollama app/process_id=18864,0

@@ -1,5 +1,6 @@
 package com.demo.rag.happiness.llm
 
+import io.micrometer.core.instrument.simple.SimpleMeterRegistry
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Test
 import org.springframework.http.HttpMethod
@@ -15,6 +16,7 @@ import org.springframework.web.client.HttpServerErrorException
 import org.springframework.web.client.ResourceAccessException
 import org.springframework.web.client.RestClient
 import java.io.IOException
+import java.util.concurrent.TimeUnit
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
 import kotlin.test.assertIs
@@ -22,6 +24,7 @@ import kotlin.test.assertIs
 class OllamaLlmClientTest {
     private lateinit var server: MockRestServiceServer
     private lateinit var client: OllamaLlmClient
+    private val registry = SimpleMeterRegistry()
 
     @BeforeEach
     fun setUp() {
@@ -32,6 +35,7 @@ class OllamaLlmClientTest {
                 restClientBuilder = builder,
                 ollamaUrl = OLLAMA_URL,
                 chatModel = MODEL,
+                metrics = LlmMetrics(registry),
             )
     }
 
@@ -62,15 +66,63 @@ class OllamaLlmClientTest {
                 ),
             )
 
-        val answer = client.prompt("Reformule la question.", "La perceuse ne démarre pas.")
+        val answer = client.prompt("Reformule la question.", "La perceuse ne démarre pas.", CALL)
 
         assertEquals("Produit défectueux à la livraison ?", answer)
         server.verify()
     }
 
     @Test
+    fun `prompt records the durations and tokens reported by Ollama`() {
+        server
+            .expect(requestTo("$OLLAMA_URL/api/chat"))
+            .andRespond(
+                withSuccess(
+                    """
+                    {
+                      "message": {"role": "assistant", "content": "ok"},
+                      "done_reason": "length",
+                      "load_duration": 2000000000,
+                      "prompt_eval_duration": 500000000,
+                      "eval_duration": 4000000000,
+                      "prompt_eval_count": 1729,
+                      "prompt_eval_cached_count": 1728,
+                      "eval_count": 235
+                    }
+                    """,
+                    MediaType.APPLICATION_JSON,
+                ),
+            )
+
+        client.prompt("Reformule la question.", "question", CALL)
+
+        fun seconds(name: String) = registry.get(name).timer().totalTime(TimeUnit.SECONDS)
+
+        fun tokens(kind: String) =
+            registry
+                .get("llm.tokens")
+                .tags("kind", kind, "profile", "baseline", "operation", "draft")
+                .counter()
+                .count()
+        assertEquals(2.0, seconds("llm.load"))
+        assertEquals(0.5, seconds("llm.prompt.eval"))
+        assertEquals(4.0, seconds("llm.generation"))
+        assertEquals(1729.0, tokens("prompt"))
+        assertEquals(1728.0, tokens("prompt_cached"))
+        assertEquals(235.0, tokens("output"))
+        assertEquals(
+            1.0,
+            registry
+                .get("llm.completions")
+                .tags("done_reason", "length")
+                .counter()
+                .count(),
+        )
+    }
+
+    @Test
     fun `prompt rejects a blank user message without calling Ollama`() {
-        assertFailsWith<IllegalArgumentException> { client.prompt("Reformule la question.", "  ") }
+        assertFailsWith<IllegalArgumentException> { client.prompt("Reformule la question.", "  ", CALL) }
 
         server.verify()
     }
@@ -81,7 +133,7 @@ class OllamaLlmClientTest {
             .expect(requestTo("$OLLAMA_URL/api/chat"))
             .andRespond(withServerError())
 
-        val exception = assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question") }
+        val exception = assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question", CALL) }
 
         assertIs<HttpServerErrorException>(exception.cause)
         server.verify()
@@ -93,7 +145,7 @@ class OllamaLlmClientTest {
             .expect(requestTo("$OLLAMA_URL/api/chat"))
             .andRespond(withException(IOException("Connection refused")))
 
-        val exception = assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question") }
+        val exception = assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question", CALL) }
 
         assertIs<ResourceAccessException>(exception.cause)
         server.verify()
@@ -107,7 +159,7 @@ class OllamaLlmClientTest {
                 withSuccess("""{"message": {"role": "assistant", "content": "   "}}""", MediaType.APPLICATION_JSON),
             )
 
-        val exception = assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question") }
+        val exception = assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question", CALL) }
 
         assertEquals("Ollama /api/chat returned no content with model $MODEL", exception.message)
         server.verify()
@@ -119,7 +171,7 @@ class OllamaLlmClientTest {
             .expect(requestTo("$OLLAMA_URL/api/chat"))
             .andRespond(withSuccess())
 
-        assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question") }
+        assertFailsWith<LlmException> { client.prompt("Reformule la question.", "question", CALL) }
 
         server.verify()
     }
@@ -127,5 +179,6 @@ class OllamaLlmClientTest {
     companion object {
         private const val OLLAMA_URL = "http://ollama.test"
         private const val MODEL = "qwen3:8b"
+        private val CALL = LlmCall("baseline", LlmOperation.DRAFT)
     }
 }

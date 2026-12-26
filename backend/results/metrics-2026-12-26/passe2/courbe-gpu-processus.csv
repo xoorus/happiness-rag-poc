@@ -1,0 +1,1745 @@
+model,timestamp,serie,valeur
+qwen3-4b-instruct,1798305291,engtype=Compute 0/process_id=16172,11.174260448333333
+qwen3-4b-instruct,1798305293,engtype=Compute 0/process_id=16172,11.35085470025
+qwen3-4b-instruct,1798305295,engtype=Compute 0/process_id=16172,11.35085470025
+qwen3-4b-instruct,1798305297,engtype=Compute 0/process_id=16172,11.3459824375
+qwen3-4b-instruct,1798305299,engtype=Compute 0/process_id=16172,16.828789999999998
+qwen3-4b-instruct,1798305301,engtype=Compute 0/process_id=16172,36.78008252063017
+qwen3-4b-instruct,1798305303,engtype=Compute 0/process_id=16172,56.93532883220806
+qwen3-4b-instruct,1798305305,engtype=Compute 0/process_id=16172,76.60982120530133
+qwen3-4b-instruct,1798305307,engtype=Compute 0/process_id=16172,81.53466491622906
+qwen3-4b-instruct,1798305309,engtype=Compute 0/process_id=16172,79.01723909511311
+qwen3-4b-instruct,1798305311,engtype=Compute 0/process_id=16172,79.19144625000001
+qwen3-4b-instruct,1798305313,engtype=Compute 0/process_id=16172,78.69591750000001
+qwen3-4b-instruct,1798305315,engtype=Compute 0/process_id=16172,78.38583052118484
+qwen3-4b-instruct,1798305317,engtype=Compute 0/process_id=16172,81.0326228278535
+qwen3-4b-instruct,1798305319,engtype=Compute 0/process_id=16172,78.79279090113738
+qwen3-4b-instruct,1798305321,engtype=Compute 0/process_id=16172,79.52633
+qwen3-4b-instruct,1798305323,engtype=Compute 0/process_id=16172,77.93436000000003
+qwen3-4b-instruct,1798305325,engtype=Compute 0/process_id=16172,76.95051868516433
+qwen3-4b-instruct,1798305327,engtype=Compute 0/process_id=16172,78.31258749999996
+qwen3-4b-instruct,1798305329,engtype=Compute 0/process_id=16172,79.46746500000002
+qwen3-4b-instruct,1798305331,engtype=Compute 0/process_id=16172,79.91425981495375
+qwen3-4b-instruct,1798305333,engtype=Compute 0/process_id=16172,79.57661832729093
+qwen3-4b-instruct,1798305335,engtype=Compute 0/process_id=16172,78.97862340585148
+qwen3-4b-instruct,1798305337,engtype=Compute 0/process_id=16172,78.44547124999997
+qwen3-4b-instruct,1798305339,engtype=Compute 0/process_id=16172,78.65141982252213
+qwen3-4b-instruct,1798305341,engtype=Compute 0/process_id=16172,79.33950368796104
+qwen3-4b-instruct,1798305343,engtype=Compute 0/process_id=16172,81.04501875000003
+qwen3-4b-instruct,1798305345,engtype=Compute 0/process_id=16172,80.07363875000007
+qwen3-4b-instruct,1798305347,engtype=Compute 0/process_id=16172,80.66305125
+qwen3-4b-instruct,1798305349,engtype=Compute 0/process_id=16172,81.6010498687664
+qwen3-4b-instruct,1798305351,engtype=Compute 0/process_id=16172,80.71003499999998
+qwen3-4b-instruct,1798305353,engtype=Compute 0/process_id=16172,82.68138392299036
+qwen3-4b-instruct,1798305355,engtype=Compute 0/process_id=16172,81.78081135141892
+qwen3-4b-instruct,1798305357,engtype=Compute 0/process_id=16172,68.1983475
+qwen3-4b-instruct,1798305359,engtype=Compute 0/process_id=16172,48.54478875000004
+qwen3-4b-instruct,1798305361,engtype=Compute 0/process_id=16172,27.019327415927002
+qwen3-4b-instruct,1798305363,engtype=Compute 0/process_id=16172,19.842382797849783
+qwen3-4b-instruct,1798305365,engtype=Compute 0/process_id=16172,21.40390722680666
+qwen3-4b-instruct,1798305367,engtype=Compute 0/process_id=16172,21.401231403925447
+qwen3-4b-instruct,1798305369,engtype=Compute 0/process_id=16172,21.39588176477936
+qwen3-4b-instruct,1798305371,engtype=Compute 0/process_id=16172,19.425273750000027
+qwen3-4b-instruct,1798305373,engtype=Compute 0/process_id=16172,29.908268750000033
+qwen3-4b-instruct,1798305375,engtype=Compute 0/process_id=16172,49.399380000000015
+qwen3-4b-instruct,1798305377,engtype=Compute 0/process_id=16172,69.21847355919493
+qwen3-4b-instruct,1798305379,engtype=Compute 0/process_id=16172,77.70927125
+qwen3-4b-instruct,1798305381,engtype=Compute 0/process_id=16172,77.1451075
+qwen3-4b-instruct,1798305383,engtype=Compute 0/process_id=16172,77.42636875000004
+qwen3-4b-instruct,1798305385,engtype=Compute 0/process_id=16172,76.54767125
+qwen3-4b-instruct,1798305387,engtype=Compute 0/process_id=16172,75.83261124999999
+qwen3-4b-instruct,1798305389,engtype=Compute 0/process_id=16172,75.99925499999998
+qwen3-4b-instruct,1798305391,engtype=Compute 0/process_id=16172,74.34542000000005
+qwen3-4b-instruct,1798305393,engtype=Compute 0/process_id=16172,75.07579572446548
+qwen3-4b-instruct,1798305395,engtype=Compute 0/process_id=16172,75.95763845480684
+qwen3-4b-instruct,1798305397,engtype=Compute 0/process_id=16172,75.4576184523065
+qwen3-4b-instruct,1798305399,engtype=Compute 0/process_id=16172,76.82199024878098
+qwen3-4b-instruct,1798305401,engtype=Compute 0/process_id=16172,75.98908261467318
+qwen3-4b-instruct,1798305403,engtype=Compute 0/process_id=16172,76.72035125000001
+qwen3-4b-instruct,1798305405,engtype=Compute 0/process_id=16172,76.86485750000003
+qwen3-4b-instruct,1798305407,engtype=Compute 0/process_id=16172,76.79791875
+qwen3-4b-instruct,1798305409,engtype=Compute 0/process_id=16172,77.04666333291662
+qwen3-4b-instruct,1798305411,engtype=Compute 0/process_id=16172,75.68541374999995
+qwen3-4b-instruct,1798305413,engtype=Compute 0/process_id=16172,75.24404000000011
+qwen3-4b-instruct,1798305415,engtype=Compute 0/process_id=16172,74.46365625000001
+qwen3-4b-instruct,1798305417,engtype=Compute 0/process_id=16172,74.60040000000009
+qwen3-4b-instruct,1798305419,engtype=Compute 0/process_id=16172,74.5160975000001
+qwen3-4b-instruct,1798305421,engtype=Compute 0/process_id=16172,76.61577697212148
+qwen3-4b-instruct,1798305423,engtype=Compute 0/process_id=16172,76.993285
+qwen3-4b-instruct,1798305425,engtype=Compute 0/process_id=16172,77.52441930241272
+qwen3-4b-instruct,1798305427,engtype=Compute 0/process_id=16172,77.55050881360155
+qwen3-4b-instruct,1798305429,engtype=Compute 0/process_id=16172,77.56848624999986
+qwen3-4b-instruct,1798305431,engtype=Compute 0/process_id=16172,77.44424178022246
+qwen3-4b-instruct,1798305433,engtype=Compute 0/process_id=16172,77.44160625000004
+qwen3-4b-instruct,1798305435,engtype=Compute 0/process_id=16172,79.06320959880014
+qwen3-4b-instruct,1798305437,engtype=Compute 0/process_id=16172,77.66600500000003
+qwen3-4b-instruct,1798305439,engtype=Compute 0/process_id=16172,78.1572153480815
+qwen3-4b-instruct,1798305441,engtype=Compute 0/process_id=16172,77.91609874999992
+qwen3-4b-instruct,1798305443,engtype=Compute 0/process_id=16172,76.5828341042631
+qwen3-4b-instruct,1798305445,engtype=Compute 0/process_id=16172,66.14552625000005
+qwen3-4b-instruct,1798305447,engtype=Compute 0/process_id=16172,46.76181522690342
+qwen3-4b-instruct,1798305449,engtype=Compute 0/process_id=16172,27.26358125000008
+qwen3-4b-instruct,1798305451,engtype=Compute 0/process_id=16172,8.57769692423103
+qwen3-4b-instruct,1798305517,engtype=Compute 0/process_id=16172,12.302951618952394
+qwen3-4b-instruct,1798305519,engtype=Compute 0/process_id=16172,12.301413750000023
+qwen3-4b-instruct,1798305521,engtype=Compute 0/process_id=16172,12.301413750000023
+qwen3-4b-instruct,1798305523,engtype=Compute 0/process_id=16172,16.529837500000077
+qwen3-4b-instruct,1798305525,engtype=Compute 0/process_id=16172,23.78278749999989
+qwen3-4b-instruct,1798305527,engtype=Compute 0/process_id=16172,45.098813749999955
+qwen3-4b-instruct,1798305529,engtype=Compute 0/process_id=16172,63.2528121484814
+qwen3-4b-instruct,1798305531,engtype=Compute 0/process_id=16172,80.32852999999989
+qwen3-4b-instruct,1798305533,engtype=Compute 0/process_id=16172,81.06091000000006
+qwen3-4b-instruct,1798305535,engtype=Compute 0/process_id=16172,79.23886499999995
+qwen3-4b-instruct,1798305537,engtype=Compute 0/process_id=16172,82.83389625000001
+qwen3-4b-instruct,1798305539,engtype=Compute 0/process_id=16172,80.93395625
+qwen3-4b-instruct,1798305541,engtype=Compute 0/process_id=16172,81.1099699962496
+qwen3-4b-instruct,1798305543,engtype=Compute 0/process_id=16172,82.01226931732933
+qwen3-4b-instruct,1798305545,engtype=Compute 0/process_id=16172,80.49265066266558
+qwen3-4b-instruct,1798305547,engtype=Compute 0/process_id=16172,82.0034725000001
+qwen3-4b-instruct,1798305549,engtype=Compute 0/process_id=16172,82.06756155480578
+qwen3-4b-instruct,1798305551,engtype=Compute 0/process_id=16172,80.56310500000006
+qwen3-4b-instruct,1798305553,engtype=Compute 0/process_id=16172,80.95939000000013
+qwen3-4b-instruct,1798305555,engtype=Compute 0/process_id=16172,80.68786973371675
+qwen3-4b-instruct,1798305557,engtype=Compute 0/process_id=16172,80.92285785723213
+qwen3-4b-instruct,1798305559,engtype=Compute 0/process_id=16172,81.56430625000013
+qwen3-4b-instruct,1798305561,engtype=Compute 0/process_id=16172,81.98344456942887
+qwen3-4b-instruct,1798305563,engtype=Compute 0/process_id=16172,81.18897749999974
+qwen3-4b-instruct,1798305565,engtype=Compute 0/process_id=16172,79.91487624999998
+qwen3-4b-instruct,1798305567,engtype=Compute 0/process_id=16172,81.35100249999994
+qwen3-4b-instruct,1798305569,engtype=Compute 0/process_id=16172,79.64842999999995
+qwen3-4b-instruct,1798305571,engtype=Compute 0/process_id=16172,79.15403675459454
+qwen3-4b-instruct,1798305573,engtype=Compute 0/process_id=16172,79.59835104388051
+qwen3-4b-instruct,1798305575,engtype=Compute 0/process_id=16172,78.53556444555551
+qwen3-4b-instruct,1798305577,engtype=Compute 0/process_id=16172,80.05319454863731
+qwen3-4b-instruct,1798305579,engtype=Compute 0/process_id=16172,80.83843769528815
+qwen3-4b-instruct,1798305581,engtype=Compute 0/process_id=16172,81.76186374999972
+qwen3-4b-instruct,1798305583,engtype=Compute 0/process_id=16172,81.53271500000017
+qwen3-4b-instruct,1798305585,engtype=Compute 0/process_id=16172,80.37928133983246
+qwen3-4b-instruct,1798305587,engtype=Compute 0/process_id=16172,79.99766595824453
+qwen3-4b-instruct,1798305589,engtype=Compute 0/process_id=16172,63.428345000000164
+qwen3-4b-instruct,1798305591,engtype=Compute 0/process_id=16172,43.76125625
+qwen3-4b-instruct,1798305593,engtype=Compute 0/process_id=16172,24.036412499999926
+qwen3-4b-instruct,1798305595,engtype=Compute 0/process_id=16172,19.880862500000163
+qwen3-4b-instruct,1798305597,engtype=Compute 0/process_id=16172,15.900163729533883
+qwen3-4b-instruct,1798305599,engtype=Compute 0/process_id=16172,15.900163729533883
+qwen3-4b-instruct,1798305601,engtype=Compute 0/process_id=16172,15.906127781945562
+qwen3-4b-instruct,1798305603,engtype=Compute 0/process_id=16172,18.263446680835017
+qwen3-4b-instruct,1798305605,engtype=Compute 0/process_id=16172,36.943167041760375
+qwen3-4b-instruct,1798305607,engtype=Compute 0/process_id=16172,56.47671042760677
+qwen3-4b-instruct,1798305609,engtype=Compute 0/process_id=16172,75.37054874999995
+qwen3-4b-instruct,1798305611,engtype=Compute 0/process_id=16172,76.20295625000004
+qwen3-4b-instruct,1798305613,engtype=Compute 0/process_id=16172,77.00516750000013
+qwen3-4b-instruct,1798305615,engtype=Compute 0/process_id=16172,76.51732216527061
+qwen3-4b-instruct,1798305617,engtype=Compute 0/process_id=16172,77.3525424999999
+qwen3-4b-instruct,1798305619,engtype=Compute 0/process_id=16172,78.32175499999998
+qwen3-4b-instruct,1798305621,engtype=Compute 0/process_id=16172,77.94443374999993
+qwen3-4b-instruct,1798305623,engtype=Compute 0/process_id=16172,79.43273340832394
+qwen3-4b-instruct,1798305625,engtype=Compute 0/process_id=16172,80.27127515939496
+qwen3-4b-instruct,1798305627,engtype=Compute 0/process_id=16172,80.67662207775987
+qwen3-4b-instruct,1798305629,engtype=Compute 0/process_id=16172,81.55064133016603
+qwen3-4b-instruct,1798305631,engtype=Compute 0/process_id=16172,81.43472243060792
+qwen3-4b-instruct,1798305633,engtype=Compute 0/process_id=16172,80.39105749999997
+qwen3-4b-instruct,1798305635,engtype=Compute 0/process_id=16172,80.17163124999982
+qwen3-4b-instruct,1798305637,engtype=Compute 0/process_id=16172,79.60398250000011
+qwen3-4b-instruct,1798305639,engtype=Compute 0/process_id=16172,78.72539182602145
+qwen3-4b-instruct,1798305641,engtype=Compute 0/process_id=16172,76.9351918989873
+qwen3-4b-instruct,1798305643,engtype=Compute 0/process_id=16172,76.70168375000017
+qwen3-4b-instruct,1798305645,engtype=Compute 0/process_id=16172,75.85851249999997
+qwen3-4b-instruct,1798305647,engtype=Compute 0/process_id=16172,76.80339542442809
+qwen3-4b-instruct,1798305649,engtype=Compute 0/process_id=16172,78.80569928758926
+qwen3-4b-instruct,1798305651,engtype=Compute 0/process_id=16172,78.18546068258524
+qwen3-4b-instruct,1798305653,engtype=Compute 0/process_id=16172,79.05438625000016
+qwen3-4b-instruct,1798305655,engtype=Compute 0/process_id=16172,78.39313710786153
+qwen3-4b-instruct,1798305657,engtype=Compute 0/process_id=16172,77.52581124999978
+qwen3-4b-instruct,1798305659,engtype=Compute 0/process_id=16172,77.53598375000017
+qwen3-4b-instruct,1798305661,engtype=Compute 0/process_id=16172,77.40860232529056
+qwen3-4b-instruct,1798305671,engtype=Compute 0/process_id=16172,75.34473940757402
+qwen3-4b-instruct,1798305673,engtype=Compute 0/process_id=16172,75.12154749999986
+qwen3-4b-instruct,1798305675,engtype=Compute 0/process_id=16172,76.34059499999992
+qwen3-4b-instruct,1798305677,engtype=Compute 0/process_id=16172,76.86498812648406
+qwen3-4b-instruct,1798305679,engtype=Compute 0/process_id=16172,79.06499499999988
+qwen3-4b-instruct,1798305681,engtype=Compute 0/process_id=16172,77.56396250000002
+qwen3-4b-instruct,1798305683,engtype=Compute 0/process_id=16172,76.64673040869873
+qwen3-4b-instruct,1798305685,engtype=Compute 0/process_id=16172,76.67464625000022
+qwen3-4b-instruct,1798305687,engtype=Compute 0/process_id=16172,74.77789598699839
+qwen3-4b-instruct,1798305689,engtype=Compute 0/process_id=16172,75.92768596074531
+qwen3-4b-instruct,1798305691,engtype=Compute 0/process_id=16172,58.63212178044521
+qwen3-4b-instruct,1798305693,engtype=Compute 0/process_id=16172,38.938243310827644
+qwen3-4b-instruct,1798305695,engtype=Compute 0/process_id=16172,20.874375546943348
+qwen3-4b-instruct,1798305221,engtype=Compute 0/process_id=24452,2.5127499704852427
+qwen3-4b-instruct,1798305223,engtype=Compute 0/process_id=24452,10.029014829
+qwen3-4b-instruct,1798305225,engtype=Compute 0/process_id=24452,9.395641940156693
+qwen3-4b-instruct,1798305227,engtype=Compute 0/process_id=24452,9.076606914500001
+qwen3-4b-instruct,1798305229,engtype=Compute 0/process_id=24452,8.016642919635046
+qwen3-4b-instruct,1798305385,engtype=Compute 0/process_id=24452,0.5226112499999991
+qwen3-4b-instruct,1798305387,engtype=Compute 0/process_id=24452,0.568817499999999
+qwen3-4b-instruct,1798305389,engtype=Compute 0/process_id=24452,0.5678224999999981
+qwen3-4b-instruct,1798305391,engtype=Compute 0/process_id=24452,0.6621412499999979
+qwen3-4b-instruct,1798305393,engtype=Compute 0/process_id=24452,0.6646505813226672
+qwen3-4b-instruct,1798305395,engtype=Compute 0/process_id=24452,0.5709263657957252
+qwen3-4b-instruct,1798305397,engtype=Compute 0/process_id=24452,0.5731291411426445
+qwen3-4b-instruct,1798305399,engtype=Compute 0/process_id=24452,0.5239679959995007
+qwen3-4b-instruct,1798305401,engtype=Compute 0/process_id=24452,0.5232070991126103
+qwen3-4b-instruct,1798305403,engtype=Compute 0/process_id=24452,0.5208875000000002
+qwen3-4b-instruct,1798305405,engtype=Compute 0/process_id=24452,0.5658374999999993
+qwen3-4b-instruct,1798305407,engtype=Compute 0/process_id=24452,0.5185825000000005
+qwen3-4b-instruct,1798305409,engtype=Compute 0/process_id=24452,0.5193274159269915
+qwen3-4b-instruct,1798305411,engtype=Compute 0/process_id=24452,0.5715612499999995
+qwen3-4b-instruct,1798305413,engtype=Compute 0/process_id=24452,0.5957774999999998
+qwen3-4b-instruct,1798305415,engtype=Compute 0/process_id=24452,0.6691612499999999
+qwen3-4b-instruct,1798305417,engtype=Compute 0/process_id=24452,0.667065
+qwen3-4b-instruct,1798305419,engtype=Compute 0/process_id=24452,0.7341449999999999
+qwen3-4b-instruct,1798305421,engtype=Compute 0/process_id=24452,0.5689548693586686
+qwen3-4b-instruct,1798305423,engtype=Compute 0/process_id=24452,0.547196250000001
+qwen3-4b-instruct,1798305425,engtype=Compute 0/process_id=24452,0.502131516439553
+qwen3-4b-instruct,1798305455,engtype=Compute 0/process_id=24452,9.04916239529941
+qwen3-4b-instruct,1798305457,engtype=Compute 0/process_id=24452,10.196800850106264
+qwen3-4b-instruct,1798305459,engtype=Compute 0/process_id=24452,10.194251968503938
+qwen3-4b-instruct,1798305461,engtype=Compute 0/process_id=24452,10.19552625
+qwen3-4b-instruct,1798305463,engtype=Compute 0/process_id=24452,1.147495000000004
+qwen3-4b-instruct,1798305609,engtype=Compute 0/process_id=24452,0.5804337499999979
+qwen3-4b-instruct,1798305645,engtype=Compute 0/process_id=24452,0.5245537500000008
+qwen3-4b-instruct,1798305671,engtype=Compute 0/process_id=24452,0.5715135608049016
+qwen3-4b-instruct,1798305673,engtype=Compute 0/process_id=24452,0.5694937499999997
+qwen3-4b-instruct,1798305675,engtype=Compute 0/process_id=24452,0.5252900000000005
+qwen3-4b-instruct,1798305683,engtype=Compute 0/process_id=24452,0.5050143732033502
+qwen3-4b-instruct,1798305685,engtype=Compute 0/process_id=24452,0.5053774999999983
+qwen3-4b-instruct,1798305687,engtype=Compute 0/process_id=24452,0.5772984123015391
+qwen3-4b-instruct,1798305689,engtype=Compute 0/process_id=24452,0.5263657957244618
+qwen3-4b-instruct,1798305289,engtype=Copy/process_id=16172,1.5663671092500002
+qwen3-4b-instruct,1798305291,engtype=Copy/process_id=16172,3.233203502166667
+qwen3-4b-instruct,1798305293,engtype=Copy/process_id=16172,3.1467648620000004
+qwen3-4b-instruct,1798305295,engtype=Copy/process_id=16172,3.1467648620000004
+qwen3-4b-instruct,1798305297,engtype=Copy/process_id=16172,1.9342487499999999
+qwen3-4b-instruct,1798305299,engtype=Copy/process_id=16172,0.8686300000000001
+qwen3-4b-instruct,1798305301,engtype=Copy/process_id=16172,1.949047261815454
+qwen3-4b-instruct,1798305303,engtype=Copy/process_id=16172,3.2198524631157786
+qwen3-4b-instruct,1798305305,engtype=Copy/process_id=16172,4.624833708427108
+qwen3-4b-instruct,1798305307,engtype=Copy/process_id=16172,4.771904226056515
+qwen3-4b-instruct,1798305309,engtype=Copy/process_id=16172,5.304414448193976
+qwen3-4b-instruct,1798305311,engtype=Copy/process_id=16172,5.349631250000001
+qwen3-4b-instruct,1798305313,engtype=Copy/process_id=16172,5.4286674999999995
+qwen3-4b-instruct,1798305315,engtype=Copy/process_id=16172,5.509362579677539
+qwen3-4b-instruct,1798305317,engtype=Copy/process_id=16172,5.021697712214027
+qwen3-4b-instruct,1798305319,engtype=Copy/process_id=16172,5.528976377952756
+qwen3-4b-instruct,1798305321,engtype=Copy/process_id=16172,5.209776250000001
+qwen3-4b-instruct,1798305323,engtype=Copy/process_id=16172,5.3876662500000005
+qwen3-4b-instruct,1798305325,engtype=Copy/process_id=16172,5.824531933508313
+qwen3-4b-instruct,1798305327,engtype=Copy/process_id=16172,5.418015000000001
+qwen3-4b-instruct,1798305329,engtype=Copy/process_id=16172,5.350763749999999
+qwen3-4b-instruct,1798305331,engtype=Copy/process_id=16172,5.459907476869217
+qwen3-4b-instruct,1798305333,engtype=Copy/process_id=16172,5.4104175521940245
+qwen3-4b-instruct,1798305335,engtype=Copy/process_id=16172,5.666512878219557
+qwen3-4b-instruct,1798305337,engtype=Copy/process_id=16172,5.811010000000002
+qwen3-4b-instruct,1798305339,engtype=Copy/process_id=16172,5.845613048368952
+qwen3-4b-instruct,1798305341,engtype=Copy/process_id=16172,5.513869233654209
+qwen3-4b-instruct,1798305343,engtype=Copy/process_id=16172,5.0880387499999955
+qwen3-4b-instruct,1798305345,engtype=Copy/process_id=16172,5.375026249999998
+qwen3-4b-instruct,1798305347,engtype=Copy/process_id=16172,5.221292500000002
+qwen3-4b-instruct,1798305349,engtype=Copy/process_id=16172,5.028198975128107
+qwen3-4b-instruct,1798305351,engtype=Copy/process_id=16172,5.201875
+qwen3-4b-instruct,1798305353,engtype=Copy/process_id=16172,4.584516814601828
+qwen3-4b-instruct,1798305355,engtype=Copy/process_id=16172,4.842875359419926
+qwen3-4b-instruct,1798305357,engtype=Copy/process_id=16172,4.1329924999999985
+qwen3-4b-instruct,1798305359,engtype=Copy/process_id=16172,2.7133375000000015
+qwen3-4b-instruct,1798305361,engtype=Copy/process_id=16172,1.8020690086260769
+qwen3-4b-instruct,1798305363,engtype=Copy/process_id=16172,1.3512614076759604
+qwen3-4b-instruct,1798305365,engtype=Copy/process_id=16172,1.4141972993248302
+qwen3-4b-instruct,1798305367,engtype=Copy/process_id=16172,1.4140205025628194
+qwen3-4b-instruct,1798305369,engtype=Copy/process_id=16172,1.4136670416197965
+qwen3-4b-instruct,1798305371,engtype=Copy/process_id=16172,1.5381499999999992
+qwen3-4b-instruct,1798305373,engtype=Copy/process_id=16172,2.6775625000000023
+qwen3-4b-instruct,1798305375,engtype=Copy/process_id=16172,4.192073750000002
+qwen3-4b-instruct,1798305377,engtype=Copy/process_id=16172,5.663555444430555
+qwen3-4b-instruct,1798305379,engtype=Copy/process_id=16172,6.284316250000005
+qwen3-4b-instruct,1798305381,engtype=Copy/process_id=16172,6.4913962499999975
+qwen3-4b-instruct,1798305383,engtype=Copy/process_id=16172,6.435503749999993
+qwen3-4b-instruct,1798305385,engtype=Copy/process_id=16172,6.739272500000004
+qwen3-4b-instruct,1798305387,engtype=Copy/process_id=16172,6.870277499999999
+qwen3-4b-instruct,1798305389,engtype=Copy/process_id=16172,6.789941249999998
+qwen3-4b-instruct,1798305391,engtype=Copy/process_id=16172,7.31562375
+qwen3-4b-instruct,1798305393,engtype=Copy/process_id=16172,6.981485185648201
+qwen3-4b-instruct,1798305395,engtype=Copy/process_id=16172,6.854710588823599
+qwen3-4b-instruct,1798305397,engtype=Copy/process_id=16172,7.0029653706713395
+qwen3-4b-instruct,1798305399,engtype=Copy/process_id=16172,6.705894486810859
+qwen3-4b-instruct,1798305401,engtype=Copy/process_id=16172,6.949328833895763
+qwen3-4b-instruct,1798305403,engtype=Copy/process_id=16172,6.643433750000005
+qwen3-4b-instruct,1798305405,engtype=Copy/process_id=16172,6.603591249999996
+qwen3-4b-instruct,1798305407,engtype=Copy/process_id=16172,6.550179999999994
+qwen3-4b-instruct,1798305409,engtype=Copy/process_id=16172,6.633375421927745
+qwen3-4b-instruct,1798305411,engtype=Copy/process_id=16172,6.945581249999999
+qwen3-4b-instruct,1798305413,engtype=Copy/process_id=16172,7.083430000000002
+qwen3-4b-instruct,1798305415,engtype=Copy/process_id=16172,7.337142500000004
+qwen3-4b-instruct,1798305417,engtype=Copy/process_id=16172,7.240544999999998
+qwen3-4b-instruct,1798305419,engtype=Copy/process_id=16172,7.377917499999997
+qwen3-4b-instruct,1798305421,engtype=Copy/process_id=16172,6.774365545693206
+qwen3-4b-instruct,1798305423,engtype=Copy/process_id=16172,6.582599999999994
+qwen3-4b-instruct,1798305425,engtype=Copy/process_id=16172,6.389143642955364
+qwen3-4b-instruct,1798305427,engtype=Copy/process_id=16172,6.3527215901987715
+qwen3-4b-instruct,1798305429,engtype=Copy/process_id=16172,6.436163750000001
+qwen3-4b-instruct,1798305431,engtype=Copy/process_id=16172,6.4953569196149585
+qwen3-4b-instruct,1798305433,engtype=Copy/process_id=16172,6.495401249999999
+qwen3-4b-instruct,1798305435,engtype=Copy/process_id=16172,6.045071866016747
+qwen3-4b-instruct,1798305437,engtype=Copy/process_id=16172,6.472915000000001
+qwen3-4b-instruct,1798305439,engtype=Copy/process_id=16172,6.26683789526309
+qwen3-4b-instruct,1798305441,engtype=Copy/process_id=16172,6.288066250000012
+qwen3-4b-instruct,1798305443,engtype=Copy/process_id=16172,6.63212901612701
+qwen3-4b-instruct,1798305445,engtype=Copy/process_id=16172,5.213298750000006
+qwen3-4b-instruct,1798305447,engtype=Copy/process_id=16172,3.664019252406553
+qwen3-4b-instruct,1798305449,engtype=Copy/process_id=16172,2.166073749999997
+qwen3-4b-instruct,1798305517,engtype=Copy/process_id=16172,0.8891761470183662
+qwen3-4b-instruct,1798305519,engtype=Copy/process_id=16172,0.8890649999999889
+qwen3-4b-instruct,1798305521,engtype=Copy/process_id=16172,0.8890649999999889
+qwen3-4b-instruct,1798305523,engtype=Copy/process_id=16172,1.0746487499999846
+qwen3-4b-instruct,1798305525,engtype=Copy/process_id=16172,1.4692925000000079
+qwen3-4b-instruct,1798305527,engtype=Copy/process_id=16172,2.426256250000014
+qwen3-4b-instruct,1798305529,engtype=Copy/process_id=16172,4.0211773528309
+qwen3-4b-instruct,1798305531,engtype=Copy/process_id=16172,5.076473750000021
+qwen3-4b-instruct,1798305533,engtype=Copy/process_id=16172,5.150072499999991
+qwen3-4b-instruct,1798305535,engtype=Copy/process_id=16172,5.589714999999984
+qwen3-4b-instruct,1798305537,engtype=Copy/process_id=16172,4.875399999999996
+qwen3-4b-instruct,1798305539,engtype=Copy/process_id=16172,5.257956249999984
+qwen3-4b-instruct,1798305541,engtype=Copy/process_id=16172,5.141118889861236
+qwen3-4b-instruct,1798305543,engtype=Copy/process_id=16172,5.00828082020506
+qwen3-4b-instruct,1798305545,engtype=Copy/process_id=16172,5.385166291572888
+qwen3-4b-instruct,1798305547,engtype=Copy/process_id=16172,4.637831250000013
+qwen3-4b-instruct,1798305549,engtype=Copy/process_id=16172,4.591272340957379
+qwen3-4b-instruct,1798305551,engtype=Copy/process_id=16172,4.7870412500000015
+qwen3-4b-instruct,1798305553,engtype=Copy/process_id=16172,4.659136250000007
+qwen3-4b-instruct,1798305555,engtype=Copy/process_id=16172,4.888623577947238
+qwen3-4b-instruct,1798305557,engtype=Copy/process_id=16172,4.772737842230286
+qwen3-4b-instruct,1798305559,engtype=Copy/process_id=16172,4.732475000000003
+qwen3-4b-instruct,1798305561,engtype=Copy/process_id=16172,4.442290963629545
+qwen3-4b-instruct,1798305563,engtype=Copy/process_id=16172,4.747766249999996
+qwen3-4b-instruct,1798305565,engtype=Copy/process_id=16172,5.0506937500000015
+qwen3-4b-instruct,1798305567,engtype=Copy/process_id=16172,4.7039400000000064
+qwen3-4b-instruct,1798305569,engtype=Copy/process_id=16172,5.418706250000005
+qwen3-4b-instruct,1798305571,engtype=Copy/process_id=16172,5.58086135766972
+qwen3-4b-instruct,1798305573,engtype=Copy/process_id=16172,5.446814601825232
+qwen3-4b-instruct,1798305575,engtype=Copy/process_id=16172,5.5679134891861475
+qwen3-4b-instruct,1798305577,engtype=Copy/process_id=16172,5.063579644911219
+qwen3-4b-instruct,1798305579,engtype=Copy/process_id=16172,4.725278090238704
+qwen3-4b-instruct,1798305581,engtype=Copy/process_id=16172,4.53222499999999
+qwen3-4b-instruct,1798305583,engtype=Copy/process_id=16172,4.765207499999979
+qwen3-4b-instruct,1798305585,engtype=Copy/process_id=16172,5.1227609048869045
+qwen3-4b-instruct,1798305587,engtype=Copy/process_id=16172,5.258629828728588
+qwen3-4b-instruct,1798305589,engtype=Copy/process_id=16172,4.383533750000002
+qwen3-4b-instruct,1798305591,engtype=Copy/process_id=16172,2.9575337500000076
+qwen3-4b-instruct,1798305593,engtype=Copy/process_id=16172,1.5491112499999904
+qwen3-4b-instruct,1798305595,engtype=Copy/process_id=16172,1.437836250000002
+qwen3-4b-instruct,1798305597,engtype=Copy/process_id=16172,1.2694063242094686
+qwen3-4b-instruct,1798305599,engtype=Copy/process_id=16172,1.2694063242094686
+qwen3-4b-instruct,1798305601,engtype=Copy/process_id=16172,1.2698824706176493
+qwen3-4b-instruct,1798305603,engtype=Copy/process_id=16172,1.8755081885235718
+qwen3-4b-instruct,1798305605,engtype=Copy/process_id=16172,3.539478619654921
+qwen3-4b-instruct,1798305607,engtype=Copy/process_id=16172,5.088453363340841
+qwen3-4b-instruct,1798305609,engtype=Copy/process_id=16172,6.874351249999999
+qwen3-4b-instruct,1798305611,engtype=Copy/process_id=16172,6.764286250000007
+qwen3-4b-instruct,1798305613,engtype=Copy/process_id=16172,6.573957500000005
+qwen3-4b-instruct,1798305615,engtype=Copy/process_id=16172,6.529517439679962
+qwen3-4b-instruct,1798305617,engtype=Copy/process_id=16172,6.230413750000019
+qwen3-4b-instruct,1798305619,engtype=Copy/process_id=16172,5.951166250000006
+qwen3-4b-instruct,1798305621,engtype=Copy/process_id=16172,6.047724999999993
+qwen3-4b-instruct,1798305623,engtype=Copy/process_id=16172,5.807259092613417
+qwen3-4b-instruct,1798305625,engtype=Copy/process_id=16172,5.457645955744468
+qwen3-4b-instruct,1798305627,engtype=Copy/process_id=16172,5.28481810226278
+qwen3-4b-instruct,1798305629,engtype=Copy/process_id=16172,5.171586448306041
+qwen3-4b-instruct,1798305631,engtype=Copy/process_id=16172,5.062876969242309
+qwen3-4b-instruct,1798305633,engtype=Copy/process_id=16172,5.495419999999984
+qwen3-4b-instruct,1798305635,engtype=Copy/process_id=16172,5.638948749999995
+qwen3-4b-instruct,1798305637,engtype=Copy/process_id=16172,5.738298750000004
+qwen3-4b-instruct,1798305639,engtype=Copy/process_id=16172,6.040333708286465
+qwen3-4b-instruct,1798305641,engtype=Copy/process_id=16172,6.577242155269413
+qwen3-4b-instruct,1798305643,engtype=Copy/process_id=16172,6.605587499999999
+qwen3-4b-instruct,1798305645,engtype=Copy/process_id=16172,6.871405000000008
+qwen3-4b-instruct,1798305647,engtype=Copy/process_id=16172,6.58616327040882
+qwen3-4b-instruct,1798305649,engtype=Copy/process_id=16172,5.9706786651668615
+qwen3-4b-instruct,1798305651,engtype=Copy/process_id=16172,5.98493436679584
+qwen3-4b-instruct,1798305653,engtype=Copy/process_id=16172,5.625673749999982
+qwen3-4b-instruct,1798305655,engtype=Copy/process_id=16172,5.985518060242453
+qwen3-4b-instruct,1798305657,engtype=Copy/process_id=16172,6.275509999999995
+qwen3-4b-instruct,1798305659,engtype=Copy/process_id=16172,6.486861249999998
+qwen3-4b-instruct,1798305661,engtype=Copy/process_id=16172,6.524646830853857
+qwen3-4b-instruct,1798305663,engtype=Copy/process_id=16172,6.439482370592657
+qwen3-4b-instruct,1798305665,engtype=Copy/process_id=16172,6.098043505438177
+qwen3-4b-instruct,1798305667,engtype=Copy/process_id=16172,6.253714214276792
+qwen3-4b-instruct,1798305669,engtype=Copy/process_id=16172,6.457845980747605
+qwen3-4b-instruct,1798305671,engtype=Copy/process_id=16172,7.069068866391698
+qwen3-4b-instruct,1798305673,engtype=Copy/process_id=16172,7.127892499999988
+qwen3-4b-instruct,1798305675,engtype=Copy/process_id=16172,6.772706250000016
+qwen3-4b-instruct,1798305677,engtype=Copy/process_id=16172,6.573610798650171
+qwen3-4b-instruct,1798305679,engtype=Copy/process_id=16172,5.984260000000008
+qwen3-4b-instruct,1798305681,engtype=Copy/process_id=16172,6.348793750000015
+qwen3-4b-instruct,1798305683,engtype=Copy/process_id=16172,6.56544056992873
+qwen3-4b-instruct,1798305685,engtype=Copy/process_id=16172,6.552135000000003
+qwen3-4b-instruct,1798305687,engtype=Copy/process_id=16172,7.163550443805472
+qwen3-4b-instruct,1798305689,engtype=Copy/process_id=16172,6.751293911738976
+qwen3-4b-instruct,1798305691,engtype=Copy/process_id=16172,5.095361340335106
+qwen3-4b-instruct,1798305693,engtype=Copy/process_id=16172,3.5928069517379293
+qwen3-4b-instruct,1798305695,engtype=Copy/process_id=16172,1.5132154019252453
+qwen3-4b-instruct,1798305221,engtype=Copy/process_id=24452,1.6270155937968989
+qwen3-4b-instruct,1798305223,engtype=Copy/process_id=24452,2.1297688949999998
+qwen3-4b-instruct,1798305225,engtype=Copy/process_id=24452,1.995348887814636
+qwen3-4b-instruct,1798305227,engtype=Copy/process_id=24452,1.9276404475000002
+qwen3-4b-instruct,1798305229,engtype=Copy/process_id=24452,0.7723872015997999
+qwen3-4b-instruct,1798305455,engtype=Copy/process_id=24452,0.9006625828228528
+qwen3-4b-instruct,1798305457,engtype=Copy/process_id=24452,1.0105150643830478
+qwen3-4b-instruct,1798305459,engtype=Copy/process_id=24452,1.010262467191601
+qwen3-4b-instruct,1798305461,engtype=Copy/process_id=24452,1.01038875
+ministral-3-3b,1798305843,engtype=Compute 0/process_id=20696,10.985335197774722
+ministral-3-3b,1798305845,engtype=Compute 0/process_id=20696,10.985335197774722
+ministral-3-3b,1798305847,engtype=Compute 0/process_id=20696,10.985335197774722
+ministral-3-3b,1798305849,engtype=Compute 0/process_id=20696,16.7944302895
+ministral-3-3b,1798305851,engtype=Compute 0/process_id=20696,23.444959999999995
+ministral-3-3b,1798305853,engtype=Compute 0/process_id=20696,43.21568624999998
+ministral-3-3b,1798305855,engtype=Compute 0/process_id=20696,61.57560249999998
+ministral-3-3b,1798305857,engtype=Compute 0/process_id=20696,73.59979002624671
+ministral-3-3b,1798305859,engtype=Compute 0/process_id=20696,74.54873749999999
+ministral-3-3b,1798305861,engtype=Compute 0/process_id=20696,72.51024878109766
+ministral-3-3b,1798305863,engtype=Compute 0/process_id=20696,72.99086135766971
+ministral-3-3b,1798305865,engtype=Compute 0/process_id=20696,73.52956874999998
+ministral-3-3b,1798305867,engtype=Compute 0/process_id=20696,74.34610201275159
+ministral-3-3b,1798305869,engtype=Compute 0/process_id=20696,75.01180977377827
+ministral-3-3b,1798305871,engtype=Compute 0/process_id=20696,75.19438750000003
+ministral-3-3b,1798305873,engtype=Compute 0/process_id=20696,74.32468308538567
+ministral-3-3b,1798305875,engtype=Compute 0/process_id=20696,74.30149018627328
+ministral-3-3b,1798305877,engtype=Compute 0/process_id=20696,74.84521440180022
+ministral-3-3b,1798305879,engtype=Compute 0/process_id=20696,74.51248906113264
+ministral-3-3b,1798305881,engtype=Compute 0/process_id=20696,74.70558694836858
+ministral-3-3b,1798305883,engtype=Compute 0/process_id=20696,74.38680125000002
+ministral-3-3b,1798305885,engtype=Compute 0/process_id=20696,73.41779000000001
+ministral-3-3b,1798305887,engtype=Compute 0/process_id=20696,74.52174478190224
+ministral-3-3b,1798305889,engtype=Compute 0/process_id=20696,75.24826896637919
+ministral-3-3b,1798305891,engtype=Compute 0/process_id=20696,75.54712750000002
+ministral-3-3b,1798305893,engtype=Compute 0/process_id=20696,76.01118014751846
+ministral-3-3b,1798305895,engtype=Compute 0/process_id=20696,75.0592636579573
+ministral-3-3b,1798305897,engtype=Compute 0/process_id=20696,75.09370546318291
+ministral-3-3b,1798305899,engtype=Compute 0/process_id=20696,75.26408073990751
+ministral-3-3b,1798305901,engtype=Compute 0/process_id=20696,60.71760220027499
+ministral-3-3b,1798305903,engtype=Compute 0/process_id=20696,41.87278784848101
+ministral-3-3b,1798305905,engtype=Compute 0/process_id=20696,22.695521940242518
+ministral-3-3b,1798305907,engtype=Compute 0/process_id=20696,18.615302575643916
+ministral-3-3b,1798305909,engtype=Compute 0/process_id=20696,20.267356250000024
+ministral-3-3b,1798305911,engtype=Compute 0/process_id=20696,20.267356250000024
+ministral-3-3b,1798305913,engtype=Compute 0/process_id=20696,20.267356250000024
+ministral-3-3b,1798305915,engtype=Compute 0/process_id=20696,18.465612500000006
+ministral-3-3b,1798305917,engtype=Compute 0/process_id=20696,31.538971250000003
+ministral-3-3b,1798305919,engtype=Compute 0/process_id=20696,50.196605000000005
+ministral-3-3b,1798305921,engtype=Compute 0/process_id=20696,68.53243999999998
+ministral-3-3b,1798305923,engtype=Compute 0/process_id=20696,72.86974749999997
+ministral-3-3b,1798305925,engtype=Compute 0/process_id=20696,72.20214999999995
+ministral-3-3b,1798305927,engtype=Compute 0/process_id=20696,72.1242975
+ministral-3-3b,1798305929,engtype=Compute 0/process_id=20696,71.68875124999997
+ministral-3-3b,1798305931,engtype=Compute 0/process_id=20696,72.40354169271163
+ministral-3-3b,1798305933,engtype=Compute 0/process_id=20696,72.30243935984001
+ministral-3-3b,1798305935,engtype=Compute 0/process_id=20696,71.87706213276661
+ministral-3-3b,1798305937,engtype=Compute 0/process_id=20696,71.94954369296168
+ministral-3-3b,1798305939,engtype=Compute 0/process_id=20696,72.59802999999998
+ministral-3-3b,1798305941,engtype=Compute 0/process_id=20696,73.34623422072242
+ministral-3-3b,1798305943,engtype=Compute 0/process_id=20696,72.70876249999993
+ministral-3-3b,1798305945,engtype=Compute 0/process_id=20696,73.10633499999994
+ministral-3-3b,1798305947,engtype=Compute 0/process_id=20696,73.09792124999994
+ministral-3-3b,1798305949,engtype=Compute 0/process_id=20696,72.4723674999999
+ministral-3-3b,1798305951,engtype=Compute 0/process_id=20696,71.84033124999996
+ministral-3-3b,1798305953,engtype=Compute 0/process_id=20696,72.95679374999997
+ministral-3-3b,1798305955,engtype=Compute 0/process_id=20696,72.79700375000004
+ministral-3-3b,1798305957,engtype=Compute 0/process_id=20696,72.86598375000004
+ministral-3-3b,1798305959,engtype=Compute 0/process_id=20696,74.6767358419804
+ministral-3-3b,1798305961,engtype=Compute 0/process_id=20696,73.09584448056016
+ministral-3-3b,1798305963,engtype=Compute 0/process_id=20696,72.32542510627658
+ministral-3-3b,1798305965,engtype=Compute 0/process_id=20696,73.53108888611082
+ministral-3-3b,1798305967,engtype=Compute 0/process_id=20696,72.92246249999988
+ministral-3-3b,1798305969,engtype=Compute 0/process_id=20696,72.84320999999991
+ministral-3-3b,1798305971,engtype=Compute 0/process_id=20696,73.58092738407694
+ministral-3-3b,1798305973,engtype=Compute 0/process_id=20696,73.61735500000002
+ministral-3-3b,1798305975,engtype=Compute 0/process_id=20696,73.97469374999997
+ministral-3-3b,1798305977,engtype=Compute 0/process_id=20696,74.53898750000008
+ministral-3-3b,1798305979,engtype=Compute 0/process_id=20696,73.98488375000002
+ministral-3-3b,1798305981,engtype=Compute 0/process_id=20696,72.66416052006497
+ministral-3-3b,1798305983,engtype=Compute 0/process_id=20696,72.74292250000016
+ministral-3-3b,1798305985,engtype=Compute 0/process_id=20696,72.11989998749844
+ministral-3-3b,1798305987,engtype=Compute 0/process_id=20696,72.91199250000008
+ministral-3-3b,1798305989,engtype=Compute 0/process_id=20696,73.0670003749532
+ministral-3-3b,1798305991,engtype=Compute 0/process_id=20696,73.1132116514564
+ministral-3-3b,1798305993,engtype=Compute 0/process_id=20696,73.66675125000003
+ministral-3-3b,1798305995,engtype=Compute 0/process_id=20696,73.51979622452805
+ministral-3-3b,1798305997,engtype=Compute 0/process_id=20696,74.00705463182899
+ministral-3-3b,1798305999,engtype=Compute 0/process_id=20696,59.18428178522317
+ministral-3-3b,1798306001,engtype=Compute 0/process_id=20696,40.86020627578447
+ministral-3-3b,1798306003,engtype=Compute 0/process_id=20696,22.32873125000001
+ministral-3-3b,1798306005,engtype=Compute 0/process_id=20696,3.7390037499999806
+ministral-3-3b,1798306069,engtype=Compute 0/process_id=20696,1.9696574999999328
+ministral-3-3b,1798306071,engtype=Compute 0/process_id=20696,9.601058882360164
+ministral-3-3b,1798306073,engtype=Compute 0/process_id=20696,9.601058882360164
+ministral-3-3b,1798306075,engtype=Compute 0/process_id=20696,9.599858749999868
+ministral-3-3b,1798306077,engtype=Compute 0/process_id=20696,18.473896250000088
+ministral-3-3b,1798306079,engtype=Compute 0/process_id=20696,29.060223722034728
+ministral-3-3b,1798306089,engtype=Compute 0/process_id=20696,76.88238750000025
+ministral-3-3b,1798306091,engtype=Compute 0/process_id=20696,75.71771875000053
+ministral-3-3b,1798306093,engtype=Compute 0/process_id=20696,75.99785624999953
+ministral-3-3b,1798306095,engtype=Compute 0/process_id=20696,75.74342917864779
+ministral-3-3b,1798306097,engtype=Compute 0/process_id=20696,73.92028749999966
+ministral-3-3b,1798306099,engtype=Compute 0/process_id=20696,73.25522499999977
+ministral-3-3b,1798306101,engtype=Compute 0/process_id=20696,74.27303875000035
+ministral-3-3b,1798306103,engtype=Compute 0/process_id=20696,73.22054868141464
+ministral-3-3b,1798306105,engtype=Compute 0/process_id=20696,75.50095488063992
+ministral-3-3b,1798306107,engtype=Compute 0/process_id=20696,76.71684000000027
+ministral-3-3b,1798306109,engtype=Compute 0/process_id=20696,75.63412499999984
+ministral-3-3b,1798306111,engtype=Compute 0/process_id=20696,77.19023130782686
+ministral-3-3b,1798306113,engtype=Compute 0/process_id=20696,76.28724681170351
+ministral-3-3b,1798306115,engtype=Compute 0/process_id=20696,75.77171271408908
+ministral-3-3b,1798306117,engtype=Compute 0/process_id=20696,75.42817227153401
+ministral-3-3b,1798306119,engtype=Compute 0/process_id=20696,74.80955999999992
+ministral-3-3b,1798306121,engtype=Compute 0/process_id=20696,74.05940624999943
+ministral-3-3b,1798306123,engtype=Compute 0/process_id=20696,74.25270625000024
+ministral-3-3b,1798306125,engtype=Compute 0/process_id=20696,74.63861232654058
+ministral-3-3b,1798306127,engtype=Compute 0/process_id=20696,74.92766000000017
+ministral-3-3b,1798306129,engtype=Compute 0/process_id=20696,75.57669000000047
+ministral-3-3b,1798306131,engtype=Compute 0/process_id=20696,75.37524999999974
+ministral-3-3b,1798306133,engtype=Compute 0/process_id=20696,74.1926462500004
+ministral-3-3b,1798306135,engtype=Compute 0/process_id=20696,55.45272409051144
+ministral-3-3b,1798306137,engtype=Compute 0/process_id=20696,36.61018499999997
+ministral-3-3b,1798306139,engtype=Compute 0/process_id=20696,18.01111624999976
+ministral-3-3b,1798306141,engtype=Compute 0/process_id=20696,17.813998749999627
+ministral-3-3b,1798306143,engtype=Compute 0/process_id=20696,17.813998749999627
+ministral-3-3b,1798306145,engtype=Compute 0/process_id=20696,17.816225778221906
+ministral-3-3b,1798306147,engtype=Compute 0/process_id=20696,18.324103012876943
+ministral-3-3b,1798306149,engtype=Compute 0/process_id=20696,18.912746593324535
+ministral-3-3b,1798306151,engtype=Compute 0/process_id=20696,37.60826875000021
+ministral-3-3b,1798306153,engtype=Compute 0/process_id=20696,55.261643749999934
+ministral-3-3b,1798306155,engtype=Compute 0/process_id=20696,73.14954249999985
+ministral-3-3b,1798306157,engtype=Compute 0/process_id=20696,73.5930908636422
+ministral-3-3b,1798306159,engtype=Compute 0/process_id=20696,73.57902250000024
+ministral-3-3b,1798306161,engtype=Compute 0/process_id=20696,74.36013626703398
+ministral-3-3b,1798306163,engtype=Compute 0/process_id=20696,74.41064750000024
+ministral-3-3b,1798306165,engtype=Compute 0/process_id=20696,74.09869608701038
+ministral-3-3b,1798306167,engtype=Compute 0/process_id=20696,74.1890512499996
+ministral-3-3b,1798306169,engtype=Compute 0/process_id=20696,74.70998375203064
+ministral-3-3b,1798306171,engtype=Compute 0/process_id=20696,75.18058139534864
+ministral-3-3b,1798306173,engtype=Compute 0/process_id=20696,75.39930116264539
+ministral-3-3b,1798306175,engtype=Compute 0/process_id=20696,75.20919229807474
+ministral-3-3b,1798306177,engtype=Compute 0/process_id=20696,75.444392348087
+ministral-3-3b,1798306179,engtype=Compute 0/process_id=20696,74.91319499999989
+ministral-3-3b,1798306181,engtype=Compute 0/process_id=20696,74.73194625000019
+ministral-3-3b,1798306183,engtype=Compute 0/process_id=20696,74.2564487500001
+ministral-3-3b,1798306185,engtype=Compute 0/process_id=20696,73.40662999999985
+ministral-3-3b,1798306187,engtype=Compute 0/process_id=20696,72.78161625000017
+ministral-3-3b,1798306189,engtype=Compute 0/process_id=20696,72.9634524999998
+ministral-3-3b,1798306191,engtype=Compute 0/process_id=20696,73.10055624999983
+ministral-3-3b,1798306193,engtype=Compute 0/process_id=20696,73.24707036620424
+ministral-3-3b,1798306195,engtype=Compute 0/process_id=20696,73.84051874999997
+ministral-3-3b,1798306197,engtype=Compute 0/process_id=20696,73.87824875
+ministral-3-3b,1798306199,engtype=Compute 0/process_id=20696,74.42809875000016
+ministral-3-3b,1798306201,engtype=Compute 0/process_id=20696,73.79579269817486
+ministral-3-3b,1798306203,engtype=Compute 0/process_id=20696,73.56450931366405
+ministral-3-3b,1798306205,engtype=Compute 0/process_id=20696,72.84260625000023
+ministral-3-3b,1798306207,engtype=Compute 0/process_id=20696,71.48216902112756
+ministral-3-3b,1798306209,engtype=Compute 0/process_id=20696,73.3073003374578
+ministral-3-3b,1798306211,engtype=Compute 0/process_id=20696,72.48367204099483
+ministral-3-3b,1798306213,engtype=Compute 0/process_id=20696,72.96586625000003
+ministral-3-3b,1798306215,engtype=Compute 0/process_id=20696,73.97821897262844
+ministral-3-3b,1798306217,engtype=Compute 0/process_id=20696,72.05264999999983
+ministral-3-3b,1798306219,engtype=Compute 0/process_id=20696,73.07744750000005
+ministral-3-3b,1798306221,engtype=Compute 0/process_id=20696,72.92468624999984
+ministral-3-3b,1798306223,engtype=Compute 0/process_id=20696,72.91213401675213
+ministral-3-3b,1798306225,engtype=Compute 0/process_id=20696,73.69240374999997
+ministral-3-3b,1798306227,engtype=Compute 0/process_id=20696,73.46091749999992
+ministral-3-3b,1798306229,engtype=Compute 0/process_id=20696,73.79156394549318
+ministral-3-3b,1798306231,engtype=Compute 0/process_id=20696,73.83125890736324
+ministral-3-3b,1798306233,engtype=Compute 0/process_id=20696,73.1886510813852
+ministral-3-3b,1798306235,engtype=Compute 0/process_id=20696,73.09873843460869
+ministral-3-3b,1798306237,engtype=Compute 0/process_id=20696,71.02449681210159
+ministral-3-3b,1798306239,engtype=Compute 0/process_id=20696,52.55916125000013
+ministral-3-3b,1798306241,engtype=Compute 0/process_id=20696,34.66252156519575
+ministral-3-3b,1798305771,engtype=Compute 0/process_id=24452,3.5730303787973523
+ministral-3-3b,1798305773,engtype=Compute 0/process_id=24452,10.154648081010135
+ministral-3-3b,1798305775,engtype=Compute 0/process_id=24452,10.153378750000009
+ministral-3-3b,1798305777,engtype=Compute 0/process_id=24452,10.153378750000009
+ministral-3-3b,1798305779,engtype=Compute 0/process_id=24452,6.5807950000000055
+ministral-3-3b,1798305929,engtype=Compute 0/process_id=24452,0.5380649999999987
+ministral-3-3b,1798305931,engtype=Compute 0/process_id=24452,0.5425003125390682
+ministral-3-3b,1798305933,engtype=Compute 0/process_id=24452,0.5370092523130816
+ministral-3-3b,1798305935,engtype=Compute 0/process_id=24452,0.541565195649455
+ministral-3-3b,1798305937,engtype=Compute 0/process_id=24452,0.5452531566445842
+ministral-3-3b,1798305949,engtype=Compute 0/process_id=24452,0.5439324999999995
+ministral-3-3b,1798305951,engtype=Compute 0/process_id=24452,0.550723750000004
+ministral-3-3b,1798305953,engtype=Compute 0/process_id=24452,0.5035850000000064
+ministral-3-3b,1798305955,engtype=Compute 0/process_id=24452,0.5012387499999993
+ministral-3-3b,1798305957,engtype=Compute 0/process_id=24452,0.5009037500000035
+ministral-3-3b,1798305963,engtype=Compute 0/process_id=24452,0.5201962990747752
+ministral-3-3b,1798305967,engtype=Compute 0/process_id=24452,0.5047262499999983
+ministral-3-3b,1798305971,engtype=Compute 0/process_id=24452,0.5018310211223529
+ministral-3-3b,1798305985,engtype=Compute 0/process_id=24452,0.5422052756594524
+ministral-3-3b,1798306007,engtype=Compute 0/process_id=24452,2.294195725534302
+ministral-3-3b,1798306009,engtype=Compute 0/process_id=24452,10.17518310211223
+ministral-3-3b,1798306011,engtype=Compute 0/process_id=24452,10.177727215901983
+ministral-3-3b,1798306013,engtype=Compute 0/process_id=24452,10.177727215901983
+ministral-3-3b,1798306015,engtype=Compute 0/process_id=24452,7.882957869733718
+ministral-3-3b,1798306155,engtype=Compute 0/process_id=24452,0.5059724999999959
+ministral-3-3b,1798306207,engtype=Compute 0/process_id=24452,0.5450818852356553
+ministral-3-3b,1798306211,engtype=Compute 0/process_id=24452,0.5873165854268093
+ministral-3-3b,1798306213,engtype=Compute 0/process_id=24452,0.5431412499999899
+ministral-3-3b,1798306217,engtype=Compute 0/process_id=24452,0.5379524999999941
+ministral-3-3b,1798305841,engtype=Copy/process_id=20696,3.088161361340335
+ministral-3-3b,1798305843,engtype=Copy/process_id=20696,3.4809405274409295
+ministral-3-3b,1798305845,engtype=Copy/process_id=20696,3.4809405274409295
+ministral-3-3b,1798305847,engtype=Copy/process_id=20696,3.4809405274409295
+ministral-3-3b,1798305849,engtype=Copy/process_id=20696,0.7649962499999996
+ministral-3-3b,1798305851,engtype=Copy/process_id=20696,1.4973324999999993
+ministral-3-3b,1798305853,engtype=Copy/process_id=20696,2.5241787499999986
+ministral-3-3b,1798305855,engtype=Copy/process_id=20696,3.7364549999999994
+ministral-3-3b,1798305857,engtype=Copy/process_id=20696,4.6819085114360695
+ministral-3-3b,1798305859,engtype=Copy/process_id=20696,4.942084999999998
+ministral-3-3b,1798305861,engtype=Copy/process_id=20696,5.347470933866734
+ministral-3-3b,1798305863,engtype=Copy/process_id=20696,5.383825478184774
+ministral-3-3b,1798305865,engtype=Copy/process_id=20696,5.189479999999999
+ministral-3-3b,1798305867,engtype=Copy/process_id=20696,5.19016627078385
+ministral-3-3b,1798305869,engtype=Copy/process_id=20696,5.2208273965754275
+ministral-3-3b,1798305871,engtype=Copy/process_id=20696,5.071177499999998
+ministral-3-3b,1798305873,engtype=Copy/process_id=20696,5.458614826853355
+ministral-3-3b,1798305875,engtype=Copy/process_id=20696,5.343245405675709
+ministral-3-3b,1798305877,engtype=Copy/process_id=20696,5.069828728591073
+ministral-3-3b,1798305879,engtype=Copy/process_id=20696,5.3692274034254295
+ministral-3-3b,1798305881,engtype=Copy/process_id=20696,5.293165395674461
+ministral-3-3b,1798305883,engtype=Copy/process_id=20696,5.25716125
+ministral-3-3b,1798305885,engtype=Copy/process_id=20696,5.430231250000003
+ministral-3-3b,1798305887,engtype=Copy/process_id=20696,5.259455068116483
+ministral-3-3b,1798305889,engtype=Copy/process_id=20696,4.9192375953005865
+ministral-3-3b,1798305891,engtype=Copy/process_id=20696,5.021862500000002
+ministral-3-3b,1798305893,engtype=Copy/process_id=20696,5.055875734466808
+ministral-3-3b,1798305895,engtype=Copy/process_id=20696,5.092034004250532
+ministral-3-3b,1798305897,engtype=Copy/process_id=20696,5.222554069258657
+ministral-3-3b,1798305899,engtype=Copy/process_id=20696,5.196614173228344
+ministral-3-3b,1798305901,engtype=Copy/process_id=20696,3.993364170521316
+ministral-3-3b,1798305903,engtype=Copy/process_id=20696,2.729486185773226
+ministral-3-3b,1798305905,engtype=Copy/process_id=20696,1.5496774596824625
+ministral-3-3b,1798305907,engtype=Copy/process_id=20696,1.2547711927981997
+ministral-3-3b,1798305909,engtype=Copy/process_id=20696,1.324951249999995
+ministral-3-3b,1798305911,engtype=Copy/process_id=20696,1.324951249999995
+ministral-3-3b,1798305913,engtype=Copy/process_id=20696,1.324951249999995
+ministral-3-3b,1798305915,engtype=Copy/process_id=20696,1.4156725000000037
+ministral-3-3b,1798305917,engtype=Copy/process_id=20696,2.5253725000000005
+ministral-3-3b,1798305919,engtype=Copy/process_id=20696,3.881245000000005
+ministral-3-3b,1798305921,engtype=Copy/process_id=20696,5.256615000000004
+ministral-3-3b,1798305923,engtype=Copy/process_id=20696,5.756638749999999
+ministral-3-3b,1798305925,engtype=Copy/process_id=20696,5.894375000000002
+ministral-3-3b,1798305927,engtype=Copy/process_id=20696,5.894151249999996
+ministral-3-3b,1798305929,engtype=Copy/process_id=20696,6.090714999999997
+ministral-3-3b,1798305931,engtype=Copy/process_id=20696,5.968572321540189
+ministral-3-3b,1798305933,engtype=Copy/process_id=20696,5.99595023755939
+ministral-3-3b,1798305935,engtype=Copy/process_id=20696,6.037595949493684
+ministral-3-3b,1798305937,engtype=Copy/process_id=20696,5.962907863482942
+ministral-3-3b,1798305939,engtype=Copy/process_id=20696,5.762050000000007
+ministral-3-3b,1798305941,engtype=Copy/process_id=20696,5.57537557805275
+ministral-3-3b,1798305943,engtype=Copy/process_id=20696,5.872498749999999
+ministral-3-3b,1798305945,engtype=Copy/process_id=20696,5.8431000000000015
+ministral-3-3b,1798305947,engtype=Copy/process_id=20696,5.8721549999999905
+ministral-3-3b,1798305949,engtype=Copy/process_id=20696,6.096261249999991
+ministral-3-3b,1798305951,engtype=Copy/process_id=20696,5.933148750000006
+ministral-3-3b,1798305953,engtype=Copy/process_id=20696,5.799176249999993
+ministral-3-3b,1798305955,engtype=Copy/process_id=20696,5.809311250000004
+ministral-3-3b,1798305957,engtype=Copy/process_id=20696,5.797658750000001
+ministral-3-3b,1798305959,engtype=Copy/process_id=20696,5.596683335416927
+ministral-3-3b,1798305961,engtype=Copy/process_id=20696,5.791115139392429
+ministral-3-3b,1798305963,engtype=Copy/process_id=20696,5.7480870217554365
+ministral-3-3b,1798305965,engtype=Copy/process_id=20696,5.547844730591329
+ministral-3-3b,1798305967,engtype=Copy/process_id=20696,5.606211250000004
+ministral-3-3b,1798305969,engtype=Copy/process_id=20696,5.6336337499999996
+ministral-3-3b,1798305971,engtype=Copy/process_id=20696,5.686361704786902
+ministral-3-3b,1798305973,engtype=Copy/process_id=20696,5.435052500000004
+ministral-3-3b,1798305975,engtype=Copy/process_id=20696,5.424149999999994
+ministral-3-3b,1798305977,engtype=Copy/process_id=20696,5.236981249999994
+ministral-3-3b,1798305979,engtype=Copy/process_id=20696,5.437067500000003
+ministral-3-3b,1798305981,engtype=Copy/process_id=20696,5.8409463682960325
+ministral-3-3b,1798305983,engtype=Copy/process_id=20696,5.794452500000002
+ministral-3-3b,1798305985,engtype=Copy/process_id=20696,5.999161145143144
+ministral-3-3b,1798305987,engtype=Copy/process_id=20696,5.766052499999996
+ministral-3-3b,1798305989,engtype=Copy/process_id=20696,5.724194475690533
+ministral-3-3b,1798305991,engtype=Copy/process_id=20696,5.763006625828231
+ministral-3-3b,1798305993,engtype=Copy/process_id=20696,5.542657500000003
+ministral-3-3b,1798305995,engtype=Copy/process_id=20696,5.567119639954998
+ministral-3-3b,1798305997,engtype=Copy/process_id=20696,5.43477309663708
+ministral-3-3b,1798305999,engtype=Copy/process_id=20696,4.244355544443046
+ministral-3-3b,1798306001,engtype=Copy/process_id=20696,2.891311413926733
+ministral-3-3b,1798306003,engtype=Copy/process_id=20696,1.5205637499999924
+ministral-3-3b,1798306071,engtype=Copy/process_id=20696,0.6940555069383743
+ministral-3-3b,1798306073,engtype=Copy/process_id=20696,0.6940555069383743
+ministral-3-3b,1798306075,engtype=Copy/process_id=20696,0.6939687500000069
+ministral-3-3b,1798306077,engtype=Copy/process_id=20696,1.004156249999999
+ministral-3-3b,1798306079,engtype=Copy/process_id=20696,1.7941969753780664
+ministral-3-3b,1798306081,engtype=Copy/process_id=20696,3.225847500000001
+ministral-3-3b,1798306083,engtype=Copy/process_id=20696,4.353994249281152
+ministral-3-3b,1798306085,engtype=Copy/process_id=20696,4.996200775096899
+ministral-3-3b,1798306087,engtype=Copy/process_id=20696,5.110463750000016
+ministral-3-3b,1798306089,engtype=Copy/process_id=20696,4.828877500000006
+ministral-3-3b,1798306091,engtype=Copy/process_id=20696,4.964803750000013
+ministral-3-3b,1798306093,engtype=Copy/process_id=20696,4.909309999999989
+ministral-3-3b,1798306095,engtype=Copy/process_id=20696,4.888726090761338
+ministral-3-3b,1798306097,engtype=Copy/process_id=20696,4.842898749999991
+ministral-3-3b,1798306099,engtype=Copy/process_id=20696,4.765527499999989
+ministral-3-3b,1798306101,engtype=Copy/process_id=20696,4.587344999999998
+ministral-3-3b,1798306103,engtype=Copy/process_id=20696,4.727074115735524
+ministral-3-3b,1798306105,engtype=Copy/process_id=20696,4.7716360454943185
+ministral-3-3b,1798306107,engtype=Copy/process_id=20696,4.631011250000006
+ministral-3-3b,1798306109,engtype=Copy/process_id=20696,4.8352775000000126
+ministral-3-3b,1798306111,engtype=Copy/process_id=20696,4.365848962240566
+ministral-3-3b,1798306113,engtype=Copy/process_id=20696,4.522856964241063
+ministral-3-3b,1798306115,engtype=Copy/process_id=20696,4.751583947993488
+ministral-3-3b,1798306117,engtype=Copy/process_id=20696,4.869361170146253
+ministral-3-3b,1798306119,engtype=Copy/process_id=20696,5.374457500000007
+ministral-3-3b,1798306121,engtype=Copy/process_id=20696,5.458197499999984
+ministral-3-3b,1798306123,engtype=Copy/process_id=20696,5.251831250000016
+ministral-3-3b,1798306125,engtype=Copy/process_id=20696,5.0350356294536835
+ministral-3-3b,1798306127,engtype=Copy/process_id=20696,4.9102412499999915
+ministral-3-3b,1798306129,engtype=Copy/process_id=20696,4.805133750000001
+ministral-3-3b,1798306131,engtype=Copy/process_id=20696,4.8941987499999895
+ministral-3-3b,1798306133,engtype=Copy/process_id=20696,4.9389050000000045
+ministral-3-3b,1798306135,engtype=Copy/process_id=20696,3.641726465808226
+ministral-3-3b,1798306137,engtype=Copy/process_id=20696,2.3564787500000017
+ministral-3-3b,1798306139,engtype=Copy/process_id=20696,1.4621875000000006
+ministral-3-3b,1798306141,engtype=Copy/process_id=20696,1.3079712499999951
+ministral-3-3b,1798306143,engtype=Copy/process_id=20696,1.3079712499999951
+ministral-3-3b,1798306145,engtype=Copy/process_id=20696,1.308134766845851
+ministral-3-3b,1798306147,engtype=Copy/process_id=20696,1.3565108138517463
+ministral-3-3b,1798306149,engtype=Copy/process_id=20696,1.836788348543585
+ministral-3-3b,1798306151,engtype=Copy/process_id=20696,3.1463650000000065
+ministral-3-3b,1798306153,engtype=Copy/process_id=20696,4.7406962500000205
+ministral-3-3b,1798306155,engtype=Copy/process_id=20696,5.778874999999983
+ministral-3-3b,1798306157,engtype=Copy/process_id=20696,5.60502937132858
+ministral-3-3b,1798306159,engtype=Copy/process_id=20696,5.637207500000008
+ministral-3-3b,1798306161,engtype=Copy/process_id=20696,5.4243230403800355
+ministral-3-3b,1798306163,engtype=Copy/process_id=20696,5.407798750000015
+ministral-3-3b,1798306165,engtype=Copy/process_id=20696,5.408533566695828
+ministral-3-3b,1798306167,engtype=Copy/process_id=20696,5.413638750000005
+ministral-3-3b,1798306169,engtype=Copy/process_id=20696,5.37227971503561
+ministral-3-3b,1798306171,engtype=Copy/process_id=20696,5.18452863215803
+ministral-3-3b,1798306173,engtype=Copy/process_id=20696,5.220311288911125
+ministral-3-3b,1798306175,engtype=Copy/process_id=20696,5.219152288072002
+ministral-3-3b,1798306177,engtype=Copy/process_id=20696,5.0854338584646275
+ministral-3-3b,1798306179,engtype=Copy/process_id=20696,5.274556249999995
+ministral-3-3b,1798306181,engtype=Copy/process_id=20696,5.2944675
+ministral-3-3b,1798306183,engtype=Copy/process_id=20696,5.361765000000007
+ministral-3-3b,1798306185,engtype=Copy/process_id=20696,5.6180150000000095
+ministral-3-3b,1798306187,engtype=Copy/process_id=20696,5.8378537500000105
+ministral-3-3b,1798306189,engtype=Copy/process_id=20696,5.836628749999995
+ministral-3-3b,1798306191,engtype=Copy/process_id=20696,5.8245675
+ministral-3-3b,1798306193,engtype=Copy/process_id=20696,5.735949256342957
+ministral-3-3b,1798306195,engtype=Copy/process_id=20696,5.557696249999999
+ministral-3-3b,1798306197,engtype=Copy/process_id=20696,5.519911249999998
+ministral-3-3b,1798306199,engtype=Copy/process_id=20696,5.452703749999999
+ministral-3-3b,1798306201,engtype=Copy/process_id=20696,5.659321080270068
+ministral-3-3b,1798306203,engtype=Copy/process_id=20696,5.683561695211889
+ministral-3-3b,1798306205,engtype=Copy/process_id=20696,5.908249999999993
+ministral-3-3b,1798306207,engtype=Copy/process_id=20696,6.066619577447174
+ministral-3-3b,1798306209,engtype=Copy/process_id=20696,5.784380702412186
+ministral-3-3b,1798306211,engtype=Copy/process_id=20696,5.960404949381343
+ministral-3-3b,1798306213,engtype=Copy/process_id=20696,5.830600000000019
+ministral-3-3b,1798306215,engtype=Copy/process_id=20696,5.7076377952755895
+ministral-3-3b,1798306217,engtype=Copy/process_id=20696,5.9908587500000055
+ministral-3-3b,1798306219,engtype=Copy/process_id=20696,5.778887499999996
+ministral-3-3b,1798306221,engtype=Copy/process_id=20696,5.7223824999999895
+ministral-3-3b,1798306223,engtype=Copy/process_id=20696,5.723671708963632
+ministral-3-3b,1798306225,engtype=Copy/process_id=20696,5.502782500000003
+ministral-3-3b,1798306227,engtype=Copy/process_id=20696,5.529801249999999
+ministral-3-3b,1798306229,engtype=Copy/process_id=20696,5.491293911738956
+ministral-3-3b,1798306231,engtype=Copy/process_id=20696,5.482396549568705
+ministral-3-3b,1798306233,engtype=Copy/process_id=20696,5.652916614576824
+ministral-3-3b,1798306235,engtype=Copy/process_id=20696,5.619433608402093
+ministral-3-3b,1798306237,engtype=Copy/process_id=20696,5.440470058757355
+ministral-3-3b,1798306239,engtype=Copy/process_id=20696,4.079467499999989
+ministral-3-3b,1798306241,engtype=Copy/process_id=20696,2.5477634704337966
+ministral-3-3b,1798305773,engtype=Copy/process_id=24452,1.092111513939243
+ministral-3-3b,1798305775,engtype=Copy/process_id=24452,1.0919750000000006
+ministral-3-3b,1798305777,engtype=Copy/process_id=24452,1.0919750000000006
+ministral-3-3b,1798305779,engtype=Copy/process_id=24452,0.6913125000000007
+ministral-3-3b,1798306009,engtype=Copy/process_id=24452,0.9866716660417446
+ministral-3-3b,1798306011,engtype=Copy/process_id=24452,0.9869183647955996
+ministral-3-3b,1798306013,engtype=Copy/process_id=24452,0.9869183647955996
+ministral-3-3b,1798306015,engtype=Copy/process_id=24452,0.7570558819852485
+gemma3-4b,1798306345,engtype=Compute 0/process_id=24452,3.089633749999998
+gemma3-4b,1798306347,engtype=Compute 0/process_id=24452,10.185188749999984
+gemma3-4b,1798306349,engtype=Compute 0/process_id=24452,10.186462057757204
+gemma3-4b,1798306351,engtype=Compute 0/process_id=24452,10.185188749999984
+gemma3-4b,1798306353,engtype=Compute 0/process_id=24452,7.095554999999987
+gemma3-4b,1798306603,engtype=Compute 0/process_id=24452,7.348887639045132
+gemma3-4b,1798306605,engtype=Compute 0/process_id=24452,10.042253468316458
+gemma3-4b,1798306607,engtype=Compute 0/process_id=24452,10.042253468316458
+gemma3-4b,1798306609,engtype=Compute 0/process_id=24452,10.043508749999997
+gemma3-4b,1798306611,engtype=Compute 0/process_id=24452,2.6937024999999837
+gemma3-4b,1798306417,engtype=Compute 0/process_id=24520,6.295666051012754
+gemma3-4b,1798306419,engtype=Compute 0/process_id=24520,11.541666183250001
+gemma3-4b,1798306421,engtype=Compute 0/process_id=24520,11.533711258500002
+gemma3-4b,1798306423,engtype=Compute 0/process_id=24520,11.51995076575
+gemma3-4b,1798306425,engtype=Compute 0/process_id=24520,15.147873484185526
+gemma3-4b,1798306427,engtype=Compute 0/process_id=24520,28.125381250000004
+gemma3-4b,1798306429,engtype=Compute 0/process_id=24520,46.863817499999996
+gemma3-4b,1798306431,engtype=Compute 0/process_id=24520,66.69443374999999
+gemma3-4b,1798306433,engtype=Compute 0/process_id=24520,75.74004875
+gemma3-4b,1798306435,engtype=Compute 0/process_id=24520,77.15731375000001
+gemma3-4b,1798306437,engtype=Compute 0/process_id=24520,76.86782222777849
+gemma3-4b,1798306439,engtype=Compute 0/process_id=24520,74.4833775
+gemma3-4b,1798306441,engtype=Compute 0/process_id=24520,75.99677875
+gemma3-4b,1798306443,engtype=Compute 0/process_id=24520,75.44037504688087
+gemma3-4b,1798306445,engtype=Compute 0/process_id=24520,75.15277749999998
+gemma3-4b,1798306447,engtype=Compute 0/process_id=24520,76.6719939992499
+gemma3-4b,1798306449,engtype=Compute 0/process_id=24520,75.30239125000003
+gemma3-4b,1798306451,engtype=Compute 0/process_id=24520,73.8529025
+gemma3-4b,1798306453,engtype=Compute 0/process_id=24520,73.87032625
+gemma3-4b,1798306455,engtype=Compute 0/process_id=24520,74.25216125
+gemma3-4b,1798306457,engtype=Compute 0/process_id=24520,74.9209525
+gemma3-4b,1798306459,engtype=Compute 0/process_id=24520,75.49997499999996
+gemma3-4b,1798306461,engtype=Compute 0/process_id=24520,76.50811250000001
+gemma3-4b,1798306463,engtype=Compute 0/process_id=24520,75.0955625
+gemma3-4b,1798306465,engtype=Compute 0/process_id=24520,74.64132374999997
+gemma3-4b,1798306467,engtype=Compute 0/process_id=24520,75.10777402824652
+gemma3-4b,1798306469,engtype=Compute 0/process_id=24520,74.49178102737157
+gemma3-4b,1798306471,engtype=Compute 0/process_id=24520,75.3359627406852
+gemma3-4b,1798306473,engtype=Compute 0/process_id=24520,75.65389673709213
+gemma3-4b,1798306475,engtype=Compute 0/process_id=24520,74.60330207551888
+gemma3-4b,1798306477,engtype=Compute 0/process_id=24520,75.38227181795453
+gemma3-4b,1798306479,engtype=Compute 0/process_id=24520,75.39485814273215
+gemma3-4b,1798306481,engtype=Compute 0/process_id=24520,75.94310663832981
+gemma3-4b,1798306483,engtype=Compute 0/process_id=24520,76.15067383422928
+gemma3-4b,1798306485,engtype=Compute 0/process_id=24520,61.49248281035128
+gemma3-4b,1798306487,engtype=Compute 0/process_id=24520,42.69854356794597
+gemma3-4b,1798306489,engtype=Compute 0/process_id=24520,23.115196250000025
+gemma3-4b,1798306491,engtype=Compute 0/process_id=24520,18.33102249999996
+gemma3-4b,1798306493,engtype=Compute 0/process_id=24520,21.983444569428816
+gemma3-4b,1798306495,engtype=Compute 0/process_id=24520,21.9861925
+gemma3-4b,1798306497,engtype=Compute 0/process_id=24520,21.9861925
+gemma3-4b,1798306499,engtype=Compute 0/process_id=24520,17.485205000000015
+gemma3-4b,1798306501,engtype=Compute 0/process_id=24520,27.678837354669287
+gemma3-4b,1798306503,engtype=Compute 0/process_id=24520,46.30354419302412
+gemma3-4b,1798306505,engtype=Compute 0/process_id=24520,65.05973246655829
+gemma3-4b,1798306507,engtype=Compute 0/process_id=24520,74.28048374999996
+gemma3-4b,1798306509,engtype=Compute 0/process_id=24520,74.50915989498695
+gemma3-4b,1798306511,engtype=Compute 0/process_id=24520,74.14684625000004
+gemma3-4b,1798306513,engtype=Compute 0/process_id=24520,74.05716875000002
+gemma3-4b,1798306515,engtype=Compute 0/process_id=24520,73.36400425053135
+gemma3-4b,1798306517,engtype=Compute 0/process_id=24520,72.87624374999994
+gemma3-4b,1798306519,engtype=Compute 0/process_id=24520,71.93896387951507
+gemma3-4b,1798306521,engtype=Compute 0/process_id=24520,72.47603124999999
+gemma3-4b,1798306523,engtype=Compute 0/process_id=24520,73.19303125000003
+gemma3-4b,1798306525,engtype=Compute 0/process_id=24520,73.24836625
+gemma3-4b,1798306527,engtype=Compute 0/process_id=24520,74.78991373921733
+gemma3-4b,1798306529,engtype=Compute 0/process_id=24520,74.26180000000002
+gemma3-4b,1798306531,engtype=Compute 0/process_id=24520,74.73218250000002
+gemma3-4b,1798306533,engtype=Compute 0/process_id=24520,75.06828875
+gemma3-4b,1798306535,engtype=Compute 0/process_id=24520,74.61157519689974
+gemma3-4b,1798306537,engtype=Compute 0/process_id=24520,74.4670308788599
+gemma3-4b,1798306539,engtype=Compute 0/process_id=24520,74.26991374999989
+gemma3-4b,1798306541,engtype=Compute 0/process_id=24520,74.29280285035634
+gemma3-4b,1798306543,engtype=Compute 0/process_id=24520,74.33241374999983
+gemma3-4b,1798306545,engtype=Compute 0/process_id=24520,73.43641375000001
+gemma3-4b,1798306547,engtype=Compute 0/process_id=24520,73.51540692586586
+gemma3-4b,1798306549,engtype=Compute 0/process_id=24520,73.00932499999995
+gemma3-4b,1798306551,engtype=Compute 0/process_id=24520,72.81958000000017
+gemma3-4b,1798306553,engtype=Compute 0/process_id=24520,72.89228124999987
+gemma3-4b,1798306555,engtype=Compute 0/process_id=24520,73.33052249999987
+gemma3-4b,1798306557,engtype=Compute 0/process_id=24520,73.05500249999994
+gemma3-4b,1798306559,engtype=Compute 0/process_id=24520,73.70991126109223
+gemma3-4b,1798306561,engtype=Compute 0/process_id=24520,73.87812953238321
+gemma3-4b,1798306563,engtype=Compute 0/process_id=24520,73.3197174646832
+gemma3-4b,1798306565,engtype=Compute 0/process_id=24520,74.04252156519567
+gemma3-4b,1798306567,engtype=Compute 0/process_id=24520,74.85803825956492
+gemma3-4b,1798306569,engtype=Compute 0/process_id=24520,75.67027374999995
+gemma3-4b,1798306571,engtype=Compute 0/process_id=24520,75.70999749999991
+gemma3-4b,1798306573,engtype=Compute 0/process_id=24520,74.45018625
+gemma3-4b,1798306575,engtype=Compute 0/process_id=24520,73.56441625
+gemma3-4b,1798306577,engtype=Compute 0/process_id=24520,72.96399825021878
+gemma3-4b,1798306579,engtype=Compute 0/process_id=24520,73.0165662500001
+gemma3-4b,1798306581,engtype=Compute 0/process_id=24520,72.73851625000009
+gemma3-4b,1798306583,engtype=Compute 0/process_id=24520,72.55761625000012
+gemma3-4b,1798306585,engtype=Compute 0/process_id=24520,72.94410124999987
+gemma3-4b,1798306587,engtype=Compute 0/process_id=24520,72.84718750000003
+gemma3-4b,1798306589,engtype=Compute 0/process_id=24520,75.44291125000004
+gemma3-4b,1798306591,engtype=Compute 0/process_id=24520,73.44307451862954
+gemma3-4b,1798306593,engtype=Compute 0/process_id=24520,65.40189547386848
+gemma3-4b,1798306595,engtype=Compute 0/process_id=24520,46.78896599149771
+gemma3-4b,1798306597,engtype=Compute 0/process_id=24520,27.091642910727522
+gemma3-4b,1798306599,engtype=Compute 0/process_id=24520,10.43315499999995
+gemma3-4b,1798306665,engtype=Compute 0/process_id=24520,13.099807500000082
+gemma3-4b,1798306667,engtype=Compute 0/process_id=24520,14.446478750000047
+gemma3-4b,1798306669,engtype=Compute 0/process_id=24520,14.446478750000047
+gemma3-4b,1798306671,engtype=Compute 0/process_id=24520,14.448284785598247
+gemma3-4b,1798306673,engtype=Compute 0/process_id=24520,17.7079847480935
+gemma3-4b,1798306675,engtype=Compute 0/process_id=24520,35.72082749999996
+gemma3-4b,1798306677,engtype=Compute 0/process_id=24520,54.29368874999998
+gemma3-4b,1798306679,engtype=Compute 0/process_id=24520,73.49936007999001
+gemma3-4b,1798306681,engtype=Compute 0/process_id=24520,76.46402375000001
+gemma3-4b,1798306683,engtype=Compute 0/process_id=24520,75.12988248531072
+gemma3-4b,1798306685,engtype=Compute 0/process_id=24520,73.50241405175639
+gemma3-4b,1798306687,engtype=Compute 0/process_id=24520,74.90802600325047
+gemma3-4b,1798306689,engtype=Compute 0/process_id=24520,74.68984874999992
+gemma3-4b,1798306691,engtype=Compute 0/process_id=24520,75.76027624999995
+gemma3-4b,1798306693,engtype=Compute 0/process_id=24520,77.39128500000021
+gemma3-4b,1798306695,engtype=Compute 0/process_id=24520,75.3405438179771
+gemma3-4b,1798306697,engtype=Compute 0/process_id=24520,75.63259875000021
+gemma3-4b,1798306699,engtype=Compute 0/process_id=24520,75.21821125000017
+gemma3-4b,1798306701,engtype=Compute 0/process_id=24520,74.71661542307201
+gemma3-4b,1798306703,engtype=Compute 0/process_id=24520,76.02062867141619
+gemma3-4b,1798306705,engtype=Compute 0/process_id=24520,74.75188875
+gemma3-4b,1798306707,engtype=Compute 0/process_id=24520,76.05161124999995
+gemma3-4b,1798306709,engtype=Compute 0/process_id=24520,75.2168996124515
+gemma3-4b,1798306711,engtype=Compute 0/process_id=24520,75.73627031757954
+gemma3-4b,1798306713,engtype=Compute 0/process_id=24520,75.99343542942859
+gemma3-4b,1798306715,engtype=Compute 0/process_id=24520,75.37668708588558
+gemma3-4b,1798306717,engtype=Compute 0/process_id=24520,76.6733166645832
+gemma3-4b,1798306719,engtype=Compute 0/process_id=24520,75.74380452443415
+gemma3-4b,1798306721,engtype=Compute 0/process_id=24520,75.51904500000006
+gemma3-4b,1798306723,engtype=Compute 0/process_id=24520,74.58348125
+gemma3-4b,1798306725,engtype=Compute 0/process_id=24520,74.92050624999997
+gemma3-4b,1798306727,engtype=Compute 0/process_id=24520,73.96662957869735
+gemma3-4b,1798306729,engtype=Compute 0/process_id=24520,75.64167749999982
+gemma3-4b,1798306731,engtype=Compute 0/process_id=24520,73.49279375000002
+gemma3-4b,1798306733,engtype=Compute 0/process_id=24520,73.39806875000008
+gemma3-4b,1798306735,engtype=Compute 0/process_id=24520,76.68018122734655
+gemma3-4b,1798306737,engtype=Compute 0/process_id=24520,64.86513874999993
+gemma3-4b,1798306739,engtype=Compute 0/process_id=24520,48.592299999999966
+gemma3-4b,1798306741,engtype=Compute 0/process_id=24520,29.817024628078304
+gemma3-4b,1798306743,engtype=Compute 0/process_id=24520,17.259212401550162
+gemma3-4b,1798306745,engtype=Compute 0/process_id=24520,16.078852356544623
+gemma3-4b,1798306747,engtype=Compute 0/process_id=24520,16.078852356544623
+gemma3-4b,1798306749,engtype=Compute 0/process_id=24520,16.076842500000055
+gemma3-4b,1798306751,engtype=Compute 0/process_id=24520,18.1655312500002
+gemma3-4b,1798306753,engtype=Compute 0/process_id=24520,29.93534316789602
+gemma3-4b,1798306755,engtype=Compute 0/process_id=24520,48.3112349999999
+gemma3-4b,1798306757,engtype=Compute 0/process_id=24520,65.81677459682462
+gemma3-4b,1798306759,engtype=Compute 0/process_id=24520,71.81916999999984
+gemma3-4b,1798306761,engtype=Compute 0/process_id=24520,73.88071241094866
+gemma3-4b,1798306763,engtype=Compute 0/process_id=24520,71.31123250000009
+gemma3-4b,1798306765,engtype=Compute 0/process_id=24520,74.76195125000018
+gemma3-4b,1798306767,engtype=Compute 0/process_id=24520,75.7523550000002
+gemma3-4b,1798306769,engtype=Compute 0/process_id=24520,73.54008374999985
+gemma3-4b,1798306771,engtype=Compute 0/process_id=24520,76.44545761440367
+gemma3-4b,1798306773,engtype=Compute 0/process_id=24520,74.55093124999976
+gemma3-4b,1798306775,engtype=Compute 0/process_id=24520,75.66867733466692
+gemma3-4b,1798306777,engtype=Compute 0/process_id=24520,75.2102663165792
+gemma3-4b,1798306779,engtype=Compute 0/process_id=24520,75.72683624999996
+gemma3-4b,1798306781,engtype=Compute 0/process_id=24520,75.23612875000012
+gemma3-4b,1798306783,engtype=Compute 0/process_id=24520,74.96549874999978
+gemma3-4b,1798306785,engtype=Compute 0/process_id=24520,74.36381250000004
+gemma3-4b,1798306787,engtype=Compute 0/process_id=24520,74.49746781652304
+gemma3-4b,1798306789,engtype=Compute 0/process_id=24520,74.44708125000012
+gemma3-4b,1798306791,engtype=Compute 0/process_id=24520,73.17896625000024
+gemma3-4b,1798306793,engtype=Compute 0/process_id=24520,73.32820125000019
+gemma3-4b,1798306795,engtype=Compute 0/process_id=24520,72.65682499999997
+gemma3-4b,1798306797,engtype=Compute 0/process_id=24520,72.33011124999997
+gemma3-4b,1798306799,engtype=Compute 0/process_id=24520,73.01781347668444
+gemma3-4b,1798306801,engtype=Compute 0/process_id=24520,74.8641342667833
+gemma3-4b,1798306803,engtype=Compute 0/process_id=24520,74.62325581395348
+gemma3-4b,1798306805,engtype=Compute 0/process_id=24520,74.9230295073766
+gemma3-4b,1798306807,engtype=Compute 0/process_id=24520,73.86632079009883
+gemma3-4b,1798306809,engtype=Compute 0/process_id=24520,74.16505124999979
+gemma3-4b,1798306811,engtype=Compute 0/process_id=24520,74.6874824999999
+gemma3-4b,1798306813,engtype=Compute 0/process_id=24520,74.31893875000029
+gemma3-4b,1798306815,engtype=Compute 0/process_id=24520,74.95562625000005
+gemma3-4b,1798306817,engtype=Compute 0/process_id=24520,73.1514200000003
+gemma3-4b,1798306819,engtype=Compute 0/process_id=24520,72.81838
+gemma3-4b,1798306821,engtype=Compute 0/process_id=24520,73.17825499999984
+gemma3-4b,1798306823,engtype=Compute 0/process_id=24520,71.85595499999984
+gemma3-4b,1798306825,engtype=Compute 0/process_id=24520,73.14340499999972
+gemma3-4b,1798306827,engtype=Compute 0/process_id=24520,72.68536374999996
+gemma3-4b,1798306829,engtype=Compute 0/process_id=24520,72.8477787500001
+gemma3-4b,1798306831,engtype=Compute 0/process_id=24520,74.45147518439815
+gemma3-4b,1798306833,engtype=Compute 0/process_id=24520,73.44242125000022
+gemma3-4b,1798306835,engtype=Compute 0/process_id=24520,73.77534375000003
+gemma3-4b,1798306837,engtype=Compute 0/process_id=24520,73.48757844730578
+gemma3-4b,1798306839,engtype=Compute 0/process_id=24520,73.31624671916003
+gemma3-4b,1798306841,engtype=Compute 0/process_id=24520,73.7021515189397
+gemma3-4b,1798306843,engtype=Compute 0/process_id=24520,73.33858749999997
+gemma3-4b,1798306845,engtype=Compute 0/process_id=24520,73.49046375000015
+gemma3-4b,1798306847,engtype=Compute 0/process_id=24520,72.46979122390307
+gemma3-4b,1798306849,engtype=Compute 0/process_id=24520,69.26400125
+gemma3-4b,1798306851,engtype=Compute 0/process_id=24520,72.18106750000004
+gemma3-4b,1798306853,engtype=Compute 0/process_id=24520,59.16924134483178
+gemma3-4b,1798306855,engtype=Compute 0/process_id=24520,41.91868766404189
+gemma3-4b,1798306857,engtype=Compute 0/process_id=24520,26.57039250000004
+gemma3-4b,1798306347,engtype=Copy/process_id=24452,1.0788137499999988
+gemma3-4b,1798306349,engtype=Copy/process_id=24452,1.0789486185773212
+gemma3-4b,1798306351,engtype=Copy/process_id=24452,1.0788137499999988
+gemma3-4b,1798306353,engtype=Copy/process_id=24452,0.7486287499999994
+gemma3-4b,1798306603,engtype=Copy/process_id=24452,0.8144094488188973
+gemma3-4b,1798306605,engtype=Copy/process_id=24452,1.1133233345831781
+gemma3-4b,1798306607,engtype=Copy/process_id=24452,1.1133233345831781
+gemma3-4b,1798306609,engtype=Copy/process_id=24452,1.113462500000001
+gemma3-4b,1798306413,engtype=Copy/process_id=24520,1.2260303491745872
+gemma3-4b,1798306415,engtype=Copy/process_id=24520,3.722582692897632
+gemma3-4b,1798306417,engtype=Copy/process_id=24520,4.553356375093774
+gemma3-4b,1798306419,engtype=Copy/process_id=24520,4.802194231
+gemma3-4b,1798306421,engtype=Copy/process_id=24520,4.11456
+gemma3-4b,1798306423,engtype=Copy/process_id=24520,1.3477362499999999
+gemma3-4b,1798306425,engtype=Copy/process_id=24520,1.4948181022627833
+gemma3-4b,1798306427,engtype=Copy/process_id=24520,2.9541625000000007
+gemma3-4b,1798306429,engtype=Copy/process_id=24520,4.602493750000001
+gemma3-4b,1798306431,engtype=Copy/process_id=24520,6.2067825
+gemma3-4b,1798306433,engtype=Copy/process_id=24520,6.6430075
+gemma3-4b,1798306435,engtype=Copy/process_id=24520,6.45740625
+gemma3-4b,1798306437,engtype=Copy/process_id=24520,6.486179522440305
+gemma3-4b,1798306439,engtype=Copy/process_id=24520,6.878556249999999
+gemma3-4b,1798306441,engtype=Copy/process_id=24520,6.8988112500000005
+gemma3-4b,1798306443,engtype=Copy/process_id=24520,6.7204913114139275
+gemma3-4b,1798306445,engtype=Copy/process_id=24520,6.8492662499999994
+gemma3-4b,1798306447,engtype=Copy/process_id=24520,6.639956244530566
+gemma3-4b,1798306449,engtype=Copy/process_id=24520,6.87707125
+gemma3-4b,1798306451,engtype=Copy/process_id=24520,7.02367375
+gemma3-4b,1798306453,engtype=Copy/process_id=24520,7.207431250000002
+gemma3-4b,1798306455,engtype=Copy/process_id=24520,7.17303125
+gemma3-4b,1798306457,engtype=Copy/process_id=24520,6.941688749999997
+gemma3-4b,1798306459,engtype=Copy/process_id=24520,7.216293749999997
+gemma3-4b,1798306461,engtype=Copy/process_id=24520,6.783001249999998
+gemma3-4b,1798306463,engtype=Copy/process_id=24520,7.0101925000000005
+gemma3-4b,1798306465,engtype=Copy/process_id=24520,7.139175000000003
+gemma3-4b,1798306467,engtype=Copy/process_id=24520,6.832165979252594
+gemma3-4b,1798306469,engtype=Copy/process_id=24520,7.168533933258342
+gemma3-4b,1798306471,engtype=Copy/process_id=24520,6.993734683670917
+gemma3-4b,1798306473,engtype=Copy/process_id=24520,6.678921115139391
+gemma3-4b,1798306475,engtype=Copy/process_id=24520,7.121822955738937
+gemma3-4b,1798306477,engtype=Copy/process_id=24520,6.732035508877217
+gemma3-4b,1798306479,engtype=Copy/process_id=24520,6.733603299587555
+gemma3-4b,1798306481,engtype=Copy/process_id=24520,6.7684710588823656
+gemma3-4b,1798306483,engtype=Copy/process_id=24520,6.649543692961618
+gemma3-4b,1798306485,engtype=Copy/process_id=24520,5.375016877109641
+gemma3-4b,1798306487,engtype=Copy/process_id=24520,3.5680147518439753
+gemma3-4b,1798306489,engtype=Copy/process_id=24520,2.038648749999994
+gemma3-4b,1798306491,engtype=Copy/process_id=24520,1.7239537500000068
+gemma3-4b,1798306493,engtype=Copy/process_id=24520,1.9106336707911558
+gemma3-4b,1798306495,engtype=Copy/process_id=24520,1.9108725000000049
+gemma3-4b,1798306497,engtype=Copy/process_id=24520,1.9108725000000049
+gemma3-4b,1798306499,engtype=Copy/process_id=24520,2.4626974999999995
+gemma3-4b,1798306501,engtype=Copy/process_id=24520,3.907993499187399
+gemma3-4b,1798306503,engtype=Copy/process_id=24520,5.786492061507687
+gemma3-4b,1798306505,engtype=Copy/process_id=24520,7.634886860857604
+gemma3-4b,1798306507,engtype=Copy/process_id=24520,7.456431249999995
+gemma3-4b,1798306509,engtype=Copy/process_id=24520,7.449802475309414
+gemma3-4b,1798306511,engtype=Copy/process_id=24520,7.50651
+gemma3-4b,1798306513,engtype=Copy/process_id=24520,7.520392500000006
+gemma3-4b,1798306515,engtype=Copy/process_id=24520,7.958653581697709
+gemma3-4b,1798306517,engtype=Copy/process_id=24520,7.961511249999997
+gemma3-4b,1798306519,engtype=Copy/process_id=24520,8.141217347831518
+gemma3-4b,1798306521,engtype=Copy/process_id=24520,8.1991425
+gemma3-4b,1798306523,engtype=Copy/process_id=24520,7.726442500000008
+gemma3-4b,1798306525,engtype=Copy/process_id=24520,7.887001250000003
+gemma3-4b,1798306527,engtype=Copy/process_id=24520,7.586230778847359
+gemma3-4b,1798306529,engtype=Copy/process_id=24520,7.524981249999996
+gemma3-4b,1798306531,engtype=Copy/process_id=24520,7.4950474999999965
+gemma3-4b,1798306533,engtype=Copy/process_id=24520,7.318071250000003
+gemma3-4b,1798306535,engtype=Copy/process_id=24520,7.386863357919743
+gemma3-4b,1798306537,engtype=Copy/process_id=24520,7.403655456932119
+gemma3-4b,1798306539,engtype=Copy/process_id=24520,7.374395
+gemma3-4b,1798306541,engtype=Copy/process_id=24520,7.384243030378802
+gemma3-4b,1798306543,engtype=Copy/process_id=24520,7.296081249999997
+gemma3-4b,1798306545,engtype=Copy/process_id=24520,7.680575000000001
+gemma3-4b,1798306547,engtype=Copy/process_id=24520,7.6178972371546525
+gemma3-4b,1798306549,engtype=Copy/process_id=24520,7.83373624999999
+gemma3-4b,1798306551,engtype=Copy/process_id=24520,7.992936249999993
+gemma3-4b,1798306553,engtype=Copy/process_id=24520,7.935483749999994
+gemma3-4b,1798306555,engtype=Copy/process_id=24520,7.830833749999999
+gemma3-4b,1798306557,engtype=Copy/process_id=24520,7.8853300000000015
+gemma3-4b,1798306559,engtype=Copy/process_id=24520,7.944660667416577
+gemma3-4b,1798306561,engtype=Copy/process_id=24520,7.957070517629404
+gemma3-4b,1798306563,engtype=Copy/process_id=24520,8.155264408051002
+gemma3-4b,1798306565,engtype=Copy/process_id=24520,7.905115639454935
+gemma3-4b,1798306567,engtype=Copy/process_id=24520,7.299634908727187
+gemma3-4b,1798306569,engtype=Copy/process_id=24520,6.907728750000008
+gemma3-4b,1798306571,engtype=Copy/process_id=24520,6.949990000000006
+gemma3-4b,1798306573,engtype=Copy/process_id=24520,7.355252499999998
+gemma3-4b,1798306575,engtype=Copy/process_id=24520,7.723225
+gemma3-4b,1798306577,engtype=Copy/process_id=24520,7.962367204099492
+gemma3-4b,1798306579,engtype=Copy/process_id=24520,7.926086249999997
+gemma3-4b,1798306581,engtype=Copy/process_id=24520,7.795732500000008
+gemma3-4b,1798306583,engtype=Copy/process_id=24520,8.04229999999999
+gemma3-4b,1798306585,engtype=Copy/process_id=24520,7.893093750000002
+gemma3-4b,1798306587,engtype=Copy/process_id=24520,7.929143750000001
+gemma3-4b,1798306589,engtype=Copy/process_id=24520,7.2592912499999995
+gemma3-4b,1798306591,engtype=Copy/process_id=24520,6.968677169292331
+gemma3-4b,1798306593,engtype=Copy/process_id=24520,5.982068017004243
+gemma3-4b,1798306595,engtype=Copy/process_id=24520,4.133838459614899
+gemma3-4b,1798306597,engtype=Copy/process_id=24520,2.6579907476869136
+gemma3-4b,1798306599,engtype=Copy/process_id=24520,0.9263987500000015
+gemma3-4b,1798306665,engtype=Copy/process_id=24520,0.953476249999996
+gemma3-4b,1798306667,engtype=Copy/process_id=24520,1.0261325000000099
+gemma3-4b,1798306669,engtype=Copy/process_id=24520,1.0261325000000099
+gemma3-4b,1798306671,engtype=Copy/process_id=24520,1.0262607825978347
+gemma3-4b,1798306673,engtype=Copy/process_id=24520,1.8118789848731034
+gemma3-4b,1798306675,engtype=Copy/process_id=24520,3.072969999999997
+gemma3-4b,1798306677,engtype=Copy/process_id=24520,4.569944999999986
+gemma3-4b,1798306679,engtype=Copy/process_id=24520,6.33389826271716
+gemma3-4b,1798306681,engtype=Copy/process_id=24520,6.102918750000019
+gemma3-4b,1798306683,engtype=Copy/process_id=24520,6.553847980997615
+gemma3-4b,1798306685,engtype=Copy/process_id=24520,6.734593074134265
+gemma3-4b,1798306687,engtype=Copy/process_id=24520,6.55734341792724
+gemma3-4b,1798306689,engtype=Copy/process_id=24520,6.544427499999994
+gemma3-4b,1798306691,engtype=Copy/process_id=24520,6.248072500000013
+gemma3-4b,1798306693,engtype=Copy/process_id=24520,6.095399999999995
+gemma3-4b,1798306695,engtype=Copy/process_id=24520,5.983230403800471
+gemma3-4b,1798306697,engtype=Copy/process_id=24520,5.825568749999999
+gemma3-4b,1798306699,engtype=Copy/process_id=24520,5.942141249999988
+gemma3-4b,1798306701,engtype=Copy/process_id=24520,5.9149368828896405
+gemma3-4b,1798306703,engtype=Copy/process_id=24520,6.008302712160985
+gemma3-4b,1798306705,engtype=Copy/process_id=24520,6.180077500000003
+gemma3-4b,1798306707,engtype=Copy/process_id=24520,5.98642625000001
+gemma3-4b,1798306709,engtype=Copy/process_id=24520,6.009874984373047
+gemma3-4b,1798306711,engtype=Copy/process_id=24520,6.120733933483362
+gemma3-4b,1798306713,engtype=Copy/process_id=24520,6.237785973246643
+gemma3-4b,1798306715,engtype=Copy/process_id=24520,6.400386298287273
+gemma3-4b,1798306717,engtype=Copy/process_id=24520,6.744810601325179
+gemma3-4b,1798306719,engtype=Copy/process_id=24520,6.508912635920501
+gemma3-4b,1798306721,engtype=Copy/process_id=24520,6.717123749999998
+gemma3-4b,1798306723,engtype=Copy/process_id=24520,6.834108750000012
+gemma3-4b,1798306725,engtype=Copy/process_id=24520,6.62671749999999
+gemma3-4b,1798306727,engtype=Copy/process_id=24520,7.00313289161146
+gemma3-4b,1798306729,engtype=Copy/process_id=24520,6.561388750000008
+gemma3-4b,1798306731,engtype=Copy/process_id=24520,6.462487500000003
+gemma3-4b,1798306733,engtype=Copy/process_id=24520,6.5470887500000075
+gemma3-4b,1798306735,engtype=Copy/process_id=24520,6.239398825146858
+gemma3-4b,1798306737,engtype=Copy/process_id=24520,5.819802499999982
+gemma3-4b,1798306739,engtype=Copy/process_id=24520,4.22848874999997
+gemma3-4b,1798306741,engtype=Copy/process_id=24520,2.485950743842958
+gemma3-4b,1798306743,engtype=Copy/process_id=24520,2.2691561445180723
+gemma3-4b,1798306745,engtype=Copy/process_id=24520,1.6486273284160506
+gemma3-4b,1798306747,engtype=Copy/process_id=24520,1.6486273284160506
+gemma3-4b,1798306749,engtype=Copy/process_id=24520,1.6484212499999984
+gemma3-4b,1798306751,engtype=Copy/process_id=24520,1.9411062499999687
+gemma3-4b,1798306753,engtype=Copy/process_id=24520,3.3718402300287753
+gemma3-4b,1798306755,engtype=Copy/process_id=24520,5.1824825000000185
+gemma3-4b,1798306757,engtype=Copy/process_id=24520,6.958669833729253
+gemma3-4b,1798306759,engtype=Copy/process_id=24520,7.190656250000016
+gemma3-4b,1798306761,engtype=Copy/process_id=24520,7.366617922759636
+gemma3-4b,1798306763,engtype=Copy/process_id=24520,7.408962500000005
+gemma3-4b,1798306765,engtype=Copy/process_id=24520,7.609881249999972
+gemma3-4b,1798306767,engtype=Copy/process_id=24520,7.63328875
+gemma3-4b,1798306769,engtype=Copy/process_id=24520,7.516167500000037
+gemma3-4b,1798306771,engtype=Copy/process_id=24520,7.523508377094257
+gemma3-4b,1798306773,engtype=Copy/process_id=24520,7.08384875000001
+gemma3-4b,1798306775,engtype=Copy/process_id=24520,6.714049256157045
+gemma3-4b,1798306777,engtype=Copy/process_id=24520,6.769011002750651
+gemma3-4b,1798306779,engtype=Copy/process_id=24520,6.409894999999999
+gemma3-4b,1798306781,engtype=Copy/process_id=24520,6.695740000000017
+gemma3-4b,1798306783,engtype=Copy/process_id=24520,6.711073749999974
+gemma3-4b,1798306785,engtype=Copy/process_id=24520,7.013651250000041
+gemma3-4b,1798306787,engtype=Copy/process_id=24520,7.049853768278984
+gemma3-4b,1798306789,engtype=Copy/process_id=24520,7.043708749999977
+gemma3-4b,1798306791,engtype=Copy/process_id=24520,7.390968750000004
+gemma3-4b,1798306793,engtype=Copy/process_id=24520,7.323898749999991
+gemma3-4b,1798306795,engtype=Copy/process_id=24520,7.668594999999989
+gemma3-4b,1798306797,engtype=Copy/process_id=24520,7.728087500000003
+gemma3-4b,1798306799,engtype=Copy/process_id=24520,7.772175271908988
+gemma3-4b,1798306801,engtype=Copy/process_id=24520,7.04871108888611
+gemma3-4b,1798306803,engtype=Copy/process_id=24520,7.094878719679921
+gemma3-4b,1798306805,engtype=Copy/process_id=24520,7.046710427606893
+gemma3-4b,1798306807,engtype=Copy/process_id=24520,7.040010001250139
+gemma3-4b,1798306809,engtype=Copy/process_id=24520,7.199236250000007
+gemma3-4b,1798306811,engtype=Copy/process_id=24520,7.142285000000026
+gemma3-4b,1798306813,engtype=Copy/process_id=24520,7.2105262500000045
+gemma3-4b,1798306815,engtype=Copy/process_id=24520,7.14696250000002
+gemma3-4b,1798306817,engtype=Copy/process_id=24520,7.871502499999972
+gemma3-4b,1798306819,engtype=Copy/process_id=24520,7.8381937499999665
+gemma3-4b,1798306821,engtype=Copy/process_id=24520,7.805210000000029
+gemma3-4b,1798306823,engtype=Copy/process_id=24520,7.945782499999998
+gemma3-4b,1798306825,engtype=Copy/process_id=24520,7.335101250000031
+gemma3-4b,1798306827,engtype=Copy/process_id=24520,7.687377500000014
+gemma3-4b,1798306829,engtype=Copy/process_id=24520,7.651739999999974
+gemma3-4b,1798306831,engtype=Copy/process_id=24520,7.552492811601465
+gemma3-4b,1798306833,engtype=Copy/process_id=24520,7.77309625
+gemma3-4b,1798306835,engtype=Copy/process_id=24520,7.479651249999986
+gemma3-4b,1798306837,engtype=Copy/process_id=24520,7.4879997499687585
+gemma3-4b,1798306839,engtype=Copy/process_id=24520,7.464359455068125
+gemma3-4b,1798306841,engtype=Copy/process_id=24520,7.448791098887357
+gemma3-4b,1798306843,engtype=Copy/process_id=24520,7.436525000000005
+gemma3-4b,1798306845,engtype=Copy/process_id=24520,7.4408275000000135
+gemma3-4b,1798306847,engtype=Copy/process_id=24520,7.910673834229279
+gemma3-4b,1798306849,engtype=Copy/process_id=24520,8.018130000000001
+gemma3-4b,1798306851,engtype=Copy/process_id=24520,8.071756250000028
+gemma3-4b,1798306853,engtype=Copy/process_id=24520,6.554243219597526
+gemma3-4b,1798306855,engtype=Copy/process_id=24520,4.256746656667888
+gemma3-4b,1798306857,engtype=Copy/process_id=24520,2.2616949999999747
+ministral-3-8b,1798307041,engtype=Compute 0/process_id=19656,11.775110777097138
+ministral-3-8b,1798307043,engtype=Compute 0/process_id=19656,22.208640025628203
+ministral-3-8b,1798307045,engtype=Compute 0/process_id=19656,22.2083282785
+ministral-3-8b,1798307047,engtype=Compute 0/process_id=19656,22.201648002625326
+ministral-3-8b,1798307049,engtype=Compute 0/process_id=19656,17.53045875
+ministral-3-8b,1798307051,engtype=Compute 0/process_id=19656,23.880275
+ministral-3-8b,1798307053,engtype=Compute 0/process_id=19656,45.69196125
+ministral-3-8b,1798307055,engtype=Compute 0/process_id=19656,69.18843875
+ministral-3-8b,1798307057,engtype=Compute 0/process_id=19656,83.60722999999999
+ministral-3-8b,1798307059,engtype=Compute 0/process_id=19656,87.00491500000001
+ministral-3-8b,1798307061,engtype=Compute 0/process_id=19656,86.20405249999999
+ministral-3-8b,1798307063,engtype=Compute 0/process_id=19656,83.89228500000002
+ministral-3-8b,1798307065,engtype=Compute 0/process_id=19656,80.38966120765097
+ministral-3-8b,1798307067,engtype=Compute 0/process_id=19656,82.47100625000002
+ministral-3-8b,1798307069,engtype=Compute 0/process_id=19656,81.81389923740471
+ministral-3-8b,1798307071,engtype=Compute 0/process_id=19656,79.77021505376344
+ministral-3-8b,1798307073,engtype=Compute 0/process_id=19656,85.449248656082
+ministral-3-8b,1798307075,engtype=Compute 0/process_id=19656,83.06946361590396
+ministral-3-8b,1798307077,engtype=Compute 0/process_id=19656,80.37928000000001
+ministral-3-8b,1798307079,engtype=Compute 0/process_id=19656,85.91668416447942
+ministral-3-8b,1798307081,engtype=Compute 0/process_id=19656,84.15251624999999
+ministral-3-8b,1798307083,engtype=Compute 0/process_id=19656,83.85362500000002
+ministral-3-8b,1798307085,engtype=Compute 0/process_id=19656,86.81923490436301
+ministral-3-8b,1798307087,engtype=Compute 0/process_id=19656,83.34099250000003
+ministral-3-8b,1798307089,engtype=Compute 0/process_id=19656,82.35398200224972
+ministral-3-8b,1798307091,engtype=Compute 0/process_id=19656,83.30945999999999
+ministral-3-8b,1798307093,engtype=Compute 0/process_id=19656,83.21424750000004
+ministral-3-8b,1798307095,engtype=Compute 0/process_id=19656,83.24280785098136
+ministral-3-8b,1798307097,engtype=Compute 0/process_id=19656,83.54247125
+ministral-3-8b,1798307099,engtype=Compute 0/process_id=19656,83.2824809398825
+ministral-3-8b,1798307101,engtype=Compute 0/process_id=19656,83.66769846230775
+ministral-3-8b,1798307103,engtype=Compute 0/process_id=19656,83.14815726965872
+ministral-3-8b,1798307105,engtype=Compute 0/process_id=19656,83.83523380845214
+ministral-3-8b,1798307107,engtype=Compute 0/process_id=19656,80.63544386096527
+ministral-3-8b,1798307109,engtype=Compute 0/process_id=19656,82.89964000000003
+ministral-3-8b,1798307111,engtype=Compute 0/process_id=19656,83.15342625
+ministral-3-8b,1798307113,engtype=Compute 0/process_id=19656,83.7214575
+ministral-3-8b,1798307115,engtype=Compute 0/process_id=19656,85.61685624999997
+ministral-3-8b,1798307117,engtype=Compute 0/process_id=19656,84.21599074884357
+ministral-3-8b,1798307119,engtype=Compute 0/process_id=19656,82.73304000000002
+ministral-3-8b,1798307121,engtype=Compute 0/process_id=19656,84.19435929491185
+ministral-3-8b,1798307123,engtype=Compute 0/process_id=19656,81.67663875000004
+ministral-3-8b,1798307125,engtype=Compute 0/process_id=19656,83.00701037370327
+ministral-3-8b,1798307127,engtype=Compute 0/process_id=19656,81.90090999999988
+ministral-3-8b,1798307129,engtype=Compute 0/process_id=19656,82.7401137357831
+ministral-3-8b,1798307131,engtype=Compute 0/process_id=19656,85.95291911488938
+ministral-3-8b,1798307133,engtype=Compute 0/process_id=19656,83.7841517689712
+ministral-3-8b,1798307135,engtype=Compute 0/process_id=19656,86.28638079759975
+ministral-3-8b,1798307137,engtype=Compute 0/process_id=19656,83.71147643455423
+ministral-3-8b,1798307139,engtype=Compute 0/process_id=19656,83.69263000000001
+ministral-3-8b,1798307141,engtype=Compute 0/process_id=19656,62.74944874999999
+ministral-3-8b,1798307143,engtype=Compute 0/process_id=19656,41.87190375000007
+ministral-3-8b,1798307145,engtype=Compute 0/process_id=19656,20.795496250000056
+ministral-3-8b,1798307147,engtype=Compute 0/process_id=19656,21.00504875000002
+ministral-3-8b,1798307149,engtype=Compute 0/process_id=19656,42.49483000000005
+ministral-3-8b,1798307151,engtype=Compute 0/process_id=19656,45.315406249999945
+ministral-3-8b,1798307153,engtype=Compute 0/process_id=19656,45.315406249999945
+ministral-3-8b,1798307155,engtype=Compute 0/process_id=19656,24.310357499999924
+ministral-3-8b,1798307157,engtype=Compute 0/process_id=19656,19.498683749999834
+ministral-3-8b,1798307159,engtype=Compute 0/process_id=19656,37.269672500000084
+ministral-3-8b,1798307161,engtype=Compute 0/process_id=19656,58.36010502625663
+ministral-3-8b,1798307163,engtype=Compute 0/process_id=19656,78.94905363170392
+ministral-3-8b,1798307165,engtype=Compute 0/process_id=19656,83.22886346586664
+ministral-3-8b,1798307167,engtype=Compute 0/process_id=19656,84.16722805701417
+ministral-3-8b,1798307169,engtype=Compute 0/process_id=19656,83.29167999999996
+ministral-3-8b,1798307171,engtype=Compute 0/process_id=19656,83.25983122890368
+ministral-3-8b,1798307173,engtype=Compute 0/process_id=19656,83.0299137499999
+ministral-3-8b,1798307175,engtype=Compute 0/process_id=19656,81.81247124999996
+ministral-3-8b,1798307177,engtype=Compute 0/process_id=19656,81.70061367329079
+ministral-3-8b,1798307179,engtype=Compute 0/process_id=19656,81.83073499999995
+ministral-3-8b,1798307181,engtype=Compute 0/process_id=19656,81.29611798525191
+ministral-3-8b,1798307183,engtype=Compute 0/process_id=19656,81.55690913635809
+ministral-3-8b,1798307185,engtype=Compute 0/process_id=19656,81.91002000250042
+ministral-3-8b,1798307187,engtype=Compute 0/process_id=19656,81.99480875000003
+ministral-3-8b,1798307189,engtype=Compute 0/process_id=19656,81.70028253531689
+ministral-3-8b,1798307191,engtype=Compute 0/process_id=19656,81.39016379094771
+ministral-3-8b,1798307193,engtype=Compute 0/process_id=19656,78.69884999999996
+ministral-3-8b,1798307195,engtype=Compute 0/process_id=19656,78.60956494561823
+ministral-3-8b,1798307197,engtype=Compute 0/process_id=19656,79.7989037499999
+ministral-3-8b,1798307199,engtype=Compute 0/process_id=19656,81.06196749999998
+ministral-3-8b,1798307201,engtype=Compute 0/process_id=19656,84.42909249999992
+ministral-3-8b,1798307203,engtype=Compute 0/process_id=19656,83.83789026371697
+ministral-3-8b,1798307205,engtype=Compute 0/process_id=19656,83.92861124999999
+ministral-3-8b,1798307207,engtype=Compute 0/process_id=19656,83.06569750000001
+ministral-3-8b,1798307209,engtype=Compute 0/process_id=19656,82.46864125000002
+ministral-3-8b,1798307211,engtype=Compute 0/process_id=19656,82.6939900000001
+ministral-3-8b,1798307213,engtype=Compute 0/process_id=19656,82.57198274784359
+ministral-3-8b,1798307215,engtype=Compute 0/process_id=19656,81.89957005374323
+ministral-3-8b,1798307217,engtype=Compute 0/process_id=19656,82.1983772971623
+ministral-3-8b,1798307219,engtype=Compute 0/process_id=19656,82.57031249999986
+ministral-3-8b,1798307221,engtype=Compute 0/process_id=19656,82.05379047380934
+ministral-3-8b,1798307223,engtype=Compute 0/process_id=19656,82.10588897224322
+ministral-3-8b,1798307225,engtype=Compute 0/process_id=19656,82.47820352544068
+ministral-3-8b,1798307227,engtype=Compute 0/process_id=19656,80.98812953238334
+ministral-3-8b,1798307229,engtype=Compute 0/process_id=19656,79.42891124999996
+ministral-3-8b,1798307231,engtype=Compute 0/process_id=19656,83.23930374999975
+ministral-3-8b,1798307233,engtype=Compute 0/process_id=19656,82.20841374999992
+ministral-3-8b,1798307235,engtype=Compute 0/process_id=19656,83.63693624999975
+ministral-3-8b,1798307237,engtype=Compute 0/process_id=19656,84.60904511936015
+ministral-3-8b,1798307239,engtype=Compute 0/process_id=19656,81.87586625000023
+ministral-3-8b,1798307241,engtype=Compute 0/process_id=19656,81.9238275
+ministral-3-8b,1798307243,engtype=Compute 0/process_id=19656,82.66601125000008
+ministral-3-8b,1798307245,engtype=Compute 0/process_id=19656,81.24887360920093
+ministral-3-8b,1798307247,engtype=Compute 0/process_id=19656,83.13292624999988
+ministral-3-8b,1798307249,engtype=Compute 0/process_id=19656,83.4598037500001
+ministral-3-8b,1798307251,engtype=Compute 0/process_id=19656,82.47490561320166
+ministral-3-8b,1798307253,engtype=Compute 0/process_id=19656,84.28410301287663
+ministral-3-8b,1798307255,engtype=Compute 0/process_id=19656,81.50433304163013
+ministral-3-8b,1798307257,engtype=Compute 0/process_id=19656,81.47422677834697
+ministral-3-8b,1798307259,engtype=Compute 0/process_id=19656,82.24192750000014
+ministral-3-8b,1798307261,engtype=Compute 0/process_id=19656,81.95720215026873
+ministral-3-8b,1798307263,engtype=Compute 0/process_id=19656,82.27443124999994
+ministral-3-8b,1798307265,engtype=Compute 0/process_id=19656,82.6596137500001
+ministral-3-8b,1798307267,engtype=Compute 0/process_id=19656,82.2201475
+ministral-3-8b,1798307269,engtype=Compute 0/process_id=19656,83.31836270466215
+ministral-3-8b,1798307271,engtype=Compute 0/process_id=19656,83.52668375000007
+ministral-3-8b,1798307273,engtype=Compute 0/process_id=19656,83.47567445930737
+ministral-3-8b,1798307275,engtype=Compute 0/process_id=19656,82.76556999999976
+ministral-3-8b,1798307277,engtype=Compute 0/process_id=19656,81.0917177147143
+ministral-3-8b,1798307279,engtype=Compute 0/process_id=19656,81.60087125000004
+ministral-3-8b,1798307281,engtype=Compute 0/process_id=19656,82.11388548568583
+ministral-3-8b,1798307283,engtype=Compute 0/process_id=19656,82.47965616404106
+ministral-3-8b,1798307285,engtype=Compute 0/process_id=19656,83.89086510813833
+ministral-3-8b,1798307287,engtype=Compute 0/process_id=19656,82.5414103525882
+ministral-3-8b,1798307289,engtype=Compute 0/process_id=19656,78.74420375
+ministral-3-8b,1798307291,engtype=Compute 0/process_id=19656,81.52380875000027
+ministral-3-8b,1798307293,engtype=Compute 0/process_id=19656,81.07684789401335
+ministral-3-8b,1798307295,engtype=Compute 0/process_id=19656,81.04752124999983
+ministral-3-8b,1798307297,engtype=Compute 0/process_id=19656,84.82638045244362
+ministral-3-8b,1798307299,engtype=Compute 0/process_id=19656,81.20390999999998
+ministral-3-8b,1798307301,engtype=Compute 0/process_id=19656,82.56173374999989
+ministral-3-8b,1798307303,engtype=Compute 0/process_id=19656,82.93517310336213
+ministral-3-8b,1798307305,engtype=Compute 0/process_id=19656,82.13178897362167
+ministral-3-8b,1798307307,engtype=Compute 0/process_id=19656,83.52167874999985
+ministral-3-8b,1798307309,engtype=Compute 0/process_id=19656,66.6450900000001
+ministral-3-8b,1798307311,engtype=Compute 0/process_id=19656,46.402908227056834
+ministral-3-8b,1798307313,engtype=Compute 0/process_id=19656,25.85303287910976
+ministral-3-8b,1798307315,engtype=Compute 0/process_id=19656,4.939387499999981
+ministral-3-8b,1798307381,engtype=Compute 0/process_id=19656,20.07992999999999
+ministral-3-8b,1798307383,engtype=Compute 0/process_id=19656,20.07992999999999
+ministral-3-8b,1798307385,engtype=Compute 0/process_id=19656,20.07992999999999
+ministral-3-8b,1798307387,engtype=Compute 0/process_id=19656,20.780783749999898
+ministral-3-8b,1798307389,engtype=Compute 0/process_id=19656,21.941625000000187
+ministral-3-8b,1798307391,engtype=Compute 0/process_id=19656,43.46796250000011
+ministral-3-8b,1798307393,engtype=Compute 0/process_id=19656,63.113405
+ministral-3-8b,1798307395,engtype=Compute 0/process_id=19656,84.64498125000013
+ministral-3-8b,1798307397,engtype=Compute 0/process_id=19656,84.30058749999993
+ministral-3-8b,1798307399,engtype=Compute 0/process_id=19656,83.40706213276658
+ministral-3-8b,1798307401,engtype=Compute 0/process_id=19656,84.72311663957998
+ministral-3-8b,1798307403,engtype=Compute 0/process_id=19656,83.10024506126517
+ministral-3-8b,1798307405,engtype=Compute 0/process_id=19656,83.41425856464116
+ministral-3-8b,1798307407,engtype=Compute 0/process_id=19656,83.47497812226537
+ministral-3-8b,1798307409,engtype=Compute 0/process_id=19656,78.70375500000009
+ministral-3-8b,1798307411,engtype=Compute 0/process_id=19656,84.48811125000013
+ministral-3-8b,1798307413,engtype=Compute 0/process_id=19656,83.45555749999995
+ministral-3-8b,1798307415,engtype=Compute 0/process_id=19656,84.20636295463045
+ministral-3-8b,1798307417,engtype=Compute 0/process_id=19656,88.76369921240145
+ministral-3-8b,1798307419,engtype=Compute 0/process_id=19656,83.24950125000008
+ministral-3-8b,1798307421,engtype=Compute 0/process_id=19656,84.59240374999979
+ministral-3-8b,1798307423,engtype=Compute 0/process_id=19656,83.44388249999994
+ministral-3-8b,1798307425,engtype=Compute 0/process_id=19656,84.1464766904137
+ministral-3-8b,1798307427,engtype=Compute 0/process_id=19656,84.47821647294094
+ministral-3-8b,1798307429,engtype=Compute 0/process_id=19656,82.94781375000007
+ministral-3-8b,1798307431,engtype=Compute 0/process_id=19656,84.15654581822729
+ministral-3-8b,1798307433,engtype=Compute 0/process_id=19656,83.75976119029745
+ministral-3-8b,1798307435,engtype=Compute 0/process_id=19656,83.2679944986245
+ministral-3-8b,1798307437,engtype=Compute 0/process_id=19656,84.47673084135542
+ministral-3-8b,1798307439,engtype=Compute 0/process_id=19656,84.36766720840129
+ministral-3-8b,1798307441,engtype=Compute 0/process_id=19656,84.23845519310083
+ministral-3-8b,1798307443,engtype=Compute 0/process_id=19656,84.59192600924894
+ministral-3-8b,1798307445,engtype=Compute 0/process_id=19656,84.1545374999999
+ministral-3-8b,1798307447,engtype=Compute 0/process_id=19656,84.11185749999994
+ministral-3-8b,1798307449,engtype=Compute 0/process_id=19656,83.67213401675255
+ministral-3-8b,1798307451,engtype=Compute 0/process_id=19656,83.76554375000005
+ministral-3-8b,1798307453,engtype=Compute 0/process_id=19656,83.72728908886383
+ministral-3-8b,1798307455,engtype=Compute 0/process_id=19656,83.53034620672429
+ministral-3-8b,1798307457,engtype=Compute 0/process_id=19656,83.93093749999991
+ministral-3-8b,1798307459,engtype=Compute 0/process_id=19656,83.50011376422067
+ministral-3-8b,1798307461,engtype=Compute 0/process_id=19656,83.97137642205283
+ministral-3-8b,1798307463,engtype=Compute 0/process_id=19656,83.26233808452098
+ministral-3-8b,1798307465,engtype=Compute 0/process_id=19656,83.46837604700526
+ministral-3-8b,1798307467,engtype=Compute 0/process_id=19656,83.98131124999964
+ministral-3-8b,1798307469,engtype=Compute 0/process_id=19656,83.9629853731717
+ministral-3-8b,1798307471,engtype=Compute 0/process_id=19656,84.06046624999988
+ministral-3-8b,1798307473,engtype=Compute 0/process_id=19656,82.07241844769409
+ministral-3-8b,1798307475,engtype=Compute 0/process_id=19656,83.5148206025757
+ministral-3-8b,1798307477,engtype=Compute 0/process_id=19656,83.20175375000005
+ministral-3-8b,1798307479,engtype=Compute 0/process_id=19656,84.18234625000025
+ministral-3-8b,1798307481,engtype=Compute 0/process_id=19656,85.31363545443212
+ministral-3-8b,1798307483,engtype=Compute 0/process_id=19656,83.33855999999997
+ministral-3-8b,1798307485,engtype=Compute 0/process_id=19656,83.04305125000013
+ministral-3-8b,1798307487,engtype=Compute 0/process_id=19656,68.6834895638044
+ministral-3-8b,1798307489,engtype=Compute 0/process_id=19656,48.45882125000003
+ministral-3-8b,1798307491,engtype=Compute 0/process_id=19656,27.77946927024637
+ministral-3-8b,1798307493,engtype=Compute 0/process_id=19656,20.129127550381718
+ministral-3-8b,1798307495,engtype=Compute 0/process_id=19656,33.77452178267392
+ministral-3-8b,1798307497,engtype=Compute 0/process_id=19656,35.69748654399803
+ministral-3-8b,1798307499,engtype=Compute 0/process_id=19656,35.64840250000003
+ministral-3-8b,1798307501,engtype=Compute 0/process_id=19656,22.721037499999852
+ministral-3-8b,1798307503,engtype=Compute 0/process_id=19656,19.413086250000333
+ministral-3-8b,1798307505,engtype=Compute 0/process_id=19656,38.13964874999982
+ministral-3-8b,1798307507,engtype=Compute 0/process_id=19656,59.29748625000002
+ministral-3-8b,1798307509,engtype=Compute 0/process_id=19656,76.50760124999962
+ministral-3-8b,1798307511,engtype=Compute 0/process_id=19656,82.70894624999983
+ministral-3-8b,1798307513,engtype=Compute 0/process_id=19656,82.9960425000003
+ministral-3-8b,1798307515,engtype=Compute 0/process_id=19656,80.78027374999976
+ministral-3-8b,1798307517,engtype=Compute 0/process_id=19656,85.14941625000034
+ministral-3-8b,1798307519,engtype=Compute 0/process_id=19656,82.51765125000006
+ministral-3-8b,1798307521,engtype=Compute 0/process_id=19656,81.89247596453941
+ministral-3-8b,1798307523,engtype=Compute 0/process_id=19656,83.95397227772236
+ministral-3-8b,1798307525,engtype=Compute 0/process_id=19656,82.73681318681314
+ministral-3-8b,1798307527,engtype=Compute 0/process_id=19656,81.95820679320688
+ministral-3-8b,1798307529,engtype=Compute 0/process_id=19656,82.54282785348173
+ministral-3-8b,1798307531,engtype=Compute 0/process_id=19656,82.2942257217848
+ministral-3-8b,1798307533,engtype=Compute 0/process_id=19656,82.25031496062984
+ministral-3-8b,1798307535,engtype=Compute 0/process_id=19656,82.57730374999994
+ministral-3-8b,1798307537,engtype=Compute 0/process_id=19656,82.60024121984803
+ministral-3-8b,1798307539,engtype=Compute 0/process_id=19656,82.22832104012991
+ministral-3-8b,1798307541,engtype=Compute 0/process_id=19656,82.91300662582842
+ministral-3-8b,1798307543,engtype=Compute 0/process_id=19656,83.74867141607308
+ministral-3-8b,1798307545,engtype=Compute 0/process_id=19656,79.5224999999995
+ministral-3-8b,1798307547,engtype=Compute 0/process_id=19656,84.02224846894174
+ministral-3-8b,1798307549,engtype=Compute 0/process_id=19656,83.55159999999984
+ministral-3-8b,1798307551,engtype=Compute 0/process_id=19656,83.04755344418042
+ministral-3-8b,1798307553,engtype=Compute 0/process_id=19656,87.05389173646707
+ministral-3-8b,1798307555,engtype=Compute 0/process_id=19656,83.08968742185525
+ministral-3-8b,1798307557,engtype=Compute 0/process_id=19656,83.89662499999986
+ministral-3-8b,1798307559,engtype=Compute 0/process_id=19656,83.54008624999949
+ministral-3-8b,1798307561,engtype=Compute 0/process_id=19656,83.70437875000007
+ministral-3-8b,1798307563,engtype=Compute 0/process_id=19656,78.91009000000011
+ministral-3-8b,1798307565,engtype=Compute 0/process_id=19656,81.94782125000017
+ministral-3-8b,1798307567,engtype=Compute 0/process_id=19656,82.4157982247781
+ministral-3-8b,1798307569,engtype=Compute 0/process_id=19656,80.12777
+ministral-3-8b,1798307571,engtype=Compute 0/process_id=19656,86.24045494313167
+ministral-3-8b,1798307573,engtype=Compute 0/process_id=19656,82.53100499999988
+ministral-3-8b,1798307575,engtype=Compute 0/process_id=19656,81.96697287839018
+ministral-3-8b,1798307577,engtype=Compute 0/process_id=19656,83.3315325000001
+ministral-3-8b,1798307579,engtype=Compute 0/process_id=19656,81.77281285160703
+ministral-3-8b,1798307581,engtype=Compute 0/process_id=19656,81.71566695837012
+ministral-3-8b,1798307583,engtype=Compute 0/process_id=19656,82.03541760440172
+ministral-3-8b,1798307585,engtype=Compute 0/process_id=19656,80.84974368592151
+ministral-3-8b,1798307587,engtype=Compute 0/process_id=19656,83.19672459057361
+ministral-3-8b,1798307589,engtype=Compute 0/process_id=19656,82.7997187148395
+ministral-3-8b,1798307591,engtype=Compute 0/process_id=19656,83.20497062132752
+ministral-3-8b,1798307593,engtype=Compute 0/process_id=19656,83.57277499999967
+ministral-3-8b,1798307595,engtype=Compute 0/process_id=19656,81.38082250000025
+ministral-3-8b,1798307597,engtype=Compute 0/process_id=19656,82.27513000000002
+ministral-3-8b,1798307599,engtype=Compute 0/process_id=19656,81.53715285589291
+ministral-3-8b,1798307601,engtype=Compute 0/process_id=19656,83.58954375000067
+ministral-3-8b,1798307603,engtype=Compute 0/process_id=19656,82.97836874999973
+ministral-3-8b,1798307605,engtype=Compute 0/process_id=19656,81.79017874999985
+ministral-3-8b,1798307607,engtype=Compute 0/process_id=19656,82.34970999999973
+ministral-3-8b,1798307609,engtype=Compute 0/process_id=19656,81.69864874999959
+ministral-3-8b,1798307611,engtype=Compute 0/process_id=19656,81.43722000000011
+ministral-3-8b,1798307613,engtype=Compute 0/process_id=19656,82.27687874999958
+ministral-3-8b,1798307615,engtype=Compute 0/process_id=19656,81.87449681210177
+ministral-3-8b,1798307617,engtype=Compute 0/process_id=19656,82.36602575321889
+ministral-3-8b,1798307619,engtype=Compute 0/process_id=19656,78.9791223902989
+ministral-3-8b,1798307621,engtype=Compute 0/process_id=19656,82.32625703212939
+ministral-3-8b,1798307623,engtype=Compute 0/process_id=19656,82.13667916510416
+ministral-3-8b,1798307625,engtype=Compute 0/process_id=19656,81.3179925
+ministral-3-8b,1798307627,engtype=Compute 0/process_id=19656,85.31588624999955
+ministral-3-8b,1798307629,engtype=Compute 0/process_id=19656,81.35090863642053
+ministral-3-8b,1798307631,engtype=Compute 0/process_id=19656,81.85233029128692
+ministral-3-8b,1798307633,engtype=Compute 0/process_id=19656,82.14966875000016
+ministral-3-8b,1798307635,engtype=Compute 0/process_id=19656,82.54791026121785
+ministral-3-8b,1798307637,engtype=Compute 0/process_id=19656,82.39973124999977
+ministral-3-8b,1798307639,engtype=Compute 0/process_id=19656,81.95474190726092
+ministral-3-8b,1798307641,engtype=Compute 0/process_id=19656,82.50587021755427
+ministral-3-8b,1798307643,engtype=Compute 0/process_id=19656,80.17010252563112
+ministral-3-8b,1798307645,engtype=Compute 0/process_id=19656,81.90805326331578
+ministral-3-8b,1798307647,engtype=Compute 0/process_id=19656,82.34093523380899
+ministral-3-8b,1798307649,engtype=Compute 0/process_id=19656,81.88305250000028
+ministral-3-8b,1798307651,engtype=Compute 0/process_id=19656,84.33629124999982
+ministral-3-8b,1798307653,engtype=Compute 0/process_id=19656,82.78384875000029
+ministral-3-8b,1798307655,engtype=Compute 0/process_id=19656,82.66610326290737
+ministral-3-8b,1798307657,engtype=Compute 0/process_id=19656,81.98326125000008
+ministral-3-8b,1798307659,engtype=Compute 0/process_id=19656,81.30578749999984
+ministral-3-8b,1798307661,engtype=Compute 0/process_id=19656,82.00618827353382
+ministral-3-8b,1798307663,engtype=Compute 0/process_id=19656,81.13528125000045
+ministral-3-8b,1798307665,engtype=Compute 0/process_id=19656,81.87529499999968
+ministral-3-8b,1798307667,engtype=Compute 0/process_id=19656,82.13522250000054
+ministral-3-8b,1798307669,engtype=Compute 0/process_id=19656,78.64276250000017
+ministral-3-8b,1798307671,engtype=Compute 0/process_id=19656,80.64479124999977
+ministral-3-8b,1798307673,engtype=Compute 0/process_id=19656,59.99943750000014
+ministral-3-8b,1798307675,engtype=Compute 0/process_id=19656,39.32037254656802
+ministral-3-8b,1798306963,engtype=Compute 0/process_id=24452,4.127972246530811
+ministral-3-8b,1798306965,engtype=Compute 0/process_id=24452,10.061355169396206
+ministral-3-8b,1798306967,engtype=Compute 0/process_id=24452,10.05884014498191
+ministral-3-8b,1798306969,engtype=Compute 0/process_id=24452,10.060097500000031
+ministral-3-8b,1798306971,engtype=Compute 0/process_id=24452,5.931899762529721
+ministral-3-8b,1798307317,engtype=Compute 0/process_id=24452,1.6712590647661798
+ministral-3-8b,1798307319,engtype=Compute 0/process_id=24452,9.970363704536952
+ministral-3-8b,1798307321,engtype=Compute 0/process_id=24452,9.97161000000002
+ministral-3-8b,1798307323,engtype=Compute 0/process_id=24452,9.97161000000002
+ministral-3-8b,1798307325,engtype=Compute 0/process_id=24452,8.300768750000032
+ministral-3-8b,1798307039,engtype=Copy/process_id=19656,4.476587359580052
+ministral-3-8b,1798307041,engtype=Copy/process_id=19656,5.542048626453306
+ministral-3-8b,1798307043,engtype=Copy/process_id=19656,5.828247854731842
+ministral-3-8b,1798307045,engtype=Copy/process_id=19656,5.828166058999999
+ministral-3-8b,1798307047,engtype=Copy/process_id=19656,1.4993211651456426
+ministral-3-8b,1798307051,engtype=Copy/process_id=19656,0.9078100000000006
+ministral-3-8b,1798307053,engtype=Copy/process_id=19656,1.623461250000001
+ministral-3-8b,1798307055,engtype=Copy/process_id=19656,2.201072500000001
+ministral-3-8b,1798307057,engtype=Copy/process_id=19656,2.9145099999999995
+ministral-3-8b,1798307059,engtype=Copy/process_id=19656,2.8506912499999997
+ministral-3-8b,1798307061,engtype=Copy/process_id=19656,3.0007624999999996
+ministral-3-8b,1798307063,engtype=Copy/process_id=19656,3.14044
+ministral-3-8b,1798307065,engtype=Copy/process_id=19656,3.5027940992624087
+ministral-3-8b,1798307067,engtype=Copy/process_id=19656,3.5087775000000017
+ministral-3-8b,1798307069,engtype=Copy/process_id=19656,3.619634954369296
+ministral-3-8b,1798307071,engtype=Copy/process_id=19656,3.772539384846211
+ministral-3-8b,1798307073,engtype=Copy/process_id=19656,3.3331028878609823
+ministral-3-8b,1798307075,engtype=Copy/process_id=19656,3.385872718179543
+ministral-3-8b,1798307077,engtype=Copy/process_id=19656,3.254746250000001
+ministral-3-8b,1798307079,engtype=Copy/process_id=19656,2.945456817897762
+ministral-3-8b,1798307081,engtype=Copy/process_id=19656,3.2037499999999994
+ministral-3-8b,1798307083,engtype=Copy/process_id=19656,3.33988875
+ministral-3-8b,1798307085,engtype=Copy/process_id=19656,3.349666208276034
+ministral-3-8b,1798307087,engtype=Copy/process_id=19656,3.4975187500000002
+ministral-3-8b,1798307089,engtype=Copy/process_id=19656,3.468488938882639
+ministral-3-8b,1798307091,engtype=Copy/process_id=19656,3.388692500000001
+ministral-3-8b,1798307093,engtype=Copy/process_id=19656,3.4503974999999993
+ministral-3-8b,1798307095,engtype=Copy/process_id=19656,3.442985373171646
+ministral-3-8b,1798307097,engtype=Copy/process_id=19656,3.2452962499999987
+ministral-3-8b,1798307099,engtype=Copy/process_id=19656,3.0756705411823524
+ministral-3-8b,1798307101,engtype=Copy/process_id=19656,3.046230778847359
+ministral-3-8b,1798307103,engtype=Copy/process_id=19656,3.222737842230278
+ministral-3-8b,1798307105,engtype=Copy/process_id=19656,3.260453863465871
+ministral-3-8b,1798307107,engtype=Copy/process_id=19656,3.639993748437109
+ministral-3-8b,1798307109,engtype=Copy/process_id=19656,3.604641249999996
+ministral-3-8b,1798307111,engtype=Copy/process_id=19656,3.5887350000000042
+ministral-3-8b,1798307113,engtype=Copy/process_id=19656,3.2991712499999992
+ministral-3-8b,1798307115,engtype=Copy/process_id=19656,3.3448275000000027
+ministral-3-8b,1798307117,engtype=Copy/process_id=19656,3.0049506188273574
+ministral-3-8b,1798307119,engtype=Copy/process_id=19656,3.0268562499999985
+ministral-3-8b,1798307121,engtype=Copy/process_id=19656,2.958452306538315
+ministral-3-8b,1798307123,engtype=Copy/process_id=19656,3.147143749999998
+ministral-3-8b,1798307125,engtype=Copy/process_id=19656,3.497291588551427
+ministral-3-8b,1798307127,engtype=Copy/process_id=19656,3.482057500000002
+ministral-3-8b,1798307129,engtype=Copy/process_id=19656,3.6164016997875255
+ministral-3-8b,1798307131,engtype=Copy/process_id=19656,3.2472046505813243
+ministral-3-8b,1798307133,engtype=Copy/process_id=19656,3.113645455681962
+ministral-3-8b,1798307135,engtype=Copy/process_id=19656,3.1492049006125766
+ministral-3-8b,1798307137,engtype=Copy/process_id=19656,3.336444555569446
+ministral-3-8b,1798307139,engtype=Copy/process_id=19656,3.0194912500000006
+ministral-3-8b,1798307141,engtype=Copy/process_id=19656,2.290437500000003
+ministral-3-8b,1798307143,engtype=Copy/process_id=19656,1.3864837500000005
+ministral-3-8b,1798307145,engtype=Copy/process_id=19656,0.8092825000000026
+ministral-3-8b,1798307147,engtype=Copy/process_id=19656,1.0575837499999963
+ministral-3-8b,1798307149,engtype=Copy/process_id=19656,1.6233699999999962
+ministral-3-8b,1798307151,engtype=Copy/process_id=19656,1.6947975000000004
+ministral-3-8b,1798307153,engtype=Copy/process_id=19656,1.4379375000000028
+ministral-3-8b,1798307155,engtype=Copy/process_id=19656,0.6372137500000041
+ministral-3-8b,1798307157,engtype=Copy/process_id=19656,1.2151937500000043
+ministral-3-8b,1798307159,engtype=Copy/process_id=19656,2.060889999999999
+ministral-3-8b,1798307161,engtype=Copy/process_id=19656,2.826660415103775
+ministral-3-8b,1798307163,engtype=Copy/process_id=19656,3.7502900362545284
+ministral-3-8b,1798307165,engtype=Copy/process_id=19656,3.3588297074268567
+ministral-3-8b,1798307167,engtype=Copy/process_id=19656,3.000056264066011
+ministral-3-8b,1798307169,engtype=Copy/process_id=19656,3.319147499999997
+ministral-3-8b,1798307171,engtype=Copy/process_id=19656,3.247594699337414
+ministral-3-8b,1798307173,engtype=Copy/process_id=19656,3.3017162499999975
+ministral-3-8b,1798307175,engtype=Copy/process_id=19656,3.8079375000000026
+ministral-3-8b,1798307177,engtype=Copy/process_id=19656,3.799891263592048
+ministral-3-8b,1798307179,engtype=Copy/process_id=19656,3.808836250000003
+ministral-3-8b,1798307181,engtype=Copy/process_id=19656,4.060353705786779
+ministral-3-8b,1798307183,engtype=Copy/process_id=19656,3.829650043744537
+ministral-3-8b,1798307185,engtype=Copy/process_id=19656,3.671605200650083
+ministral-3-8b,1798307187,engtype=Copy/process_id=19656,3.6363112500000017
+ministral-3-8b,1798307189,engtype=Copy/process_id=19656,3.6815514439304935
+ministral-3-8b,1798307191,engtype=Copy/process_id=19656,3.9105076269067216
+ministral-3-8b,1798307193,engtype=Copy/process_id=19656,4.10236625
+ministral-3-8b,1798307195,engtype=Copy/process_id=19656,4.405031878984877
+ministral-3-8b,1798307197,engtype=Copy/process_id=19656,4.430893749999997
+ministral-3-8b,1798307199,engtype=Copy/process_id=19656,4.1724850000000036
+ministral-3-8b,1798307201,engtype=Copy/process_id=19656,3.8252687499999993
+ministral-3-8b,1798307203,engtype=Copy/process_id=19656,3.8502212223472094
+ministral-3-8b,1798307205,engtype=Copy/process_id=19656,3.3007487499999932
+ministral-3-8b,1798307207,engtype=Copy/process_id=19656,3.540471249999999
+ministral-3-8b,1798307209,engtype=Copy/process_id=19656,3.7087512499999975
+ministral-3-8b,1798307211,engtype=Copy/process_id=19656,3.603891249999991
+ministral-3-8b,1798307213,engtype=Copy/process_id=19656,3.7699362420302593
+ministral-3-8b,1798307215,engtype=Copy/process_id=19656,3.89762529683789
+ministral-3-8b,1798307217,engtype=Copy/process_id=19656,3.761132641580198
+ministral-3-8b,1798307219,engtype=Copy/process_id=19656,3.5894700000000057
+ministral-3-8b,1798307221,engtype=Copy/process_id=19656,3.727270908863608
+ministral-3-8b,1798307223,engtype=Copy/process_id=19656,3.690978994748694
+ministral-3-8b,1798307225,engtype=Copy/process_id=19656,3.6850031253906836
+ministral-3-8b,1798307227,engtype=Copy/process_id=19656,4.008505876469115
+ministral-3-8b,1798307229,engtype=Copy/process_id=19656,4.195422500000001
+ministral-3-8b,1798307231,engtype=Copy/process_id=19656,3.6023287499999945
+ministral-3-8b,1798307233,engtype=Copy/process_id=19656,3.958407499999994
+ministral-3-8b,1798307235,engtype=Copy/process_id=19656,3.6690112499999983
+ministral-3-8b,1798307237,engtype=Copy/process_id=19656,3.7076990376202983
+ministral-3-8b,1798307239,engtype=Copy/process_id=19656,3.9645174999999977
+ministral-3-8b,1798307241,engtype=Copy/process_id=19656,3.9086562499999977
+ministral-3-8b,1798307243,engtype=Copy/process_id=19656,3.583602500000005
+ministral-3-8b,1798307245,engtype=Copy/process_id=19656,3.5846980872609078
+ministral-3-8b,1798307247,engtype=Copy/process_id=19656,3.273706250000008
+ministral-3-8b,1798307249,engtype=Copy/process_id=19656,3.0673649999999997
+ministral-3-8b,1798307251,engtype=Copy/process_id=19656,3.5303050381297614
+ministral-3-8b,1798307253,engtype=Copy/process_id=19656,3.2479622452806547
+ministral-3-8b,1798307255,engtype=Copy/process_id=19656,3.80083510438804
+ministral-3-8b,1798307257,engtype=Copy/process_id=19656,3.776698337292165
+ministral-3-8b,1798307259,engtype=Copy/process_id=19656,3.4816287499999987
+ministral-3-8b,1798307261,engtype=Copy/process_id=19656,3.756210776347044
+ministral-3-8b,1798307263,engtype=Copy/process_id=19656,3.61979375
+ministral-3-8b,1798307265,engtype=Copy/process_id=19656,3.5818187499999987
+ministral-3-8b,1798307267,engtype=Copy/process_id=19656,3.709328750000007
+ministral-3-8b,1798307269,engtype=Copy/process_id=19656,3.405071866016747
+ministral-3-8b,1798307271,engtype=Copy/process_id=19656,3.3993850000000103
+ministral-3-8b,1798307273,engtype=Copy/process_id=19656,3.426723340417554
+ministral-3-8b,1798307275,engtype=Copy/process_id=19656,3.678368749999994
+ministral-3-8b,1798307277,engtype=Copy/process_id=19656,4.017999749968746
+ministral-3-8b,1798307279,engtype=Copy/process_id=19656,3.9593412500000036
+ministral-3-8b,1798307281,engtype=Copy/process_id=19656,3.8734866858357413
+ministral-3-8b,1798307283,engtype=Copy/process_id=19656,3.6504813703425842
+ministral-3-8b,1798307285,engtype=Copy/process_id=19656,3.2991861482685394
+ministral-3-8b,1798307287,engtype=Copy/process_id=19656,3.5710265066266498
+ministral-3-8b,1798307289,engtype=Copy/process_id=19656,3.903901249999997
+ministral-3-8b,1798307291,engtype=Copy/process_id=19656,3.8354937500000075
+ministral-3-8b,1798307293,engtype=Copy/process_id=19656,3.962608423947003
+ministral-3-8b,1798307295,engtype=Copy/process_id=19656,4.025659999999998
+ministral-3-8b,1798307297,engtype=Copy/process_id=19656,3.5288713910761085
+ministral-3-8b,1798307299,engtype=Copy/process_id=19656,3.8819462500000013
+ministral-3-8b,1798307301,engtype=Copy/process_id=19656,3.4615700000000027
+ministral-3-8b,1798307303,engtype=Copy/process_id=19656,3.4000912385951723
+ministral-3-8b,1798307305,engtype=Copy/process_id=19656,3.7071233904237983
+ministral-3-8b,1798307307,engtype=Copy/process_id=19656,3.311249999999988
+ministral-3-8b,1798307309,engtype=Copy/process_id=19656,2.943917500000004
+ministral-3-8b,1798307311,engtype=Copy/process_id=19656,1.8306276569142375
+ministral-3-8b,1798307313,engtype=Copy/process_id=19656,0.925095636954628
+ministral-3-8b,1798307381,engtype=Copy/process_id=19656,0.8823712499999914
+ministral-3-8b,1798307383,engtype=Copy/process_id=19656,0.8823712499999914
+ministral-3-8b,1798307385,engtype=Copy/process_id=19656,0.8823712499999914
+ministral-3-8b,1798307387,engtype=Copy/process_id=19656,0.6539874999999862
+ministral-3-8b,1798307389,engtype=Copy/process_id=19656,0.7543537500000141
+ministral-3-8b,1798307391,engtype=Copy/process_id=19656,1.3263087499999937
+ministral-3-8b,1798307393,engtype=Copy/process_id=19656,2.2819637500000045
+ministral-3-8b,1798307395,engtype=Copy/process_id=19656,3.0501274999999994
+ministral-3-8b,1798307397,engtype=Copy/process_id=19656,3.198509999999999
+ministral-3-8b,1798307399,engtype=Copy/process_id=19656,3.5014814351794183
+ministral-3-8b,1798307401,engtype=Copy/process_id=19656,3.435489436179523
+ministral-3-8b,1798307403,engtype=Copy/process_id=19656,3.5570492623155876
+ministral-3-8b,1798307405,engtype=Copy/process_id=19656,3.394453613403339
+ministral-3-8b,1798307407,engtype=Copy/process_id=19656,3.3901812726590728
+ministral-3-8b,1798307409,engtype=Copy/process_id=19656,3.3592787499999943
+ministral-3-8b,1798307411,engtype=Copy/process_id=19656,2.9990275000000066
+ministral-3-8b,1798307413,engtype=Copy/process_id=19656,3.267922500000009
+ministral-3-8b,1798307415,engtype=Copy/process_id=19656,2.9589526309211287
+ministral-3-8b,1798307417,engtype=Copy/process_id=19656,2.9942405300662576
+ministral-3-8b,1798307419,engtype=Copy/process_id=19656,3.352633749999989
+ministral-3-8b,1798307421,engtype=Copy/process_id=19656,2.943397499999989
+ministral-3-8b,1798307423,engtype=Copy/process_id=19656,3.3573900000000156
+ministral-3-8b,1798307425,engtype=Copy/process_id=19656,2.9554430696163076
+ministral-3-8b,1798307427,engtype=Copy/process_id=19656,2.7734170728658936
+ministral-3-8b,1798307429,engtype=Copy/process_id=19656,3.169352500000011
+ministral-3-8b,1798307431,engtype=Copy/process_id=19656,2.8336779597449513
+ministral-3-8b,1798307433,engtype=Copy/process_id=19656,3.053693423355837
+ministral-3-8b,1798307435,engtype=Copy/process_id=19656,3.2348674668667186
+ministral-3-8b,1798307437,engtype=Copy/process_id=19656,2.8084960620077464
+ministral-3-8b,1798307439,engtype=Copy/process_id=19656,2.911102637829737
+ministral-3-8b,1798307441,engtype=Copy/process_id=19656,2.910059992500928
+ministral-3-8b,1798307443,engtype=Copy/process_id=19656,2.730873640794899
+ministral-3-8b,1798307445,engtype=Copy/process_id=19656,3.0512324999999896
+ministral-3-8b,1798307447,engtype=Copy/process_id=19656,2.8044812499999905
+ministral-3-8b,1798307449,engtype=Copy/process_id=19656,3.1287898487311083
+ministral-3-8b,1798307451,engtype=Copy/process_id=19656,3.0829612500000048
+ministral-3-8b,1798307453,engtype=Copy/process_id=19656,3.1161754780652573
+ministral-3-8b,1798307455,engtype=Copy/process_id=19656,3.342197225346847
+ministral-3-8b,1798307457,engtype=Copy/process_id=19656,3.19234625
+ministral-3-8b,1798307459,engtype=Copy/process_id=19656,3.439053631703955
+ministral-3-8b,1798307461,engtype=Copy/process_id=19656,3.2768071008876056
+ministral-3-8b,1798307463,engtype=Copy/process_id=19656,3.459898724681155
+ministral-3-8b,1798307465,engtype=Copy/process_id=19656,3.2924103012876516
+ministral-3-8b,1798307467,engtype=Copy/process_id=19656,3.0881574999999994
+ministral-3-8b,1798307469,engtype=Copy/process_id=19656,3.0869471183897956
+ministral-3-8b,1798307471,engtype=Copy/process_id=19656,3.0322249999999995
+ministral-3-8b,1798307473,engtype=Copy/process_id=19656,3.263825771778529
+ministral-3-8b,1798307475,engtype=Copy/process_id=19656,3.118289786223284
+ministral-3-8b,1798307477,engtype=Copy/process_id=19656,3.3912937500000018
+ministral-3-8b,1798307479,engtype=Copy/process_id=19656,3.1047924999999976
+ministral-3-8b,1798307481,engtype=Copy/process_id=19656,3.1700100012501555
+ministral-3-8b,1798307483,engtype=Copy/process_id=19656,3.35156875
+ministral-3-8b,1798307485,engtype=Copy/process_id=19656,3.2291674999999964
+ministral-3-8b,1798307487,engtype=Copy/process_id=19656,2.857185351831031
+ministral-3-8b,1798307489,engtype=Copy/process_id=19656,1.8426487499999977
+ministral-3-8b,1798307491,engtype=Copy/process_id=19656,1.0799386656652867
+ministral-3-8b,1798307493,engtype=Copy/process_id=19656,0.922105394918017
+ministral-3-8b,1798307495,engtype=Copy/process_id=19656,1.592083124687021
+ministral-3-8b,1798307497,engtype=Copy/process_id=19656,1.6391137814494998
+ministral-3-8b,1798307499,engtype=Copy/process_id=19656,1.6368600000000066
+ministral-3-8b,1798307501,engtype=Copy/process_id=19656,0.9080937500000053
+ministral-3-8b,1798307503,engtype=Copy/process_id=19656,1.193891250000001
+ministral-3-8b,1798307505,engtype=Copy/process_id=19656,2.0665137499999986
+ministral-3-8b,1798307507,engtype=Copy/process_id=19656,2.853989999999995
+ministral-3-8b,1798307509,engtype=Copy/process_id=19656,3.9569112499999948
+ministral-3-8b,1798307511,engtype=Copy/process_id=19656,3.686598750000014
+ministral-3-8b,1798307513,engtype=Copy/process_id=19656,3.594718749999992
+ministral-3-8b,1798307515,engtype=Copy/process_id=19656,4.044438750000001
+ministral-3-8b,1798307517,engtype=Copy/process_id=19656,3.7739100000000025
+ministral-3-8b,1798307519,engtype=Copy/process_id=19656,3.50678499999999
+ministral-3-8b,1798307521,engtype=Copy/process_id=19656,3.7888400549381944
+ministral-3-8b,1798307523,engtype=Copy/process_id=19656,3.3214572927072825
+ministral-3-8b,1798307525,engtype=Copy/process_id=19656,3.381658341658336
+ministral-3-8b,1798307527,engtype=Copy/process_id=19656,3.813003246753257
+ministral-3-8b,1798307529,engtype=Copy/process_id=19656,3.458834854356796
+ministral-3-8b,1798307531,engtype=Copy/process_id=19656,3.553897012873395
+ministral-3-8b,1798307533,engtype=Copy/process_id=19656,3.5353043369578745
+ministral-3-8b,1798307535,engtype=Copy/process_id=19656,3.360076249999988
+ministral-3-8b,1798307537,engtype=Copy/process_id=19656,3.3919210098737738
+ministral-3-8b,1798307539,engtype=Copy/process_id=19656,3.429903737967238
+ministral-3-8b,1798307541,engtype=Copy/process_id=19656,3.325793224153034
+ministral-3-8b,1798307543,engtype=Copy/process_id=19656,3.0395863017122897
+ministral-3-8b,1798307545,engtype=Copy/process_id=19656,3.3913062499999924
+ministral-3-8b,1798307547,engtype=Copy/process_id=19656,3.065188101487335
+ministral-3-8b,1798307549,engtype=Copy/process_id=19656,3.2147924999999855
+ministral-3-8b,1798307551,engtype=Copy/process_id=19656,3.4358544818102286
+ministral-3-8b,1798307553,engtype=Copy/process_id=19656,3.2209838729841214
+ministral-3-8b,1798307555,engtype=Copy/process_id=19656,3.46869092273067
+ministral-3-8b,1798307557,engtype=Copy/process_id=19656,3.131452499999998
+ministral-3-8b,1798307559,engtype=Copy/process_id=19656,3.254800000000002
+ministral-3-8b,1798307561,engtype=Copy/process_id=19656,3.1467662500000104
+ministral-3-8b,1798307563,engtype=Copy/process_id=19656,3.3921887500000025
+ministral-3-8b,1798307565,engtype=Copy/process_id=19656,3.7222287500000117
+ministral-3-8b,1798307567,engtype=Copy/process_id=19656,3.571205150643822
+ministral-3-8b,1798307569,engtype=Copy/process_id=19656,3.861482500000002
+ministral-3-8b,1798307571,engtype=Copy/process_id=19656,3.6417460317460413
+ministral-3-8b,1798307573,engtype=Copy/process_id=19656,3.4868724999999934
+ministral-3-8b,1798307575,engtype=Copy/process_id=19656,3.6282252218472824
+ministral-3-8b,1798307577,engtype=Copy/process_id=19656,3.614279999999992
+ministral-3-8b,1798307579,engtype=Copy/process_id=19656,3.612885360670083
+ministral-3-8b,1798307581,engtype=Copy/process_id=19656,3.7588711088886098
+ministral-3-8b,1798307583,engtype=Copy/process_id=19656,3.6307076769192244
+ministral-3-8b,1798307585,engtype=Copy/process_id=19656,3.7178994748687146
+ministral-3-8b,1798307587,engtype=Copy/process_id=19656,3.393175396924597
+ministral-3-8b,1798307589,engtype=Copy/process_id=19656,3.4279422427803588
+ministral-3-8b,1798307591,engtype=Copy/process_id=19656,3.4208138517314737
+ministral-3-8b,1798307593,engtype=Copy/process_id=19656,3.4747525
+ministral-3-8b,1798307595,engtype=Copy/process_id=19656,3.83391500000001
+ministral-3-8b,1798307597,engtype=Copy/process_id=19656,3.691224999999987
+ministral-3-8b,1798307599,engtype=Copy/process_id=19656,3.840781152355928
+ministral-3-8b,1798307601,engtype=Copy/process_id=19656,3.3811049999999954
+ministral-3-8b,1798307603,engtype=Copy/process_id=19656,3.4118637499999993
+ministral-3-8b,1798307605,engtype=Copy/process_id=19656,3.7172425000000064
+ministral-3-8b,1798307607,engtype=Copy/process_id=19656,3.5385425000000303
+ministral-3-8b,1798307609,engtype=Copy/process_id=19656,3.6397075
+ministral-3-8b,1798307611,engtype=Copy/process_id=19656,3.836966250000007
+ministral-3-8b,1798307613,engtype=Copy/process_id=19656,3.558502500000005
+ministral-3-8b,1798307615,engtype=Copy/process_id=19656,3.71213151643956
+ministral-3-8b,1798307617,engtype=Copy/process_id=19656,3.624003000375056
+ministral-3-8b,1798307619,engtype=Copy/process_id=19656,3.602924115514441
+ministral-3-8b,1798307621,engtype=Copy/process_id=19656,3.6668971121390297
+ministral-3-8b,1798307623,engtype=Copy/process_id=19656,3.6826359205099206
+ministral-3-8b,1798307625,engtype=Copy/process_id=19656,3.998910000000011
+ministral-3-8b,1798307627,engtype=Copy/process_id=19656,3.7818075000000118
+ministral-3-8b,1798307629,engtype=Copy/process_id=19656,4.002467191601049
+ministral-3-8b,1798307631,engtype=Copy/process_id=19656,3.867965995749488
+ministral-3-8b,1798307633,engtype=Copy/process_id=19656,3.646812499999985
+ministral-3-8b,1798307635,engtype=Copy/process_id=19656,3.531526059242572
+ministral-3-8b,1798307637,engtype=Copy/process_id=19656,3.515271249999996
+ministral-3-8b,1798307639,engtype=Copy/process_id=19656,3.606024246969127
+ministral-3-8b,1798307641,engtype=Copy/process_id=19656,3.496694173543402
+ministral-3-8b,1798307643,engtype=Copy/process_id=19656,3.9442023005751254
+ministral-3-8b,1798307645,engtype=Copy/process_id=19656,3.6737684421104997
+ministral-3-8b,1798307647,engtype=Copy/process_id=19656,3.586289072268029
+ministral-3-8b,1798307649,engtype=Copy/process_id=19656,3.7012737500000004
+ministral-3-8b,1798307651,engtype=Copy/process_id=19656,3.2516850000000375
+ministral-3-8b,1798307653,engtype=Copy/process_id=19656,3.41215625000002
+ministral-3-8b,1798307655,engtype=Copy/process_id=19656,3.4585810726340913
+ministral-3-8b,1798307657,engtype=Copy/process_id=19656,3.7138162499999794
+ministral-3-8b,1798307659,engtype=Copy/process_id=19656,3.864738749999974
+ministral-3-8b,1798307661,engtype=Copy/process_id=19656,3.7149943742968032
+ministral-3-8b,1798307663,engtype=Copy/process_id=19656,4.006636250000017
+ministral-3-8b,1798307665,engtype=Copy/process_id=19656,3.767683749999984
+ministral-3-8b,1798307667,engtype=Copy/process_id=19656,3.6724575000000037
+ministral-3-8b,1798307669,engtype=Copy/process_id=19656,3.976328750000002
+ministral-3-8b,1798307671,engtype=Copy/process_id=19656,3.3481950000000094
+ministral-3-8b,1798307673,engtype=Copy/process_id=19656,2.443815000000038
+ministral-3-8b,1798307675,engtype=Copy/process_id=19656,1.632834104263057
+ministral-3-8b,1798306965,engtype=Copy/process_id=24452,1.1538829853731714
+ministral-3-8b,1798306967,engtype=Copy/process_id=24452,1.1535945506811645
+ministral-3-8b,1798306969,engtype=Copy/process_id=24452,1.1537387499999996
+ministral-3-8b,1798306971,engtype=Copy/process_id=24452,0.6743294588176447
+ministral-3-8b,1798307319,engtype=Copy/process_id=24452,1.1196937882764644
+ministral-3-8b,1798307321,engtype=Copy/process_id=24452,1.1198337499999989
+ministral-3-8b,1798307323,engtype=Copy/process_id=24452,1.1198337499999989
+ministral-3-8b,1798307325,engtype=Copy/process_id=24452,0.9258387499999965
