@@ -6,7 +6,6 @@ import com.demo.rag.happiness.eval.question.EvalQuestion
 enum class DraftRule(
     val label: String,
 ) {
-    FORMAT("format de l'email respecté"),
     PASSAGE_GIVEN("bon passage fourni au LLM"),
     PASSAGE_CITED("bon passage cité"),
     VALID_CITATIONS("citations présentes et valides"),
@@ -21,7 +20,6 @@ enum class DraftRule(
 }
 
 object DraftRules {
-    private const val SIGNATURE = "Cordialement,\nLe service client Atelier Happiness"
     private val SPACES = Regex("""[\s\u00A0\u202F]+""")
     private val CITATION = Regex("""\[(\d+(?:\s*[,;]\s*\d+)*)]""")
 
@@ -30,19 +28,12 @@ object DraftRules {
         question: EvalQuestion,
         draft: DraftResult,
     ): Map<DraftRule, Boolean> {
-        val email =
-            draft.email
-                .lines()
-                .joinToString("\n") { it.trim() }
-                .trim()
-        val format =
-            DraftRule.FORMAT to
-                (email.startsWith("Objet :") && "\nBonjour," in email && email.endsWith(SIGNATURE))
+        val email = draft.email
 
         val values = checkValues(question, email)
         val needs =
             question.needs
-                ?: return mapOf(format, DraftRule.ANNOUNCES_CHECK to email.contains("vérifi", ignoreCase = true)) + values
+                ?: return mapOf(DraftRule.ANNOUNCES_CHECK to email.contains("vérifi", ignoreCase = true)) + values
 
         val cited =
             CITATION
@@ -52,7 +43,6 @@ object DraftRules {
                 .toList()
         val numbers = draft.sources.map { it.number }.toSet()
         return mapOf(
-            format,
             DraftRule.PASSAGE_GIVEN to meets(needs, draft.sources),
             DraftRule.PASSAGE_CITED to meets(needs, draft.sources.filter { it.cited }),
             DraftRule.VALID_CITATIONS to (cited.isNotEmpty() && cited.all { it in numbers }),

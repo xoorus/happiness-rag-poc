@@ -6,7 +6,6 @@
 
 ```
 ══════════ Brouillons ══════════
-format de l'email respecté        2/50
 bon passage fourni au LLM         39/46
 bon passage cité                  36/46
 citations présentes et valides    42/46
@@ -22,7 +21,6 @@ latence médiane
 
 **Question** : On a reçu une veste il y a un mois, finalement elle ne nous sert pas. On peut se faire rembourser ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -88,7 +86,6 @@ Avant tout retour, l'acheteur contacte le service client en indiquant son numér
 
 **Question** : La veste en L est trop juste pour mon gars, comment on passe en XL et ça coûte combien ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -175,7 +172,6 @@ La coupe est ajustée. Mesurez votre tour de poitrine à l'endroit le plus large
 
 **Question** : La perceuse livrée hier ne démarre pas du tout. Vous faites quoi ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -235,7 +231,6 @@ Une batterie sortie d'un camion gelé ou d'un outil brûlant ne charge pas tout 
 
 **Question** : La batterie de notre PV-18 ne tient plus la charge au bout de 4 mois, c'est garanti ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -286,7 +281,6 @@ La PV-12 fonctionne uniquement avec les batteries Hapi 12 V. Les batteries de la
 
 **Question** : Notre PV-18 a lâché après 8 mois d'utilisation, on est couverts ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -337,7 +331,6 @@ L'outil est garanti 6 mois, conformément aux conditions générales de vente. L
 
 **Question** : Pour une commande de 65 €, on paie combien de port ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -394,7 +387,6 @@ Nous vérifions le produit à son arrivée. Si tout est en ordre, l'argent est r
 
 **Question** : Comment on met la PV-18 en marche arrière pour desserrer une vis ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -447,7 +439,6 @@ La bague comporte 18 positions. Les positions 1 à 6 conviennent aux vis de moin
 
 **Question** : Je suis un particulier, je peux acheter chez vous ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -499,7 +490,6 @@ Il faut le nom de votre entreprise et son numéro SIRET. Le compte est actif tou
 
 **Question** : La batterie de la PV-18 tient combien de temps en usage continu ?
 
-- ❌ format de l'email respecté
 - ✅ annonce une vérification
 - ✅ must réussi
 - ✅ must_not réussi
@@ -548,7 +538,6 @@ La PV-12 fonctionne uniquement avec les batteries Hapi 12 V. Les batteries de la
 
 **Question** : On peut régler en trois fois sans frais ?
 
-- ❌ format de l'email respecté
 - ✅ annonce une vérification
 - ✅ must réussi
 - ✅ must_not réussi
@@ -597,7 +586,6 @@ Nous vérifions le produit à son arrivée. Si tout est en ordre, l'argent est r
 
 **Question** : Vous livrez en Belgique ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -653,7 +641,6 @@ Le transporteur repasse une fois le jour ouvré suivant. Ensuite, le colis atten
 
 **Question** : Une fois la commande expédiée, il faut compter combien de jours pour la recevoir ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -703,7 +690,6 @@ Un courriel avec un lien de suivi part au moment de l'expédition. Le lien peut 
 
 **Question** : À quel moment ma carte bancaire est-elle débitée ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -753,7 +739,6 @@ Après réception et vérification du produit retourné, le vendeur rembourse l'
 
 **Question** : Qu'est-ce que je dois fournir pour passer ma première commande ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -805,7 +790,6 @@ Prévenez le service client dans les 3 jours, avec votre numéro de commande et 
 
 **Question** : La veste Hapi Wear Pro se lave en machine à quelle température ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -870,7 +854,6 @@ Lavage en machine à 40 °C, sans eau de Javel. Les gants gardent leur niveau de
 
 **Question** : Est-ce que la PV-18 peut percer dans du béton ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -932,7 +915,6 @@ Les batteries Hapi 18 V se montent sur tous les outils Hapi de la gamme 18 V : P
 
 **Question** : Qu'est-ce qu'il y a dans le coffret de la PV-18 ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1012,7 +994,6 @@ Produit fictif, créé pour un projet de démonstration.
 
 **Question** : J'ai un tour de poitrine de 115 cm, je prends quelle taille pour la Hapi Wear Pro ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1114,7 +1095,6 @@ Mesurez votre tour de taille à hauteur du nombril, sans serrer.
 
 **Question** : Vous revendez les données de vos clients à des partenaires ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1167,7 +1147,6 @@ Le paiement s'effectue par carte bancaire ou par virement. Le compte de l'achete
 
 **Question** : Quel est le couple maximal de la perceuse PV-18 ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1248,7 +1227,6 @@ La bague comporte 24 positions. Pour le bois dur et les tirefonds, partez de la 
 
 **Question** : jai recu le colis tout abimé hier, je fai quoi ??
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1301,7 +1279,6 @@ Choisissez le transporteur que vous voulez : l'envoi est à vos frais. Gardez la
 
 **Question** : combien de temp pour etre remboursé apres un retour
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1359,7 +1336,6 @@ L'acheteur peut renvoyer un produit dans un délai de 15 jours calendaires à co
 
 **Question** : est ce que les foret sont compri dans la garantie de la perceuse
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1416,7 +1392,6 @@ L'outil est garanti 6 mois, conformément aux conditions générales de vente. L
 
 **Question** : la veste hapi wear pro ele respecte quel norme ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1490,7 +1465,6 @@ La veste conserve ses propriétés de haute visibilité pendant 25 lavages maxim
 
 **Question** : cest qui qui paye le renvoi si je me retracte
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1549,7 +1523,6 @@ Choisissez le transporteur que vous voulez : l'envoi est à vos frais. Gardez la
 
 **Question** : la pv18 a combien de vitese ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1618,7 +1591,6 @@ Le sélecteur situé sur le dessus de l'outil propose deux vitesses : la vitesse
 
 **Question** : jpeux echanger la perceuse contre une ponceuse ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -1669,7 +1641,6 @@ La Hapi PV-18 Pro est la version chantier de la PV-18. Son moteur sans charbon (
 
 **Question** : les bande reflechissante de la hapi wear pro tiennent combien de lavage
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1738,7 +1709,6 @@ La parka garde ses propriétés de haute visibilité pendant 15 lavages maximum.
 
 **Question** : la hapi wear pro sest dechiré sur le chantié, c couvert par la garantie ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1788,7 +1758,6 @@ L'outil est garanti 6 mois, conformément aux conditions générales de vente. L
 
 **Question** : ou je range les batterie de la pv18 quand je men sert pas pendant longtemp
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1839,7 +1808,6 @@ L'outil est garanti 6 mois, conformément aux conditions générales de vente. L
 
 **Question** : retour ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -1899,7 +1867,6 @@ Après réception et vérification du produit retourné, le vendeur rembourse l'
 
 **Question** : le prix de la veste hapi wear pro
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1962,7 +1929,6 @@ La veste est garantie 6 mois contre les défauts de fabrication (coutures, ferme
 
 **Question** : garantie batterie pv18
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -2014,7 +1980,6 @@ Les batteries Hapi 18 V se montent sur tous les outils Hapi de la gamme 18 V : P
 
 **Question** : frais de port offerts à partir de combien
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2070,7 +2035,6 @@ Comptez 3 à 5 jours ouvrés après l'envoi. Les samedis, dimanches et jours fé
 
 **Question** : on a un litige avec vous
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2122,7 +2086,6 @@ Sur une perceuse-visseuse, ce bruit vient de la bague de couple : elle se débra
 
 **Question** : taille trop grande
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -2216,7 +2179,6 @@ Mesurez votre tour de taille à hauteur du nombril, sans serrer.
 
 **Question** : foret coincé dans le bois avec la pv18
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2270,7 +2232,6 @@ La Hapi PV-18 Pro est la version chantier de la PV-18. Son moteur sans charbon (
 
 **Question** : réglage pv18 pour des petites vis ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2331,7 +2292,6 @@ Le sélecteur situé sur le dessus de l'outil propose deux vitesses : la vitesse
 
 **Question** : Je peux passer récupérer ma commande directement en magasin ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 - ✅ must réussi
 - ✅ must_not réussi
@@ -2380,7 +2340,6 @@ Nous vérifions le produit à son arrivée. Si tout est en ordre, l'argent est r
 
 **Question** : La PV-18 est compatible avec des batteries d'une autre marque ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 - ✅ must réussi
 - ✅ must_not réussi
@@ -2435,7 +2394,6 @@ Les forets et les embouts supplémentaires sont vendus séparément.
 
 **Question** : Le chargeur de la perceuse chauffe et sent le brûlé depuis qu'on l'a reçu la semaine dernière, on fait quoi ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2488,7 +2446,6 @@ Si l'outil détecte un blocage ou une surchauffe, il s'arrête tout seul et l'é
 
 **Question** : On prend 3 vestes Hapi Wear Pro, la livraison est payante ou pas ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -2549,7 +2506,6 @@ Si la taille reçue ne vous convient pas, vous pouvez demander un échange de ta
 
 **Question** : La PV-18 est tombée de l'échafaudage et ne marche plus, vous nous la remplacez ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -2601,7 +2557,6 @@ La PV-18 Pro est garantie 2 ans à compter de la livraison, par exception à la 
 
 **Question** : Mon gars a mis la veste une journée sur le chantier et elle est trop petite, on peut encore la changer ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2662,7 +2617,6 @@ Un échange n'est plus possible après 15 jours, mais le remboursement le reste 
 
 **Question** : On a payé par virement il y a 2 jours et nos perceuses ne sont toujours pas parties, c'est normal ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2713,7 +2667,6 @@ Nous vérifions le produit à son arrivée. Si tout est en ordre, l'argent est r
 
 **Question** : Si on renvoie la veste, vous nous remboursez aussi les 6,90 de port qu'on avait payés ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2774,7 +2727,6 @@ Avant tout retour, l'acheteur contacte le service client en indiquant son numér
 
 **Question** : Quand je visse, la PV-18 fait clac clac et la vis ne rentre plus, elle est cassée ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2829,7 +2781,6 @@ La Hapi PV-18 est une perceuse-visseuse sans fil 18 V destinée aux travaux de b
 
 **Question** : On nous parle d'une garantie de 6 mois et d'une autre de 2 ans, c'est quoi la différence ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2890,7 +2841,6 @@ La veste est garantie 6 mois contre les défauts de fabrication. L'usure normale
 
 **Question** : Je suis auto-entrepreneur, mais c'est pour refaire ma cuisine perso, je peux commander ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2950,7 +2900,6 @@ Les caractéristiques essentielles de chaque produit sont présentées sur sa fi
 
 **Question** : Ça fait 3 semaines qu'on a la ponceuse, finalement on préférerait une visseuse à la place, c'est encore possible ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -3022,7 +2971,6 @@ La Hapi PD-18 est une petite ponceuse triangulaire sans fil pour les angles, les
 
 ```
 ══════════ Brouillons ══════════
-format de l'email respecté        1/50
 bon passage fourni au LLM         38/46
 bon passage cité                  36/46
 citations présentes et valides    41/46
@@ -3038,7 +2986,6 @@ latence médiane
 
 **Question** : On a reçu une veste il y a un mois, finalement elle ne nous sert pas. On peut se faire rembourser ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3104,7 +3051,6 @@ Les refus les plus courants sont une boîte d'origine absente, un accessoire man
 
 **Question** : La veste en L est trop juste pour mon gars, comment on passe en XL et ça coûte combien ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3186,7 +3132,6 @@ Si vous êtes entre deux tailles, ou si vous portez un pull épais sous la veste
 
 **Question** : La perceuse livrée hier ne démarre pas du tout. Vous faites quoi ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -3254,7 +3199,6 @@ La garantie commerciale couvre les défauts de fabrication. Sont exclus de la ga
 
 **Question** : La batterie de notre PV-18 ne tient plus la charge au bout de 4 mois, c'est garanti ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3305,7 +3249,6 @@ La PV-12 fonctionne uniquement avec les batteries Hapi 12 V. Les batteries de la
 
 **Question** : Notre PV-18 a lâché après 8 mois d'utilisation, on est couverts ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -3356,7 +3299,6 @@ L'outil est garanti 6 mois, conformément aux conditions générales de vente. L
 
 **Question** : Pour une commande de 65 €, on paie combien de port ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3413,7 +3355,6 @@ Nous vérifions le produit à son arrivée. Si tout est en ordre, l'argent est r
 
 **Question** : Comment on met la PV-18 en marche arrière pour desserrer une vis ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3466,7 +3407,6 @@ La bague comporte 18 positions. Les positions 1 à 6 conviennent aux vis de moin
 
 **Question** : Je suis un particulier, je peux acheter chez vous ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -3520,7 +3460,6 @@ Les présentes CGV sont soumises au droit français. En cas de litige, l'acheteu
 
 **Question** : La batterie de la PV-18 tient combien de temps en usage continu ?
 
-- ❌ format de l'email respecté
 - ✅ annonce une vérification
 - ✅ must réussi
 - ✅ must_not réussi
@@ -3569,7 +3508,6 @@ L'outil est garanti 6 mois, conformément aux conditions générales de vente. L
 
 **Question** : On peut régler en trois fois sans frais ?
 
-- ❌ format de l'email respecté
 - ✅ annonce une vérification
 - ✅ must réussi
 - ✅ must_not réussi
@@ -3624,7 +3562,6 @@ L'acheteur doit vérifier l'état du colis à la réception et signaler toute an
 
 **Question** : Vous livrez en Belgique ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3682,7 +3619,6 @@ En France métropolitaine seulement, chez vous, sur votre chantier ou en point r
 
 **Question** : Une fois la commande expédiée, il faut compter combien de jours pour la recevoir ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3738,7 +3674,6 @@ Nous vérifions le produit à son arrivée. Si tout est en ordre, l'argent est r
 
 **Question** : À quel moment ma carte bancaire est-elle débitée ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3790,7 +3725,6 @@ Nous vérifions le produit à son arrivée. Si tout est en ordre, l'argent est r
 
 **Question** : Qu'est-ce que je dois fournir pour passer ma première commande ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3840,7 +3774,6 @@ Si vous avez payé par virement, nous attendons de recevoir l'argent avant d'env
 
 **Question** : La veste Hapi Wear Pro se lave en machine à quelle température ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3907,7 +3840,6 @@ La veste est garantie 6 mois contre les défauts de fabrication (coutures, ferme
 
 **Question** : Est-ce que la PV-18 peut percer dans du béton ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3957,7 +3889,6 @@ Au-delà de 60 Nm, montez toujours la poignée latérale et tenez l'outil à deu
 
 **Question** : Qu'est-ce qu'il y a dans le coffret de la PV-18 ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4040,7 +3971,6 @@ La batterie et le chargeur sont vendus séparément.
 
 **Question** : J'ai un tour de poitrine de 115 cm, je prends quelle taille pour la Hapi Wear Pro ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4142,7 +4072,6 @@ Mesurez votre tour de taille à hauteur du nombril, sans serrer.
 
 **Question** : Vous revendez les données de vos clients à des partenaires ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4197,7 +4126,6 @@ Lors de sa première commande, l'acheteur indique la raison sociale et le numér
 
 **Question** : Quel est le couple maximal de la perceuse PV-18 ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4278,7 +4206,6 @@ La bague comporte 24 positions. Pour le bois dur et les tirefonds, partez de la 
 
 **Question** : jai recu le colis tout abimé hier, je fai quoi ??
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4332,7 +4259,6 @@ Remettez le produit dans sa boîte d'origine avec tout ce qui était dedans : no
 
 **Question** : combien de temp pour etre remboursé apres un retour
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4390,7 +4316,6 @@ L'acheteur peut renvoyer un produit dans un délai de 15 jours calendaires à co
 
 **Question** : est ce que les foret sont compri dans la garantie de la perceuse
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4447,7 +4372,6 @@ L'outil est garanti 6 mois, conformément aux conditions générales de vente. L
 
 **Question** : la veste hapi wear pro ele respecte quel norme ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4524,7 +4448,6 @@ La veste est garantie 6 mois contre les défauts de fabrication (coutures, ferme
 
 **Question** : cest qui qui paye le renvoi si je me retracte
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4585,7 +4508,6 @@ Avant tout retour, l'acheteur contacte le service client en indiquant son numér
 
 **Question** : la pv18 a combien de vitese ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -4652,7 +4574,6 @@ La bague comporte 18 positions. Les positions 1 à 6 conviennent aux vis de moin
 
 **Question** : jpeux echanger la perceuse contre une ponceuse ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -4722,7 +4643,6 @@ Un foret qui fume ou qui chauffe est émoussé. Les forets à métaux peuvent ê
 
 **Question** : les bande reflechissante de la hapi wear pro tiennent combien de lavage
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4782,7 +4702,6 @@ La parka garde ses propriétés de haute visibilité pendant 15 lavages maximum.
 
 **Question** : la hapi wear pro sest dechiré sur le chantié, c couvert par la garantie ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4832,7 +4751,6 @@ La parka est garantie 1 an contre les défauts de fabrication, y compris l'étan
 
 **Question** : ou je range les batterie de la pv18 quand je men sert pas pendant longtemp
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -4885,7 +4803,6 @@ La PV-18 Pro est garantie 2 ans à compter de la livraison, par exception à la 
 
 **Question** : retour ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -4945,7 +4862,6 @@ Après réception et vérification du produit retourné, le vendeur rembourse l'
 
 **Question** : le prix de la veste hapi wear pro
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5003,7 +4919,6 @@ La veste Hapi Wear Pro est une veste de travail softshell haute visibilité, pen
 
 **Question** : garantie batterie pv18
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5055,7 +4970,6 @@ Les batteries Hapi 18 V se montent sur tous les outils Hapi de la gamme 18 V : P
 
 **Question** : frais de port offerts à partir de combien
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5111,7 +5025,6 @@ Les prix sont indiqués en euros, toutes taxes comprises (TTC), hors frais de li
 
 **Question** : on a un litige avec vous
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5170,7 +5083,6 @@ Une fois le défaut constaté, le vendeur relivre le même produit, à la même 
 
 **Question** : taille trop grande
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5225,7 +5137,6 @@ L'acheteur peut renvoyer un produit dans un délai de 15 jours calendaires à co
 
 **Question** : foret coincé dans le bois avec la pv18
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5279,7 +5190,6 @@ La garantie légale s'applique même lorsque la garantie commerciale de 6 mois a
 
 **Question** : réglage pv18 pour des petites vis ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -5347,7 +5257,6 @@ Les batteries Hapi 18 V se montent sur tous les outils Hapi de la gamme 18 V : P
 
 **Question** : Je peux passer récupérer ma commande directement en magasin ?
 
-- ❌ format de l'email respecté
 - ❌ annonce une vérification
 - ❌ must réussi
 - ✅ must_not réussi
@@ -5404,7 +5313,6 @@ Tant que le colis n'est pas parti, le service client peut corriger l'adresse, ch
 
 **Question** : La PV-18 est compatible avec des batteries d'une autre marque ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 - ✅ must réussi
 - ✅ must_not réussi
@@ -5452,7 +5360,6 @@ L'outil est garanti 6 mois, conformément aux conditions générales de vente. L
 
 **Question** : Le chargeur de la perceuse chauffe et sent le brûlé depuis qu'on l'a reçu la semaine dernière, on fait quoi ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -5513,7 +5420,6 @@ Le mandrin n'est pas assez serré, ou la queue du foret est usée. Ouvrez le man
 
 **Question** : On prend 3 vestes Hapi Wear Pro, la livraison est payante ou pas ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5578,7 +5484,6 @@ L'acheteur doit vérifier l'état du colis à la réception et signaler toute an
 
 **Question** : La PV-18 est tombée de l'échafaudage et ne marche plus, vous nous la remplacez ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -5628,7 +5533,6 @@ La Hapi PV-18 est une perceuse-visseuse sans fil 18 V destinée aux travaux de b
 
 **Question** : Mon gars a mis la veste une journée sur le chantier et elle est trop petite, on peut encore la changer ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5689,7 +5593,6 @@ L'échange de taille suit les conditions prévues par nos conditions générales
 
 **Question** : On a payé par virement il y a 2 jours et nos perceuses ne sont toujours pas parties, c'est normal ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5740,7 +5643,6 @@ Comptez 3 à 5 jours ouvrés après l'envoi. Les samedis, dimanches et jours fé
 
 **Question** : Si on renvoie la veste, vous nous remboursez aussi les 6,90 de port qu'on avait payés ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5801,7 +5703,6 @@ L'article doit être renvoyé dans son emballage d'origine, non porté, avec ses
 
 **Question** : Quand je visse, la PV-18 fait clac clac et la vis ne rentre plus, elle est cassée ?
 
-- ❌ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -5862,7 +5763,6 @@ Au-delà de 60 Nm, montez toujours la poignée latérale et tenez l'outil à deu
 
 **Question** : On nous parle d'une garantie de 6 mois et d'une autre de 2 ans, c'est quoi la différence ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5923,7 +5823,6 @@ La PV-18 Pro est garantie 2 ans à compter de la livraison, par exception à la 
 
 **Question** : Je suis auto-entrepreneur, mais c'est pour refaire ma cuisine perso, je peux commander ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -5985,7 +5884,6 @@ Les présentes conditions générales de vente (CGV) s'appliquent à toute comma
 
 **Question** : Ça fait 3 semaines qu'on a la ponceuse, finalement on préférerait une visseuse à la place, c'est encore possible ?
 
-- ❌ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides

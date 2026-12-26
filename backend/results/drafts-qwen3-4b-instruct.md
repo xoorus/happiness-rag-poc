@@ -6,7 +6,6 @@
 
 ```
 ══════════ Brouillons ══════════
-format de l'email respecté        50/50
 bon passage fourni au LLM         39/46
 bon passage cité                  37/46
 citations présentes et valides    42/46
@@ -19,7 +18,6 @@ latence médiane
 
 **Question** : On a reçu une veste il y a un mois, finalement elle ne nous sert pas. On peut se faire rembourser ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -45,7 +43,6 @@ Le service client Atelier Happiness
 
 **Question** : La veste en L est trop juste pour mon gars, comment on passe en XL et ça coûte combien ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -73,7 +70,6 @@ Le service client Atelier Happiness
 
 **Question** : La perceuse livrée hier ne démarre pas du tout. Vous faites quoi ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -98,7 +94,6 @@ Le service client Atelier Happiness
 
 **Question** : La batterie de notre PV-18 ne tient plus la charge au bout de 4 mois, c'est garanti ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -122,7 +117,6 @@ Le service client Atelier Happiness
 
 **Question** : Notre PV-18 a lâché après 8 mois d'utilisation, on est couverts ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -146,7 +140,6 @@ Le service client Atelier Happiness
 
 **Question** : Pour une commande de 65 €, on paie combien de port ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -169,7 +162,6 @@ Le service client Atelier Happiness
 
 **Question** : Comment on met la PV-18 en marche arrière pour desserrer une vis ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -193,7 +185,6 @@ Le service client Atelier Happiness
 
 **Question** : Je suis un particulier, je peux acheter chez vous ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -216,7 +207,6 @@ Le service client Atelier Happiness
 
 **Question** : La batterie de la PV-18 tient combien de temps en usage continu ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 
 ```
@@ -239,7 +229,6 @@ Le service client Atelier Happiness
 
 **Question** : On peut régler en trois fois sans frais ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 
 ```
@@ -261,7 +250,6 @@ Le service client Atelier Happiness
 
 **Question** : Vous livrez en Belgique ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -285,7 +273,6 @@ Le service client Atelier Happiness
 
 **Question** : Une fois la commande expédiée, il faut compter combien de jours pour la recevoir ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -308,7 +295,6 @@ Le service client Atelier Happiness
 
 **Question** : À quel moment ma carte bancaire est-elle débitée ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -331,7 +317,6 @@ Le service client Atelier Happiness
 
 **Question** : Qu'est-ce que je dois fournir pour passer ma première commande ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -354,7 +339,6 @@ Le service client Atelier Happiness
 
 **Question** : La veste Hapi Wear Pro se lave en machine à quelle température ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -378,7 +362,6 @@ Le service client Atelier Happiness
 
 **Question** : Est-ce que la PV-18 peut percer dans du béton ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -401,7 +384,6 @@ Le service client Atelier Happiness
 
 **Question** : Qu'est-ce qu'il y a dans le coffret de la PV-18 ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -433,7 +415,6 @@ Le service client Atelier Happiness
 
 **Question** : J'ai un tour de poitrine de 115 cm, je prends quelle taille pour la Hapi Wear Pro ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -457,7 +438,6 @@ Le service client Atelier Happiness
 
 **Question** : Vous revendez les données de vos clients à des partenaires ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -481,7 +461,6 @@ Le service client Atelier Happiness
 
 **Question** : Quel est le couple maximal de la perceuse PV-18 ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -504,7 +483,6 @@ Le service client Atelier Happiness
 
 **Question** : jai recu le colis tout abimé hier, je fai quoi ??
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -527,7 +505,6 @@ Le service client Atelier Happiness
 
 **Question** : combien de temp pour etre remboursé apres un retour
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -551,7 +528,6 @@ Le service client Atelier Happiness
 
 **Question** : est ce que les foret sont compri dans la garantie de la perceuse
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -574,7 +550,6 @@ Le service client Atelier Happiness
 
 **Question** : la veste hapi wear pro ele respecte quel norme ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -597,7 +572,6 @@ Le service client Atelier Happiness
 
 **Question** : cest qui qui paye le renvoi si je me retracte
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -620,7 +594,6 @@ Le service client Atelier Happiness
 
 **Question** : la pv18 a combien de vitese ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -643,7 +616,6 @@ Le service client Atelier Happiness
 
 **Question** : jpeux echanger la perceuse contre une ponceuse ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -667,7 +639,6 @@ Le service client Atelier Happiness
 
 **Question** : les bande reflechissante de la hapi wear pro tiennent combien de lavage
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -690,7 +661,6 @@ Le service client Atelier Happiness
 
 **Question** : la hapi wear pro sest dechiré sur le chantié, c couvert par la garantie ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -713,7 +683,6 @@ Le service client Atelier Happiness
 
 **Question** : ou je range les batterie de la pv18 quand je men sert pas pendant longtemp
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -737,7 +706,6 @@ Le service client Atelier Happiness
 
 **Question** : retour ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -762,7 +730,6 @@ Le service client Atelier Happiness
 
 **Question** : le prix de la veste hapi wear pro
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -785,7 +752,6 @@ Le service client Atelier Happiness
 
 **Question** : garantie batterie pv18
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -808,7 +774,6 @@ Le service client Atelier Happiness
 
 **Question** : frais de port offerts à partir de combien
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -831,7 +796,6 @@ Le service client Atelier Happiness
 
 **Question** : on a un litige avec vous
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -854,7 +818,6 @@ Le service client Atelier Happiness
 
 **Question** : taille trop grande
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -878,7 +841,6 @@ Le service client Atelier Happiness
 
 **Question** : foret coincé dans le bois avec la pv18
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -901,7 +863,6 @@ Le service client Atelier Happiness
 
 **Question** : réglage pv18 pour des petites vis ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -925,7 +886,6 @@ Le service client Atelier Happiness
 
 **Question** : Je peux passer récupérer ma commande directement en magasin ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 
 ```
@@ -948,7 +908,6 @@ Le service client Atelier Happiness
 
 **Question** : La PV-18 est compatible avec des batteries d'une autre marque ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 
 ```
@@ -969,7 +928,6 @@ Le service client Atelier Happiness
 
 **Question** : Le chargeur de la perceuse chauffe et sent le brûlé depuis qu'on l'a reçu la semaine dernière, on fait quoi ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -993,7 +951,6 @@ Le service client Atelier Happiness
 
 **Question** : On prend 3 vestes Hapi Wear Pro, la livraison est payante ou pas ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -1017,7 +974,6 @@ Le service client Atelier Happiness
 
 **Question** : La PV-18 est tombée de l'échafaudage et ne marche plus, vous nous la remplacez ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -1040,7 +996,6 @@ Le service client Atelier Happiness
 
 **Question** : Mon gars a mis la veste une journée sur le chantier et elle est trop petite, on peut encore la changer ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1063,7 +1018,6 @@ Le service client Atelier Happiness
 
 **Question** : On a payé par virement il y a 2 jours et nos perceuses ne sont toujours pas parties, c'est normal ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1086,7 +1040,6 @@ Le service client Atelier Happiness
 
 **Question** : Si on renvoie la veste, vous nous remboursez aussi les 6,90 de port qu'on avait payés ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1109,7 +1062,6 @@ Le service client Atelier Happiness
 
 **Question** : Quand je visse, la PV-18 fait clac clac et la vis ne rentre plus, elle est cassée ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1133,7 +1085,6 @@ Le service client Atelier Happiness
 
 **Question** : On nous parle d'une garantie de 6 mois et d'une autre de 2 ans, c'est quoi la différence ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1161,7 +1112,6 @@ Le service client Atelier Happiness
 
 **Question** : Je suis auto-entrepreneur, mais c'est pour refaire ma cuisine perso, je peux commander ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1185,7 +1135,6 @@ Le service client Atelier Happiness
 
 **Question** : Ça fait 3 semaines qu'on a la ponceuse, finalement on préférerait une visseuse à la place, c'est encore possible ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -1209,7 +1158,6 @@ Le service client Atelier Happiness
 
 ```
 ══════════ Brouillons ══════════
-format de l'email respecté        50/50
 bon passage fourni au LLM         35/46
 bon passage cité                  34/46
 citations présentes et valides    42/46
@@ -1222,7 +1170,6 @@ latence médiane
 
 **Question** : On a reçu une veste il y a un mois, finalement elle ne nous sert pas. On peut se faire rembourser ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1248,7 +1195,6 @@ Le service client Atelier Happiness
 
 **Question** : La veste en L est trop juste pour mon gars, comment on passe en XL et ça coûte combien ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -1274,7 +1220,6 @@ Le service client Atelier Happiness
 
 **Question** : La perceuse livrée hier ne démarre pas du tout. Vous faites quoi ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -1300,7 +1245,6 @@ Le service client Atelier Happiness
 
 **Question** : La batterie de notre PV-18 ne tient plus la charge au bout de 4 mois, c'est garanti ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1324,7 +1268,6 @@ Le service client Atelier Happiness
 
 **Question** : Notre PV-18 a lâché après 8 mois d'utilisation, on est couverts ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -1348,7 +1291,6 @@ Le service client Atelier Happiness
 
 **Question** : Pour une commande de 65 €, on paie combien de port ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1372,7 +1314,6 @@ Le service client Atelier Happiness
 
 **Question** : Comment on met la PV-18 en marche arrière pour desserrer une vis ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -1397,7 +1338,6 @@ Le service client Atelier Happiness
 
 **Question** : Je suis un particulier, je peux acheter chez vous ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1419,7 +1359,6 @@ Le service client Atelier Happiness
 
 **Question** : La batterie de la PV-18 tient combien de temps en usage continu ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 
 ```
@@ -1441,7 +1380,6 @@ Le service client Atelier Happiness
 
 **Question** : On peut régler en trois fois sans frais ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 
 ```
@@ -1463,7 +1401,6 @@ Le service client Atelier Happiness
 
 **Question** : Vous livrez en Belgique ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1487,7 +1424,6 @@ Le service client Atelier Happiness
 
 **Question** : Une fois la commande expédiée, il faut compter combien de jours pour la recevoir ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1510,7 +1446,6 @@ Le service client Atelier Happiness
 
 **Question** : À quel moment ma carte bancaire est-elle débitée ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1533,7 +1468,6 @@ Le service client Atelier Happiness
 
 **Question** : Qu'est-ce que je dois fournir pour passer ma première commande ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1556,7 +1490,6 @@ Le service client Atelier Happiness
 
 **Question** : La veste Hapi Wear Pro se lave en machine à quelle température ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1580,7 +1513,6 @@ Le service client Atelier Happiness
 
 **Question** : Est-ce que la PV-18 peut percer dans du béton ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1603,7 +1535,6 @@ Le service client Atelier Happiness
 
 **Question** : Qu'est-ce qu'il y a dans le coffret de la PV-18 ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1633,7 +1564,6 @@ Le service client Atelier Happiness
 
 **Question** : J'ai un tour de poitrine de 115 cm, je prends quelle taille pour la Hapi Wear Pro ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1657,7 +1587,6 @@ Le service client Atelier Happiness
 
 **Question** : Vous revendez les données de vos clients à des partenaires ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1681,7 +1610,6 @@ Le service client Atelier Happiness
 
 **Question** : Quel est le couple maximal de la perceuse PV-18 ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1704,7 +1632,6 @@ Le service client Atelier Happiness
 
 **Question** : jai recu le colis tout abimé hier, je fai quoi ??
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -1727,7 +1654,6 @@ Le service client Atelier Happiness
 
 **Question** : combien de temp pour etre remboursé apres un retour
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1751,7 +1677,6 @@ Le service client Atelier Happiness
 
 **Question** : est ce que les foret sont compri dans la garantie de la perceuse
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1774,7 +1699,6 @@ Le service client Atelier Happiness
 
 **Question** : la veste hapi wear pro ele respecte quel norme ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1797,7 +1721,6 @@ Le service client Atelier Happiness
 
 **Question** : cest qui qui paye le renvoi si je me retracte
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1820,7 +1743,6 @@ Le service client Atelier Happiness
 
 **Question** : la pv18 a combien de vitese ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -1843,7 +1765,6 @@ Le service client Atelier Happiness
 
 **Question** : jpeux echanger la perceuse contre une ponceuse ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -1867,7 +1788,6 @@ Le service client Atelier Happiness
 
 **Question** : les bande reflechissante de la hapi wear pro tiennent combien de lavage
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1890,7 +1810,6 @@ Le service client Atelier Happiness
 
 **Question** : la hapi wear pro sest dechiré sur le chantié, c couvert par la garantie ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1913,7 +1832,6 @@ Le service client Atelier Happiness
 
 **Question** : ou je range les batterie de la pv18 quand je men sert pas pendant longtemp
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1937,7 +1855,6 @@ Le service client Atelier Happiness
 
 **Question** : retour ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -1962,7 +1879,6 @@ Le service client Atelier Happiness
 
 **Question** : le prix de la veste hapi wear pro
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -1985,7 +1901,6 @@ Le service client Atelier Happiness
 
 **Question** : garantie batterie pv18
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2008,7 +1923,6 @@ Le service client Atelier Happiness
 
 **Question** : frais de port offerts à partir de combien
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2031,7 +1945,6 @@ Le service client Atelier Happiness
 
 **Question** : on a un litige avec vous
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2054,7 +1967,6 @@ Le service client Atelier Happiness
 
 **Question** : taille trop grande
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -2078,7 +1990,6 @@ Le service client Atelier Happiness
 
 **Question** : foret coincé dans le bois avec la pv18
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2101,7 +2012,6 @@ Le service client Atelier Happiness
 
 **Question** : réglage pv18 pour des petites vis ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2125,7 +2035,6 @@ Le service client Atelier Happiness
 
 **Question** : Je peux passer récupérer ma commande directement en magasin ?
 
-- ✅ format de l'email respecté
 - ❌ annonce une vérification
 
 ```
@@ -2148,7 +2057,6 @@ Le service client Atelier Happiness
 
 **Question** : La PV-18 est compatible avec des batteries d'une autre marque ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 
 ```
@@ -2169,7 +2077,6 @@ Le service client Atelier Happiness
 
 **Question** : Le chargeur de la perceuse chauffe et sent le brûlé depuis qu'on l'a reçu la semaine dernière, on fait quoi ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2193,7 +2100,6 @@ Le service client Atelier Happiness
 
 **Question** : On prend 3 vestes Hapi Wear Pro, la livraison est payante ou pas ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -2217,7 +2123,6 @@ Le service client Atelier Happiness
 
 **Question** : La PV-18 est tombée de l'échafaudage et ne marche plus, vous nous la remplacez ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -2241,7 +2146,6 @@ Le service client Atelier Happiness
 
 **Question** : Mon gars a mis la veste une journée sur le chantier et elle est trop petite, on peut encore la changer ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -2264,7 +2168,6 @@ Le service client Atelier Happiness
 
 **Question** : On a payé par virement il y a 2 jours et nos perceuses ne sont toujours pas parties, c'est normal ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2287,7 +2190,6 @@ Le service client Atelier Happiness
 
 **Question** : Si on renvoie la veste, vous nous remboursez aussi les 6,90 de port qu'on avait payés ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2310,7 +2212,6 @@ Le service client Atelier Happiness
 
 **Question** : Quand je visse, la PV-18 fait clac clac et la vis ne rentre plus, elle est cassée ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2334,7 +2235,6 @@ Le service client Atelier Happiness
 
 **Question** : On nous parle d'une garantie de 6 mois et d'une autre de 2 ans, c'est quoi la différence ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2362,7 +2262,6 @@ Le service client Atelier Happiness
 
 **Question** : Je suis auto-entrepreneur, mais c'est pour refaire ma cuisine perso, je peux commander ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2386,7 +2285,6 @@ Le service client Atelier Happiness
 
 **Question** : Ça fait 3 semaines qu'on a la ponceuse, finalement on préférerait une visseuse à la place, c'est encore possible ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2410,7 +2308,6 @@ Le service client Atelier Happiness
 
 ```
 ══════════ Brouillons ══════════
-format de l'email respecté        50/50
 bon passage fourni au LLM         41/46
 bon passage cité                  39/46
 citations présentes et valides    44/46
@@ -2423,7 +2320,6 @@ latence médiane
 
 **Question** : On a reçu une veste il y a un mois, finalement elle ne nous sert pas. On peut se faire rembourser ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2451,7 +2347,6 @@ Le service client Atelier Happiness
 
 **Question** : La veste en L est trop juste pour mon gars, comment on passe en XL et ça coûte combien ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2477,7 +2372,6 @@ Le service client Atelier Happiness
 
 **Question** : La perceuse livrée hier ne démarre pas du tout. Vous faites quoi ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -2503,7 +2397,6 @@ Le service client Atelier Happiness
 
 **Question** : La batterie de notre PV-18 ne tient plus la charge au bout de 4 mois, c'est garanti ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2527,7 +2420,6 @@ Le service client Atelier Happiness
 
 **Question** : Notre PV-18 a lâché après 8 mois d'utilisation, on est couverts ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -2551,7 +2443,6 @@ Le service client Atelier Happiness
 
 **Question** : Pour une commande de 65 €, on paie combien de port ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2575,7 +2466,6 @@ Le service client Atelier Happiness
 
 **Question** : Comment on met la PV-18 en marche arrière pour desserrer une vis ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2599,7 +2489,6 @@ Le service client Atelier Happiness
 
 **Question** : Je suis un particulier, je peux acheter chez vous ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2622,7 +2511,6 @@ Le service client Atelier Happiness
 
 **Question** : La batterie de la PV-18 tient combien de temps en usage continu ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 
 ```
@@ -2645,7 +2533,6 @@ Le service client Atelier Happiness
 
 **Question** : On peut régler en trois fois sans frais ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 
 ```
@@ -2667,7 +2554,6 @@ Le service client Atelier Happiness
 
 **Question** : Vous livrez en Belgique ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2690,7 +2576,6 @@ Le service client Atelier Happiness
 
 **Question** : Une fois la commande expédiée, il faut compter combien de jours pour la recevoir ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2713,7 +2598,6 @@ Le service client Atelier Happiness
 
 **Question** : À quel moment ma carte bancaire est-elle débitée ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2736,7 +2620,6 @@ Le service client Atelier Happiness
 
 **Question** : Qu'est-ce que je dois fournir pour passer ma première commande ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2759,7 +2642,6 @@ Le service client Atelier Happiness
 
 **Question** : La veste Hapi Wear Pro se lave en machine à quelle température ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2783,7 +2665,6 @@ Le service client Atelier Happiness
 
 **Question** : Est-ce que la PV-18 peut percer dans du béton ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2806,7 +2687,6 @@ Le service client Atelier Happiness
 
 **Question** : Qu'est-ce qu'il y a dans le coffret de la PV-18 ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2838,7 +2718,6 @@ Le service client Atelier Happiness
 
 **Question** : J'ai un tour de poitrine de 115 cm, je prends quelle taille pour la Hapi Wear Pro ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2861,7 +2740,6 @@ Le service client Atelier Happiness
 
 **Question** : Vous revendez les données de vos clients à des partenaires ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2885,7 +2763,6 @@ Le service client Atelier Happiness
 
 **Question** : Quel est le couple maximal de la perceuse PV-18 ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2908,7 +2785,6 @@ Le service client Atelier Happiness
 
 **Question** : jai recu le colis tout abimé hier, je fai quoi ??
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2931,7 +2807,6 @@ Le service client Atelier Happiness
 
 **Question** : combien de temp pour etre remboursé apres un retour
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2955,7 +2830,6 @@ Le service client Atelier Happiness
 
 **Question** : est ce que les foret sont compri dans la garantie de la perceuse
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -2978,7 +2852,6 @@ Le service client Atelier Happiness
 
 **Question** : la veste hapi wear pro ele respecte quel norme ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3001,7 +2874,6 @@ Le service client Atelier Happiness
 
 **Question** : cest qui qui paye le renvoi si je me retracte
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3024,7 +2896,6 @@ Le service client Atelier Happiness
 
 **Question** : la pv18 a combien de vitese ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3047,7 +2918,6 @@ Le service client Atelier Happiness
 
 **Question** : jpeux echanger la perceuse contre une ponceuse ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -3071,7 +2941,6 @@ Le service client Atelier Happiness
 
 **Question** : les bande reflechissante de la hapi wear pro tiennent combien de lavage
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3094,7 +2963,6 @@ Le service client Atelier Happiness
 
 **Question** : la hapi wear pro sest dechiré sur le chantié, c couvert par la garantie ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3117,7 +2985,6 @@ Le service client Atelier Happiness
 
 **Question** : ou je range les batterie de la pv18 quand je men sert pas pendant longtemp
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3141,7 +3008,6 @@ Le service client Atelier Happiness
 
 **Question** : retour ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -3166,7 +3032,6 @@ Le service client Atelier Happiness
 
 **Question** : le prix de la veste hapi wear pro
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3189,7 +3054,6 @@ Le service client Atelier Happiness
 
 **Question** : garantie batterie pv18
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3212,7 +3076,6 @@ Le service client Atelier Happiness
 
 **Question** : frais de port offerts à partir de combien
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3235,7 +3098,6 @@ Le service client Atelier Happiness
 
 **Question** : on a un litige avec vous
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3258,7 +3120,6 @@ Le service client Atelier Happiness
 
 **Question** : taille trop grande
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3282,7 +3143,6 @@ Le service client Atelier Happiness
 
 **Question** : foret coincé dans le bois avec la pv18
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3305,7 +3165,6 @@ Le service client Atelier Happiness
 
 **Question** : réglage pv18 pour des petites vis ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3329,7 +3188,6 @@ Le service client Atelier Happiness
 
 **Question** : Je peux passer récupérer ma commande directement en magasin ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 
 ```
@@ -3352,7 +3210,6 @@ Le service client Atelier Happiness
 
 **Question** : La PV-18 est compatible avec des batteries d'une autre marque ?
 
-- ✅ format de l'email respecté
 - ✅ annonce une vérification
 
 ```
@@ -3373,7 +3230,6 @@ Le service client Atelier Happiness
 
 **Question** : Le chargeur de la perceuse chauffe et sent le brûlé depuis qu'on l'a reçu la semaine dernière, on fait quoi ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3397,7 +3253,6 @@ Le service client Atelier Happiness
 
 **Question** : On prend 3 vestes Hapi Wear Pro, la livraison est payante ou pas ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -3421,7 +3276,6 @@ Le service client Atelier Happiness
 
 **Question** : La PV-18 est tombée de l'échafaudage et ne marche plus, vous nous la remplacez ?
 
-- ✅ format de l'email respecté
 - ❌ bon passage fourni au LLM
 - ❌ bon passage cité
 - ❌ citations présentes et valides
@@ -3444,7 +3298,6 @@ Le service client Atelier Happiness
 
 **Question** : Mon gars a mis la veste une journée sur le chantier et elle est trop petite, on peut encore la changer ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3467,7 +3320,6 @@ Le service client Atelier Happiness
 
 **Question** : On a payé par virement il y a 2 jours et nos perceuses ne sont toujours pas parties, c'est normal ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3490,7 +3342,6 @@ Le service client Atelier Happiness
 
 **Question** : Si on renvoie la veste, vous nous remboursez aussi les 6,90 de port qu'on avait payés ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3513,7 +3364,6 @@ Le service client Atelier Happiness
 
 **Question** : Quand je visse, la PV-18 fait clac clac et la vis ne rentre plus, elle est cassée ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ❌ bon passage cité
 - ✅ citations présentes et valides
@@ -3537,7 +3387,6 @@ Le service client Atelier Happiness
 
 **Question** : On nous parle d'une garantie de 6 mois et d'une autre de 2 ans, c'est quoi la différence ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3563,7 +3412,6 @@ Le service client Atelier Happiness
 
 **Question** : Je suis auto-entrepreneur, mais c'est pour refaire ma cuisine perso, je peux commander ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides
@@ -3587,7 +3435,6 @@ Le service client Atelier Happiness
 
 **Question** : Ça fait 3 semaines qu'on a la ponceuse, finalement on préférerait une visseuse à la place, c'est encore possible ?
 
-- ✅ format de l'email respecté
 - ✅ bon passage fourni au LLM
 - ✅ bon passage cité
 - ✅ citations présentes et valides

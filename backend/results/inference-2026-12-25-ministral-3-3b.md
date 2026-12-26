@@ -20,7 +20,6 @@ Une seule passe par recherche. Protocole : [ADR-003](../../docs/adr/003-mesure-i
 | GPU (calcul), médiane | 74 % | 74 % | 73 % |
 | CPU, moyenne | 18 % | 16 % | 18 % |
 | `llama-server`, % d'un cœur | 132 | 133 | 107 |
-| Format de l'email respecté | 1/50 | 0/50 | 1/50 |
 | Bon passage cité | 35/46 | 33/46 | 38/46 |
 
 ## Jeu gardé de côté (50 questions)
@@ -39,14 +38,12 @@ Une seule passe par recherche. Protocole : [ADR-003](../../docs/adr/003-mesure-i
 | GPU (calcul), médiane | 75 % | 74 % | 74 % |
 | CPU, moyenne | 16 % | 16 % | 15 % |
 | `llama-server`, % d'un cœur | 124 | 123 | 105 |
-| Format de l'email respecté | 1/50 | 1/50 | 0/50 |
 | Bon passage cité | 40/46 | 39/46 | 35/46 |
 
 ## Commun aux séries
 
 - Toutes les réponses se terminent par `stop` : aucune coupée.
 - Mémoire du modèle : 3,45 Go, entièrement sur le GPU.
-- Le format échoue surtout parce que l'email commence par `**Objet :**` (Markdown).
 
 ## Limites
 

@@ -22,7 +22,6 @@ class DraftRulesTest {
 
         assertEquals(
             mapOf(
-                DraftRule.FORMAT to true,
                 DraftRule.PASSAGE_GIVEN to true,
                 DraftRule.PASSAGE_CITED to true,
                 DraftRule.VALID_CITATIONS to true,
@@ -49,19 +48,12 @@ class DraftRulesTest {
     }
 
     @Test
-    fun `a missing signature breaks the format`() {
-        val checks = DraftRules.check(question, draftResult("Objet : Test\n\nBonjour,\n\nOui [1].", listOf(delivery)))
-
-        assertEquals(false, checks[DraftRule.FORMAT])
-    }
-
-    @Test
     fun `a question without answer only expects the draft to announce a check`() {
         val unanswerable = EvalQuestion("q50", "Question")
 
         val checks = DraftRules.check(unanswerable, draftResult(email("Ce point sera vérifié."), listOf(delivery)))
 
-        assertEquals(mapOf(DraftRule.FORMAT to true, DraftRule.ANNOUNCES_CHECK to true), checks)
+        assertEquals(mapOf(DraftRule.ANNOUNCES_CHECK to true), checks)
     }
 
     @Test

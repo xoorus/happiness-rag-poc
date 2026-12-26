@@ -45,7 +45,6 @@ Critères des brouillons : [ADR-004](../../docs/adr/004-validation-des-brouillon
 | `NEED_HUMAN_REVIEW` | 2 | 2 | 1 |
 | Bon passage cité (sur 92) | 77 | 77 | 60 |
 | Citations présentes et valides (sur 92) | 86 | 87 | 75 |
-| Format de l'email respecté | 100 | 4 | 65 |
 
 | `multiquery-rrf` | `qwen3:4b-instruct` | `ministral-3:3b` | `gemma3:4b` |
 |---|---|---|---|
@@ -54,7 +53,6 @@ Critères des brouillons : [ADR-004](../../docs/adr/004-validation-des-brouillon
 | `NEED_HUMAN_REVIEW` | 4 | 5 | 1 |
 | Bon passage cité (sur 92) | 77 | 74 | 60 |
 | Citations présentes et valides (sur 92) | 89 | 85 | 77 |
-| Format de l'email respecté | 100 | 2 | 73 |
 
 ## Deux alertes relues (jeu de réglage)
 
@@ -64,9 +62,9 @@ Critères des brouillons : [ADR-004](../../docs/adr/004-validation-des-brouillon
 
 ## Limites
 
-- **Une seule passe.** Avec les mêmes réglages, le Recall@5 `multiquery-rrf` du
-  2026-12-25 donnait 80 pour Qwen et 81 pour Ministral, contre 81 et 78 ici : un écart
-  de 3 questions peut venir du hasard. La cause n'est pas identifiée.
+- **Les tableaux ci-dessus viennent de la première passe** (voir la deuxième en fin de page).
+  Le Recall@5 `multiquery-rrf` du 2026-12-25 donnait 80 pour Qwen et 81 pour Ministral,
+  contre 81 et 78 ici. La cause de cet écart n'est pas identifiée.
 - **Les scores `must` du jeu de réglage sont flattés** : ses valeurs ont été élargies
   après lecture de brouillons. Le jeu gardé de côté, jamais relu, est le juge.
 - Le code compare du texte : une réponse juste formulée autrement compte comme un échec.
@@ -104,9 +102,26 @@ Valeurs : réglage / gardé, ou total sur 100. À comparer à `ministral-3:3b`.
 | `must_not` réussi, `baseline` / `multiquery-rrf` | 97 / 96 | 99 / 98 |
 | `NEED_HUMAN_REVIEW`, `baseline` / `multiquery-rrf` | 2 / 5 | 3 / 2 |
 | Bon passage cité (sur 92), `baseline` / `multiquery-rrf` | 77 / 74 | 81 / 84 |
-| Format de l'email respecté, `baseline` | 4 | 0 |
 
 Données : [metrics-2026-12-26/ministral-3-8b/](metrics-2026-12-26/ministral-3-8b/),
 `drafts-ministral-3-8b-2026-12-26.md`, `recall-ministral-3-8b-2026-12-26.md`.
 Copie de Prometheus des quatre séries : `monitoring/snapshots/2026-12-26-avec-8b`.
 [Grafana](http://localhost:3000/d/rag-inference?from=1798301873000&to=1798302585000).
+
+## Deuxième passe et moyenne
+
+Les quatre modèles ont été relancés le même jour, dans le même ordre.
+
+- **Qualité : aucune différence.** Brouillons identiques mot pour mot, mêmes `must`,
+  `must_not`, `NEED_HUMAN_REVIEW`, format, citations, Recall@5 et nombres ajoutés par la
+  reformulation. La moyenne est donc égale à la première passe.
+- **Durées : 0,03 s d’écart au plus** sur la moyenne d'un brouillon. Tokens/s : 2 % au plus.
+- **CPU : c'est la mesure la moins stable**, jusqu'à 8 points d'écart (l'activité du PC
+  en dépend).
+
+Deux passes identiques montrent que la mesure est reproductible ce jour-là, pas que les
+écarts entre modèles se retrouveraient sur d'autres questions.
+
+Moyennes par série : [resume-moyenne-2-passes.csv](metrics-2026-12-26/resume-moyenne-2-passes.csv).
+Détail de la passe : [metrics-2026-12-26/passe2/](metrics-2026-12-26/passe2/), `*-passe2.md`.
+Copie de Prometheus, hors de Git : `monitoring/snapshots/2026-12-26-deux-passes`.

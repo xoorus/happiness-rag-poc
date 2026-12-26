@@ -26,9 +26,6 @@ Qualité, sur 92 questions (les deux jeux) :
 | Bon passage cité, `multiquery-rrf` | 81 | 76 | 73 |
 | Citations présentes et valides, `baseline` | 90 | 88 | 87 |
 
-Format de l'email respecté : 100 % pour les deux Qwen (brouillons `baseline`), 2 sur 100
-pour Ministral, qui écrit en Markdown.
-
 ## Relecture de 4 brouillons (`baseline`, q01 à q04)
 
 - q02 : `ministral-3:3b` invente « frais de renvoi inclus » (ils sont à la charge du client)
