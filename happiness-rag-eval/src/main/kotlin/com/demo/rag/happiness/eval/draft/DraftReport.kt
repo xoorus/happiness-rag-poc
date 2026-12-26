@@ -20,7 +20,8 @@ object DraftReport {
                 if (results.isEmpty()) null else rule.label.padEnd(34) + "${results.count { it }}/${results.size}"
             }
         val median = drafts.map { it.latency }.sorted()[drafts.size / 2]
-        return listOf("══════════ Brouillons ══════════") + rules +
+        val toReview = "NEED_HUMAN_REVIEW".padEnd(34) + "${drafts.count { it.draft.review.needsHuman }}/${drafts.size}"
+        return listOf("══════════ Brouillons ══════════") + rules + toReview +
             "latence médiane".padEnd(34) + "%.1f s".format(median.toDouble(DurationUnit.SECONDS))
     }
 
@@ -33,10 +34,23 @@ object DraftReport {
             appendLine("**Question** : ${question.question}")
             appendLine()
             scored.checks.forEach { (rule, passed) -> appendLine("- ${if (passed) "✅" else "❌"} ${rule.label}") }
+            val review = scored.draft.review
+            if (review.needsHuman) appendLine("- ⚠️ NEED_HUMAN_REVIEW")
+            review.warnings.forEach { appendLine("    - ${it.type} : ${it.value}") }
             appendLine()
             appendLine("```")
             appendLine(scored.draft.email)
             appendLine("```")
+            appendLine()
+            appendLine("<details><summary>Passages fournis au LLM</summary>")
+            appendLine()
+            scored.draft.sources.forEach {
+                appendLine("**[${it.number}] ${it.key}**")
+                appendLine()
+                appendLine(it.content)
+                appendLine()
+            }
+            appendLine("</details>")
             if (question.facts.isNotEmpty() || question.trap != null) {
                 appendLine()
                 appendLine("À cocher à la main :")

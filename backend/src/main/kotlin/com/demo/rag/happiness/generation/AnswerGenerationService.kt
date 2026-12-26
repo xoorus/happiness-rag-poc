@@ -6,6 +6,7 @@ import com.demo.rag.happiness.llm.LlmClient
 import com.demo.rag.happiness.llm.LlmOperation
 import com.demo.rag.happiness.search.SearchProfileService
 import io.micrometer.core.instrument.MeterRegistry
+import io.micrometer.core.instrument.Tags
 import io.micrometer.core.instrument.Timer
 import org.springframework.stereotype.Service
 
@@ -15,6 +16,7 @@ class AnswerGenerationService(
     private val documentCatalog: DocumentCatalog,
     private val promptBuilder: PromptBuilder,
     private val llmClient: LlmClient,
+    private val draftValidator: DraftValidator,
     private val meterRegistry: MeterRegistry,
 ) {
     fun draft(
@@ -43,6 +45,8 @@ class AnswerGenerationService(
                 val number = index + 1
                 DraftSource(number, chunk.documentId, passage.documentTitle, passage.headings, passage.content, number in cited)
             }
+        val review = draftValidator.review(email, question, passages)
+        count(profile, review)
         sample.stop(
             Timer
                 .builder("rag.draft")
@@ -50,7 +54,16 @@ class AnswerGenerationService(
                 .publishPercentileHistogram()
                 .register(meterRegistry),
         )
-        return Draft(email, sources)
+        return Draft(email, sources, review)
+    }
+
+    private fun count(
+        profile: String,
+        review: DraftReview,
+    ) {
+        val tags = Tags.of("model", llmClient.model, "profile", profile)
+        meterRegistry.counter("rag.draft.review", tags.and("status", review.status.name)).increment()
+        review.warnings.forEach { meterRegistry.counter("rag.draft.warnings", tags.and("type", it.type.name)).increment() }
     }
 
     private fun citedNumbers(email: String): Set<Int> =

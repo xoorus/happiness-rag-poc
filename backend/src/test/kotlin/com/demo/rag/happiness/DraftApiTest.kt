@@ -3,6 +3,8 @@ package com.demo.rag.happiness
 import com.demo.rag.happiness.controller.DraftController
 import com.demo.rag.happiness.generation.AnswerGenerationService
 import com.demo.rag.happiness.generation.Draft
+import com.demo.rag.happiness.generation.DraftReview
+import com.demo.rag.happiness.generation.ReviewStatus
 import com.demo.rag.happiness.llm.LlmException
 import org.junit.jupiter.api.Test
 import org.mockito.Mockito.verifyNoInteractions
@@ -27,7 +29,9 @@ class DraftApiTest {
 
     @Test
     fun `the profile and the limit have default values`() {
-        `when`(answerGenerationService.draft("Question", "baseline", 5)).thenReturn(Draft("Objet : test", emptyList()))
+        `when`(
+            answerGenerationService.draft("Question", "baseline", 5),
+        ).thenReturn(Draft("Objet : test", emptyList(), DraftReview(ReviewStatus.OK, emptyList())))
 
         postDraft("""{"question": "Question"}""")
             .andExpect(status().isOk)

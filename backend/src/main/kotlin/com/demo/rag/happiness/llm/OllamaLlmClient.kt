@@ -20,6 +20,8 @@ class OllamaLlmClient(
 ) : LlmClient {
     private val restClient = restClientBuilder.baseUrl(ollamaUrl).build()
 
+    override val model = chatModel
+
     override fun prompt(
         systemPrompt: String,
         userMessage: String,
