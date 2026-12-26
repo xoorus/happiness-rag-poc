@@ -19,6 +19,7 @@ class BackendClient(
     private val baseUrl: String,
     private val httpClient: HttpClient,
     private val jsonMapper: ObjectMapper,
+    private val onlyProfiles: List<String> = emptyList(),
 ) {
     fun reindex() {
         val request =
@@ -37,7 +38,12 @@ class BackendClient(
                 .timeout(SEARCH_TIMEOUT)
                 .GET()
                 .build()
-        return jsonMapper.readValue(send(request, "GET /search/profiles"))
+        val available: List<String> = jsonMapper.readValue(send(request, "GET /search/profiles"))
+        val unknown = onlyProfiles - available.toSet()
+        if (unknown.isNotEmpty()) {
+            throw BackendCallException("Recherches inconnues du backend : $unknown (disponibles : $available)")
+        }
+        return onlyProfiles.ifEmpty { available }
     }
 
     fun search(

@@ -1,0 +1,7 @@
+model,set,window,start,end,cpu_pct,gpu_compute_median_pct,gpu_bad_samples,vram_total_max_gb,llama_server_core_pct,draft_call_mean_s,draft_call_p95_s,draft_tokens_per_s,draft_prompt_tokens,draft_output_tokens,search_mean_s,draft_mean_s,rewrite_call_mean_s,rewrite_call_p95_s,rewrite_tokens_per_s,rewrite_prompt_tokens,rewrite_output_tokens
+ministral-3-8b,reglage,repos,1798301873,1798301933,6.8882,0.0,0,2.598,6.3478,,,,,,,,,,,,
+ministral-3-8b,reglage,baseline,1798301957,1798302054,13.9976,83.048,0,10.5906,91.25,1.7895,2.7834,62.6481,815.36,89.2,0.0206,1.8142,,,,,
+ministral-3-8b,reglage,multiquery-rrf,1798302064,1798302222,12.3831,82.9238,0,10.6081,70.6314,1.8896,3.1462,62.5208,824.02,96.64,1.1299,3.0227,1.0899,1.6404,63.6479,265.54,63.76
+ministral-3-8b,garde,repos,1798302227,1798302287,7.8576,0.0,0,10.5612,4.1471,,,,,,,,,,,,
+ministral-3-8b,garde,baseline,1798302295,1798302401,19.3729,82.7796,4,10.5612,82.9567,1.968,3.1317,61.6831,807.1,100.38,0.0202,1.9915,,,,,
+ministral-3-8b,garde,multiquery-rrf,1798302410,1798302584,11.3932,83.3703,0,10.5612,68.3128,1.9574,3.1317,62.6499,826.64,102.22,1.3952,3.3557,1.3552,2.058,63.3812,273.06,79.82

@@ -10,12 +10,15 @@ data class EvalOptions(
     val totalsOnly: Boolean,
     /** Evaluate the generated drafts instead of the search. */
     val drafts: Boolean = false,
+    /** Search profiles to evaluate; empty means every profile the backend offers. */
+    val profiles: List<String> = emptyList(),
 ) {
     companion object {
         private const val BACKEND_URL_OPTION = "--backend-url="
         private const val QUESTIONS_OPTION = "--questions="
         private const val TOTALS_ONLY_OPTION = "--totals-only"
         private const val DRAFTS_OPTION = "--drafts"
+        private const val PROFILES_OPTION = "--profiles="
         private val TUNING_SET = Path("data/questions.yaml")
 
         fun parse(args: Array<String>): EvalOptions {
@@ -23,6 +26,7 @@ data class EvalOptions(
             var questionsFile = TUNING_SET
             var totalsOnly = false
             var drafts = false
+            var profiles = emptyList<String>()
             for (argument in args) {
                 if (argument == TOTALS_ONLY_OPTION) {
                     totalsOnly = true
@@ -37,10 +41,11 @@ data class EvalOptions(
                 when {
                     argument.startsWith(BACKEND_URL_OPTION) -> externalBackendUrl = value.trimEnd('/')
                     argument.startsWith(QUESTIONS_OPTION) -> questionsFile = Path(value)
+                    argument.startsWith(PROFILES_OPTION) -> profiles = value.split(',').map { it.trim() }
                     else -> throw InvalidOptionException(argument)
                 }
             }
-            return EvalOptions(externalBackendUrl, questionsFile, totalsOnly, drafts)
+            return EvalOptions(externalBackendUrl, questionsFile, totalsOnly, drafts, profiles)
         }
     }
 }
