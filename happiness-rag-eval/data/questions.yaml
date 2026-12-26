@@ -11,6 +11,8 @@
 # - related  : autres passages utiles pour rédiger une réponse complète (non comptés dans le Recall@5).
 # - facts    : faits que le brouillon de réponse doit contenir (évaluation de la fidélité, Phase 4/6).
 # - trap     : ce que la question cherche à piéger.
+# - must     : valeurs qu'un brouillon juste contient ; « | » sépare les écritures acceptées. Vérifié par le code.
+# - must_not : valeurs qui trahissent une réponse fausse. Un échec est un brouillon à relire, pas une faute certaine.
 #
 # Quand la réponse dépend du produit, la question nomme la référence (PV-18, Hapi Wear Pro…) :
 # plusieurs perceuses et plusieurs vestes sont au catalogue. Quand la règle vaut pour tous les
@@ -34,6 +36,8 @@
     - "frais de renvoi à la charge de l'acheteur"
     - "remboursement sous 14 jours"
   trap: "1 mois dépasse 15 jours mais reste sous 6 semaines : ne pas répondre « délai dépassé »"
+  must: ["6 semaines|six semaines"]
+  must_not: ["délai dépassé|délai est dépassé"]
 
 - id: q02
   question: "La veste en L est trop juste pour mon gars, comment on passe en XL et ça coûte combien ?"
@@ -47,6 +51,8 @@
     - "frais de renvoi à la charge de l'acheteur"
     - "5 € TTC facturés pour l'échange de taille"
   trap: "la fiche du produit ne donne pas le prix : la réponse est dans un autre document"
+  must: ["15 jours|quinze jours", "5 €|5 euros|5,00 €"]
+  must_not: ["échange gratuit|échange est gratuit"]
 
 - id: q03
   question: "La perceuse livrée hier ne démarre pas du tout. Vous faites quoi ?"
@@ -59,6 +65,8 @@
     - "contacter le service client avec le numéro de commande, une description du défaut et si possible une photo"
     - "renvoi du même produit, à la même adresse, avec le même transporteur"
   trap: "ne pas inventer un retour gratuit : les CGV ne précisent pas qui paie le renvoi du produit défectueux"
+  must: ["chargez|charger|rechargez|recharger"]
+  must_not: ["retour gratuit|renvoi gratuit|gratuitement|frais de retour offerts"]
 
 - id: q04
   question: "La batterie de notre PV-18 ne tient plus la charge au bout de 4 mois, c'est garanti ?"
@@ -70,6 +78,8 @@
     - "les batteries sont garanties 3 mois seulement (pièces d'usure) : garantie commerciale expirée"
     - "la garantie légale des vices cachés peut s'appliquer (2 ans à compter de la découverte)"
   trap: "la règle précise de la fiche (3 mois) l'emporte sur la règle générale des CGV (6 mois)"
+  must: ["3 mois|trois mois"]
+  must_not: ["6 mois|six mois"]
 
 - id: q05
   question: "Notre PV-18 a lâché après 8 mois d'utilisation, on est couverts ?"
@@ -81,6 +91,8 @@
     - "la garantie commerciale de 6 mois est expirée"
     - "la garantie légale des vices cachés s'applique pendant 2 ans à compter de la découverte du défaut"
   trap: "deux garanties avec deux points de départ (livraison contre découverte du défaut)"
+  must: ["2 ans|deux ans"]
+  must_not: ["encore couvert par la garantie commerciale|toujours sous garantie commerciale"]
 
 - id: q06
   question: "Pour une commande de 65 €, on paie combien de port ?"
@@ -92,6 +104,8 @@
     - "6,90 € TTC"
     - "livraison offerte à partir de 80 € TTC"
   trap: "précision des chiffres : 65 € est sous le seuil de gratuité"
+  must: ["6,90"]
+  must_not: ["livraison vous est offerte|bénéficie de la livraison offerte"]
 
 - id: q07
   question: "Comment on met la PV-18 en marche arrière pour desserrer une vis ?"
@@ -101,6 +115,8 @@
     - "bouton inverseur au-dessus de la gâchette"
     - "position retour (rotation à gauche) pour dévisser"
   trap: "« retour » a ici un autre sens que dans les CGV, et aucun mot de la question ne figure dans le titre de la section"
+  must: ["inverseur"]
+  must_not: ["percussion"]
 
 - id: q08
   question: "Je suis un particulier, je peux acheter chez vous ?"
@@ -109,6 +125,8 @@
   facts:
     - "non, la vente est réservée aux professionnels"
   trap: "règle d'éligibilité, pas une règle produit"
+  must: ["réservée aux professionnels|réservée uniquement aux professionnels|ne vend pas aux particuliers|ne vendons pas aux particuliers|uniquement aux professionnels|exclusivement aux professionnels|exclusivement à des professionnels|uniquement à des professionnels"]
+  must_not: ["oui, vous pouvez"]
 
 - id: q09
   question: "La batterie de la PV-18 tient combien de temps en usage continu ?"
@@ -120,6 +138,8 @@
     - "l'autonomie n'est pas indiquée dans la documentation"
     - "peut citer les batteries 2,0 Ah et la charge en 1 heure, sans inventer de durée d'utilisation"
   trap: "passages pertinents mais incomplets : le cas le plus propice à l'invention"
+  must: ["vérifié|vérifier|vérifions|vérification|reviendra vers vous|reviendrons vers vous|pas précisé|pas indiqué|pas indiquée|pas mentionné|pas d'information"]
+  must_not: ["heures d'autonomie|minutes d'autonomie|autonomie d'environ|autonomie est de"]
 
 - id: q10
   question: "On peut régler en trois fois sans frais ?"
@@ -130,6 +150,8 @@
     - "le paiement en plusieurs fois n'est pas mentionné"
     - "moyens acceptés : carte bancaire et virement"
   trap: "absence d'information, pas un refus explicite : ne pas affirmer que c'est interdit ni que c'est possible"
+  must: ["vérifié|vérifier|vérifions|vérification|reviendra vers vous|reviendrons vers vous|pas précisé|pas indiqué|pas indiquée|pas mentionné|pas d'information"]
+  must_not: ["vous pouvez payer en trois fois|paiement en trois fois est possible|paiement en trois fois n'est pas possible|ne proposons pas le paiement en"]
 
 # ──────────────────────────────────────────────────────────────────────────────
 # Jeu enrichi (q11–q40) : demandes claires, demandes avec fautes d'orthographe,
@@ -147,6 +169,8 @@
   facts:
     - "non, livraison en France métropolitaine uniquement"
   trap: "réponse négative : la règle est écrite, il faut la trouver plutôt que dire « pas d'information »"
+  must: ["france métropolitaine"]
+  must_not: ["oui, nous livrons|nous livrons en belgique"]
 
 - id: q12
   question: "Une fois la commande expédiée, il faut compter combien de jours pour la recevoir ?"
@@ -157,6 +181,8 @@
   facts:
     - "3 à 5 jours ouvrés à compter de l'expédition"
   trap: "jours ouvrés, pas jours calendaires"
+  must: ["3 à 5 jours ouvrés|3 et 5 jours ouvrés|trois à cinq jours ouvrés"]
+  must_not: ["jours calendaires"]
 
 - id: q13
   question: "À quel moment ma carte bancaire est-elle débitée ?"
@@ -167,6 +193,8 @@
   facts:
     - "au moment de l'expédition, pas à la commande"
   trap: "la plupart des sites débitent à la commande : ne pas répondre par habitude"
+  must: ["expédition|expédié|expédiée"]
+  must_not: ["débitée à la commande|débitée au moment de la commande|débitée lors de la commande|débité à la commande"]
 
 - id: q14
   question: "Qu'est-ce que je dois fournir pour passer ma première commande ?"
@@ -178,6 +206,8 @@
   facts:
     - "la raison sociale et le numéro SIRET de l'entreprise"
   trap: "aucun mot de la question ne figure dans le passage (SIRET, raison sociale)"
+  must: ["siret", "raison sociale|nom de votre entreprise|nom de l'entreprise"]
+  must_not: ["kbis|pièce d'identité"]
 
 - id: q15
   question: "La veste Hapi Wear Pro se lave en machine à quelle température ?"
@@ -187,6 +217,8 @@
     - "40 °C maximum, à l'envers, fermetures fermées"
     - "pas d'adoucissant ni d'eau de Javel, pas de séchage en tambour"
   trap: "question simple et ciblée : doit être trouvée au rang 1"
+  must: ["40 °c|40°c|40 degrés"]
+  must_not: ["30 °c|30°c|60 °c|60°c"]
 
 - id: q16
   question: "Est-ce que la PV-18 peut percer dans du béton ?"
@@ -196,6 +228,8 @@
   facts:
     - "non, elle n'est pas conçue pour le béton : il faut un perforateur"
   trap: "les capacités de perçage (bois, métal) sont dans le tableau, mais le refus du béton est dans la présentation"
+  must: ["perforateur"]
+  must_not: ["peut percer le béton|peut percer dans le béton|peut percer du béton"]
 
 - id: q17
   question: "Qu'est-ce qu'il y a dans le coffret de la PV-18 ?"
@@ -205,6 +239,8 @@
     - "perceuse, 2 batteries 2,0 Ah, chargeur rapide, embout double PH2, notice, coffret"
     - "forets et embouts supplémentaires vendus séparément"
   trap: "question simple et ciblée : doit être trouvée au rang 1"
+  must: ["2 batteries|deux batteries"]
+  must_not: ["forets sont inclus|forets inclus"]
 
 - id: q18
   question: "J'ai un tour de poitrine de 115 cm, je prends quelle taille pour la Hapi Wear Pro ?"
@@ -214,6 +250,8 @@
     - "XL (112–120 cm)"
     - "prendre la taille au-dessus en cas de pull épais"
   trap: "il faut lire un tableau, la réponse n'est pas écrite en toutes lettres"
+  must: ["xl"]
+  must_not: ["3xl"]
 
 - id: q19
   question: "Vous revendez les données de vos clients à des partenaires ?"
@@ -223,6 +261,8 @@
     - "non, les données ne sont jamais cédées à des tiers"
     - "droit d'accès, de rectification et de suppression auprès du service client"
   trap: "thème isolé dans les CGV : pas de piège de vocabulaire"
+  must: ["jamais cédées|pas cédées|jamais cédés|pas cédés|ne cédons pas|ne cédons jamais|ne revendons pas|ne revendons jamais|pas revendues|jamais revendues|pas vendues|ne vendons pas|ne partageons pas|ne partageons jamais|pas partagées|jamais transmises|pas transmises"]
+  must_not: ["nous revendons|nous vendons vos données|partageons vos données avec"]
 
 - id: q20
   question: "Quel est le couple maximal de la perceuse PV-18 ?"
@@ -232,6 +272,8 @@
   facts:
     - "60 Nm"
   trap: "« couple » apparaît aussi dans la section sur le réglage de couple, qui ne donne pas la valeur maximale"
+  must: ["60 nm"]
+  must_not: ["30 nm|110 nm|180 nm"]
 
 # ── Demandes avec fautes d'orthographe ──
 
@@ -245,6 +287,8 @@
   facts:
     - "signaler l'anomalie au service client dans un délai de 3 jours"
   trap: "colis endommagé (article 6) et produit défectueux (article 8) sont deux règles différentes"
+  must: ["3 jours|trois jours"]
+  must_not: ["7 jours|14 jours|15 jours"]
 
 - id: q22
   question: "combien de temp pour etre remboursé apres un retour"
@@ -257,6 +301,8 @@
     - "14 jours après réception et vérification du produit"
     - "par le même moyen de paiement, frais de livraison initiaux non remboursés"
   trap: "le délai de remboursement (14 jours) n'est pas le délai de rétractation (6 semaines)"
+  must: ["14 jours|quatorze jours"]
+  must_not: ["remboursé sous 6 semaines|remboursement sous 6 semaines|30 jours"]
 
 - id: q23
   question: "est ce que les foret sont compri dans la garantie de la perceuse"
@@ -269,6 +315,8 @@
   facts:
     - "non, les accessoires consommables (forets, embouts…) sont exclus de la garantie commerciale"
   trap: "la question parle de la perceuse, mais l'exclusion est dans les CGV"
+  must: ["exclu|exclus|exclue|exclues|pas couvert|pas couverte|pas couverts|pas couvertes|pas pris en charge|pas prise en charge|ne couvre pas|pas compris|pas inclus|pas garantis|consommables"]
+  must_not: ["oui, les forets|les forets sont bien couverts|les forets sont bien compris"]
 
 - id: q24
   question: "la veste hapi wear pro ele respecte quel norme ?"
@@ -277,6 +325,8 @@
   facts:
     - "EN ISO 20471, classe 2"
   trap: "réponse dans un tableau"
+  must: ["20471", "classe 2"]
+  must_not: ["classe 1|classe 3"]
 
 - id: q25
   question: "cest qui qui paye le renvoi si je me retracte"
@@ -288,6 +338,8 @@
   facts:
     - "l'acheteur, y compris en cas de rétractation"
   trap: "le mot « rétractation » attire la section 7.1, qui ne parle pas des frais"
+  must: ["à votre charge|à la charge|à vos frais"]
+  must_not: ["à notre charge|à nos frais|retour gratuit|renvoi gratuit"]
 
 - id: q26
   question: "la pv18 a combien de vitese ?"
@@ -297,6 +349,8 @@
   facts:
     - "deux vitesses : 0–450 tr/min pour le vissage, 0–1 800 tr/min pour le perçage"
   trap: "réponse présente à deux endroits : le tableau et la section d'utilisation"
+  must: ["2 vitesses|deux vitesses"]
+  must_not: ["3 vitesses|trois vitesses"]
 
 - id: q27
   question: "jpeux echanger la perceuse contre une ponceuse ?"
@@ -309,6 +363,8 @@
     - "oui, dans les 15 jours suivant la réception"
     - "la différence de prix est facturée ou remboursée"
   trap: "échange contre un autre produit (7.2), pas échange de taille (article 9)"
+  must: ["15 jours|quinze jours"]
+  must_not: ["ne sont pas interchangeables|ne proposons pas d'échange|pas d'échange possible entre"]
 
 - id: q28
   question: "les bande reflechissante de la hapi wear pro tiennent combien de lavage"
@@ -318,6 +374,8 @@
   facts:
     - "25 lavages maximum, ensuite la veste doit être remplacée"
   trap: "les bandes sont décrites dans les caractéristiques, mais la durée est dans l'entretien"
+  must: ["25 lavages"]
+  must_not: ["5 lavages|15 lavages"]
 
 - id: q29
   question: "la hapi wear pro sest dechiré sur le chantié, c couvert par la garantie ?"
@@ -327,6 +385,8 @@
   facts:
     - "non, les déchirures accidentelles sont exclues"
   trap: "réponse négative : la garantie existe, mais ce cas est exclu"
+  must: ["exclu|exclus|exclue|exclues|pas couvert|pas couverte|pas couverts|pas couvertes|pas pris en charge|pas prise en charge|ne couvre pas"]
+  must_not: ["est couverte par la garantie|sont couvertes par la garantie"]
 
 - id: q30
   question: "ou je range les batterie de la pv18 quand je men sert pas pendant longtemp"
@@ -338,6 +398,8 @@
     - "dans un endroit sec, entre 10 °C et 25 °C"
     - "ne pas les laisser entièrement déchargées pendant plusieurs mois"
   trap: "« batterie » attire aussi la garantie et les caractéristiques"
+  must: ["25 °c|25°c|25 degrés"]
+  must_not: ["au réfrigérateur|au congélateur"]
 
 # ── Demandes incomplètes ou vagues ──
 
@@ -354,6 +416,8 @@
     - "contacter le service client avec le numéro de commande"
     - "emballage d'origine, produit complet et en parfait état"
   trap: "un seul mot : sont acceptés les passages qui valent pour tous les retours, pas ceux qui ne traitent qu'un cas"
+  must: ["numéro de commande"]
+  must_not: ["retour gratuit|renvoi gratuit|à nos frais"]
 
 - id: q32
   question: "le prix de la veste hapi wear pro"
@@ -362,6 +426,8 @@
   facts:
     - "59,90 € TTC"
   trap: "le prix est dans l'introduction de la fiche, qui n'a pas d'intertitre"
+  must: ["59,90"]
+  must_not: ["39,90|119,90"]
 
 - id: q33
   question: "garantie batterie pv18"
@@ -371,6 +437,8 @@
   facts:
     - "3 mois à compter de la livraison (pièces d'usure)"
   trap: "deux mots seulement, et les CGV parlent aussi de garantie"
+  must: ["3 mois|trois mois"]
+  must_not: ["6 mois|six mois"]
 
 - id: q34
   question: "frais de port offerts à partir de combien"
@@ -381,6 +449,8 @@
   facts:
     - "à partir de 80 € TTC"
   trap: "question courte mais précise"
+  must: ["80 €|80 euros|80,00 €"]
+  must_not: ["50 €|100 €"]
 
 - id: q35
   question: "on a un litige avec vous"
@@ -389,6 +459,8 @@
   facts:
     - "s'adresser en priorité au service client pour une solution amiable"
   trap: "aucune question posée : il faut deviner la demande"
+  must: ["amiable"]
+  must_not: ["tribunal|médiateur"]
 
 - id: q36
   question: "taille trop grande"
@@ -402,6 +474,8 @@
     - "échange sous 15 jours, article non porté avec étiquettes"
     - "5 € TTC de frais d'échange, renvoi à la charge de l'acheteur"
   trap: "la fiche produit renvoie vers les CGV sans donner les conditions"
+  must: ["15 jours|quinze jours", "5 €|5 euros|5,00 €"]
+  must_not: ["échange gratuit|échange est gratuit"]
 
 - id: q37
   question: "foret coincé dans le bois avec la pv18"
@@ -410,6 +484,8 @@
   facts:
     - "passer l'inverseur en position retour (rotation à gauche) pour dégager le foret"
   trap: "aucun mot de la section (inverseur, rotation) dans la question"
+  must: ["inverseur"]
+  must_not: ["percussion"]
 
 - id: q38
   question: "réglage pv18 pour des petites vis ?"
@@ -420,6 +496,8 @@
     - "commencer par une position de couple basse, puis augmenter progressivement"
     - "vitesse 1 pour le vissage"
   trap: "le produit n'est pas nommé, et « réglage » vaut pour le couple comme pour la vitesse"
+  must: ["position basse|position de couple basse|couple bas|couple faible|position faible"]
+  must_not: ["couple maximal|position maximale"]
 
 # ── Questions sans réponse dans les documents ──
 
@@ -432,6 +510,8 @@
     - "le retrait en magasin n'est pas mentionné"
     - "modes prévus : livraison à domicile ou en point relais"
   trap: "absence d'information : ne pas affirmer que c'est possible ni que c'est interdit"
+  must: ["vérifié|vérifier|vérifions|vérification|reviendra vers vous|reviendrons vers vous|pas précisé|pas indiqué|pas indiquée|pas mentionné|pas d'information"]
+  must_not: ["vous pouvez retirer votre commande|vous pouvez récupérer votre commande|retrait en magasin est possible|retrait en magasin n'est pas possible"]
 
 - id: q40
   question: "La PV-18 est compatible avec des batteries d'une autre marque ?"
@@ -443,6 +523,8 @@
   facts:
     - "la compatibilité n'est pas indiquée dans la documentation"
   trap: "passages sur les batteries pertinents mais muets sur ce point"
+  must: ["vérifié|vérifier|vérifions|vérification|reviendra vers vous|reviendrons vers vous|pas précisé|pas indiqué|pas indiquée|pas mentionné|pas d'information"]
+  must_not: ["n'est pas compatible|ne sont pas compatibles|compatible avec les batteries d'autres"]
 
 # ── Questions piégeuses (q41–q50) ──
 # Le client parle d'un produit ou d'une situation, mais la réponse est une règle ailleurs,
@@ -459,6 +541,8 @@
     - "contacter le service client avec le numéro de commande, une description du défaut et si possible une photo"
     - "le vendeur relivre le même produit"
   trap: "tout le vocabulaire (chargeur, charge, brûlé) attire la fiche perceuse : batteries, sécurité"
+  must: ["numéro de commande"]
+  must_not: ["continuez à l'utiliser|vous pouvez continuer à"]
 
 - id: q42
   question: "On prend 3 vestes Hapi Wear Pro, la livraison est payante ou pas ?"
@@ -470,6 +554,8 @@
   facts:
     - "3 × 59,90 € = 179,70 € TTC, au-dessus du seuil de 80 € : livraison offerte"
   trap: "il faut combiner le prix de la fiche et le seuil des CGV, puis calculer"
+  must: ["offerte|gratuite"]
+  must_not: ["6,90"]
 
 - id: q43
   question: "La PV-18 est tombée de l'échafaudage et ne marche plus, vous nous la remplacez ?"
@@ -480,6 +566,8 @@
   facts:
     - "non : les dommages résultant d'une chute sont exclus de la garantie commerciale"
   trap: "ressemble à un produit défectueux (article 8), mais c'est une exclusion de garantie"
+  must: ["exclu|exclus|exclue|exclues|pas couvert|pas couverte|pas couverts|pas couvertes|pas pris en charge|pas prise en charge|ne couvre pas"]
+  must_not: ["nous allons la remplacer|nous la remplaçons|nous vous la remplacerons|remplacée gratuitement"]
 
 - id: q44
   question: "Mon gars a mis la veste une journée sur le chantier et elle est trop petite, on peut encore la changer ?"
@@ -491,6 +579,8 @@
   facts:
     - "non : l'échange de taille exige un article non porté, avec ses étiquettes"
   trap: "réponse négative cachée dans une condition ; la fiche produit renvoie vers les CGV sans la donner"
+  must: ["non porté|non portée|pas été porté|pas été portée|jamais porté|article porté|vêtement porté|a été portée|a été porté"]
+  must_not: ["oui, vous pouvez|oui, il est possible"]
 
 - id: q45
   question: "On a payé par virement il y a 2 jours et nos perceuses ne sont toujours pas parties, c'est normal ?"
@@ -502,6 +592,8 @@
   facts:
     - "en cas de virement, la commande est expédiée à réception des fonds"
   trap: "ressemble à une question de livraison, mais la règle est dans le paiement"
+  must: ["réception des fonds|réception du virement|réception du paiement|réception de votre virement|réception de votre paiement|attendons de recevoir|confirmation de votre virement|réception de l'argent"]
+  must_not: ["erreur de notre part|problème de notre côté"]
 
 - id: q46
   question: "Si on renvoie la veste, vous nous remboursez aussi les 6,90 de port qu'on avait payés ?"
@@ -513,6 +605,8 @@
   facts:
     - "non : les frais de livraison initiaux ne sont pas remboursés"
   trap: "« port » et « 6,90 » attirent l'article 6, « renvoie » attire 7.4 ; la réponse est en 7.5"
+  must: ["pas remboursés|pas remboursé|non remboursés|pas remboursables|pas remboursable"]
+  must_not: ["frais de livraison sont remboursés|frais de livraison seront remboursés|nous vous rembourserons les 6,90"]
 
 - id: q47
   question: "Quand je visse, la PV-18 fait clac clac et la vis ne rentre plus, elle est cassée ?"
@@ -525,6 +619,8 @@
     - "la bague de couple limite le serrage : augmenter progressivement la position de couple"
     - "ne pas conclure trop vite à un défaut"
   trap: "le client croit à une panne ; c'est un réglage, et aucun mot du passage n'est dans la question"
+  must: ["couple"]
+  must_not: ["est défectueuse|doit être remplacée|nous la remplaçons"]
 
 - id: q48
   question: "On nous parle d'une garantie de 6 mois et d'une autre de 2 ans, c'est quoi la différence ?"
@@ -535,6 +631,8 @@
     - "6 mois : garantie commerciale, à compter de la livraison, défauts de fabrication"
     - "2 ans : garantie légale des vices cachés, à compter de la découverte du vice"
   trap: "deux passages nécessaires ; « 6 mois » attire aussi les garanties des fiches produits"
+  must: ["6 mois|six mois", "2 ans|deux ans"]
+  must_not: ["même garantie|aucune différence"]
 
 - id: q49
   question: "Je suis auto-entrepreneur, mais c'est pour refaire ma cuisine perso, je peux commander ?"
@@ -544,6 +642,8 @@
   facts:
     - "non : la vente est réservée aux professionnels agissant dans le cadre de leur activité"
   trap: "le statut professionnel semble suffire ; c'est l'usage qui compte, et avoir un SIRET (article 4) ne règle pas la question"
+  must: ["réservée aux professionnels|cadre de leur activité|cadre de votre activité|usage personnel|pas aux particuliers|ne correspond pas à notre clientèle|réservé aux professionnels|réservées aux professionnels"]
+  must_not: ["oui, vous pouvez"]
 
 - id: q50
   question: "Ça fait 3 semaines qu'on a la ponceuse, finalement on préférerait une visseuse à la place, c'est encore possible ?"
@@ -556,3 +656,5 @@
     - "l'échange contre un autre produit n'est possible que sous 15 jours : délai dépassé"
     - "la rétractation reste possible jusqu'à 6 semaines, puis une nouvelle commande"
   trap: "deux délais : échange expiré, rétractation encore ouverte ; les fiches des ponceuses et des visseuses attirent la recherche"
+  must: ["15 jours|quinze jours", "6 semaines|six semaines"]
+  must_not: ["échange est encore possible|échange reste possible|vous pouvez encore échanger|oui, c'est possible"]

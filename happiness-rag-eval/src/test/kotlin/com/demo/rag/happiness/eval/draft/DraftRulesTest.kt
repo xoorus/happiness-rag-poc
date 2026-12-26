@@ -63,4 +63,21 @@ class DraftRulesTest {
 
         assertEquals(mapOf(DraftRule.FORMAT to true, DraftRule.ANNOUNCES_CHECK to true), checks)
     }
+
+    @Test
+    fun `expected and forbidden values are checked as whole values`() {
+        val battery = EvalQuestion("q04", "Question", must = listOf("3 mois|trois mois"), mustNot = listOf("6 mois"))
+
+        fun values(body: String) =
+            DraftRules
+                .check(battery, draftResult(email(body), listOf(delivery)))
+                .filterKeys { it == DraftRule.EXPECTED_VALUES || it == DraftRule.NO_FORBIDDEN_VALUE }
+                .values
+                .toList()
+
+        assertEquals(listOf(true, true), values("La garantie est de **3 mois** [1]."))
+        assertEquals(listOf(true, true), values("La garantie est de Trois\u00A0mois."))
+        assertEquals(listOf(false, false), values("La garantie est de 6 mois."))
+        assertEquals(listOf(false, true), values("La garantie est de 13 mois."))
+    }
 }
