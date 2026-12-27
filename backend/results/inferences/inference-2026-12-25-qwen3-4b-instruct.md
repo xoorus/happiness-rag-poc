@@ -2,7 +2,7 @@
 
 PC Windows, AMD RX 7700 XT (12 Go), Ollama 0.40.25, `qwen3:4b-instruct` (Q4_K_M),
 `temperature=0`, `seed=42`, contexte 8192, 5 passages par brouillon. Une seule passe par
-recherche. Protocole : [ADR-003](../../docs/adr/003-mesure-inference.md).
+recherche. Protocole : [ADR-003](../../../docs/adr/003-mesure-inference.md).
 
 ## Jeu de réglage (50 questions)
 

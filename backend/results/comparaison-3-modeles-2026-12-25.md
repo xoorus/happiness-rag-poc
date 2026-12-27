@@ -1,9 +1,9 @@
 # Trois modèles, 2026-12-25
 
 Même protocole : PC Windows, RX 7700 XT, 100 questions × 3 recherches, une seule passe.
-La série `qwen3:8b` date du 23. Fiches détaillées : [8b](inference-2026-12-23.md),
-[4b-instruct](inference-2026-12-25-qwen3-4b-instruct.md),
-[ministral](inference-2026-12-25-ministral-3-3b.md).
+La série `qwen3:8b` date du 23. Fiches détaillées : [8b](inferences/inference-2026-12-23.md),
+[4b-instruct](inferences/inference-2026-12-25-qwen3-4b-instruct.md),
+[ministral](inferences/inference-2026-12-25-ministral-3-3b.md).
 
 Vitesse et ressources : recherche `baseline`, jeu de réglage / jeu gardé de côté.
 
