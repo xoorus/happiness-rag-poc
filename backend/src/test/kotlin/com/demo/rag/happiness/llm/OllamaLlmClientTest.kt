@@ -40,6 +40,39 @@ class OllamaLlmClientTest {
     }
 
     @Test
+    fun `a call is counted as active only while Ollama has not answered`() {
+        var activeDuringCall = 0
+        server.expect(requestTo("$OLLAMA_URL/api/chat")).andRespond { request ->
+            activeDuringCall = activeCalls()
+            withSuccess("""{"message": {"role": "assistant", "content": "Oui."}}""", MediaType.APPLICATION_JSON)
+                .createResponse(request)
+        }
+
+        client.prompt("Reformule la question.", "La perceuse ne démarre pas.", CALL)
+
+        assertEquals(1, activeDuringCall)
+        assertEquals(0, activeCalls())
+    }
+
+    @Test
+    fun `a failed call is not left active`() {
+        server.expect(requestTo("$OLLAMA_URL/api/chat")).andRespond(withServerError())
+
+        assertFailsWith<LlmException> {
+            client.prompt("Reformule la question.", "La perceuse ne démarre pas.", CALL)
+        }
+
+        assertEquals(0, activeCalls())
+    }
+
+    private fun activeCalls(): Int =
+        registry
+            .get("llm.active")
+            .tags("model", MODEL, "profile", CALL.profile, "operation", CALL.operation.label)
+            .longTaskTimer()
+            .activeTasks()
+
+    @Test
     fun `prompt sends the system prompt and the user message and returns the answer`() {
         server
             .expect(requestTo("$OLLAMA_URL/api/chat"))

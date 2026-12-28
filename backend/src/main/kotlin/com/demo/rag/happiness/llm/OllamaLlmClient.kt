@@ -44,13 +44,15 @@ class OllamaLlmClient(
         val start = System.nanoTime()
         val response =
             try {
-                restClient
-                    .post()
-                    .uri("/api/chat")
-                    .contentType(MediaType.APPLICATION_JSON)
-                    .body(request)
-                    .retrieve()
-                    .body(OllamaPromptResponseDto::class.java)
+                metrics.whileActive(chatModel, call) {
+                    restClient
+                        .post()
+                        .uri("/api/chat")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .body(request)
+                        .retrieve()
+                        .body(OllamaPromptResponseDto::class.java)
+                }
             } catch (e: RestClientException) {
                 throw LlmException("Ollama /api/chat call failed with model $chatModel", e)
             }

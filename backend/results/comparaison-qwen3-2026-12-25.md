@@ -1,6 +1,6 @@
 # `qwen3:8b` contre `qwen3:4b-instruct`, 2026-12-25
 
-Même protocole que la [référence du 23](inference-2026-12-23.md) : PC Windows, RX 7700 XT,
+Même protocole que la [référence du 23](inferences/inference-2026-12-23.md) : PC Windows, RX 7700 XT,
 100 questions × 3 recherches, `temperature=0`, `seed=42`. La série `4b-instruct` date du 25,
 celle du `8b` du 23. Une seule passe chacune.
 
