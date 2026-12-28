@@ -37,7 +37,7 @@ flowchart LR
   partagées entre les utilisateurs.
 - Deux recherches : `baseline` et `multiquery-rrf` (deux appels au LLM par
   brouillon).
-- Deux séries : `OLLAMA_NUM_PARALLEL` à 1, puis à 2.
+- Quatre séries : `OLLAMA_NUM_PARALLEL` à 1, 2, 3 puis 4.
 - Modèle déchargé avant chaque palier, puis un brouillon de chauffe non mesuré.
 - Du jeu gardé de côté, k6 ne lit que la question et n'enregistre que des temps et
   des codes HTTP.
@@ -66,19 +66,26 @@ file et le calcul y sont confondus.
 
 ## Résultats
 
-Détail dans les comptes rendus : [série 1](../../backend/results/charge/serie1-2026-12-27.md)
-et [série 2](../../backend/results/charge/serie2-2026-12-27.md).
+Détail dans les comptes rendus : [série 1](../../backend/results/charge/serie1-2026-12-27.md),
+[série 2](../../backend/results/charge/serie2-2026-12-27.md),
+[série 3](../../backend/results/charge/serie3-2026-12-28.md) et
+[série 4](../../backend/results/charge/serie4-2026-12-28.md).
 
-| À 5 utilisateurs | 1 demande à la fois | 2 en parallèle |
-|---|---|---|
-| Brouillons par minute, `baseline` | 50 | 72 |
-| Brouillons par minute, `multiquery-rrf` | 39 | 55 |
-| Mémoire vidéo utilisée | 6,5 Go | 7,6 Go |
+| À 5 utilisateurs, demandes en parallèle | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Brouillons par minute, `baseline` | 50 | 72 | 90 | 99 |
+| Brouillons par minute, `multiquery-rrf` | 39 | 55 | 69 | 78 |
+| Mémoire vidéo utilisée | 6,5 Go | 7,6 Go | 8,3 Go | 9,4 Go |
 
 - La durée d'un brouillon croît à peu près comme le nombre d'utilisateurs.
 - L'attente est au LLM : toutes les demandes présentes dans le backend sont dans
   un appel à Ollama.
-- Aucune erreur sur les 1 600 brouillons.
+- Le gain du parallélisme diminue à chaque cran, pour environ 1 Go de mémoire
+  vidéo à chaque fois.
+- Aucune erreur sur les 3 200 brouillons des quatre séries.
+- **Non expliqué** : avec `multiquery-rrf` à 2 utilisateurs, le débit recule quand
+  le parallélisme monte (53, 46 puis 39 par minute). Le palier à 4, rejoué une
+  fois, donne 39,6.
 
 ## Reproduire
 
@@ -90,9 +97,9 @@ la racine du projet :
 powershell -ExecutionPolicy Bypass -Command "& .\load-test\run-series.ps1 -Parallel 1"
 ```
 
-`-Parallel` ne fait que nommer les fichiers de résultats. Pour la série 2,
-redémarrer Ollama avec `OLLAMA_NUM_PARALLEL=2` et vérifier `n_slots = 2` dans son
-journal.
+`-Parallel` ne fait que nommer les fichiers de résultats. Pour les séries 2 à 4,
+redémarrer Ollama avec `OLLAMA_NUM_PARALLEL` à la valeur voulue et vérifier
+`n_slots` dans son journal.
 
 ## Limites
 
@@ -103,7 +110,7 @@ journal.
 - Des utilisateurs sans pause chargent bien plus que le même nombre de
   collaborateurs réels.
 - Les p95 portent sur 100 demandes.
-- La qualité des brouillons n'a pas été notée avec deux demandes en parallèle.
-- Parallélisme supérieur à 2 non mesuré.
+- La qualité des brouillons n'a pas été notée avec des demandes en parallèle.
+- Parallélisme supérieur à 4 non mesuré.
 - Une seule machine ; RAM et CPU comprennent les autres programmes ouverts.
 - Appels sans streaming : le temps avant le premier mot n'est pas mesuré.
