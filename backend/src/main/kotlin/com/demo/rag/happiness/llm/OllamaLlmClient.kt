@@ -5,13 +5,16 @@ import com.demo.rag.happiness.llm.dto.OllamaOptionsDto
 import com.demo.rag.happiness.llm.dto.OllamaPromptRequestDto
 import com.demo.rag.happiness.llm.dto.OllamaPromptResponseDto
 import org.springframework.beans.factory.annotation.Value
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty
 import org.springframework.http.MediaType
 import org.springframework.stereotype.Service
 import org.springframework.web.client.RestClient
 import org.springframework.web.client.RestClientException
 import java.time.Duration
 
+/** The default engine. */
 @Service
+@ConditionalOnProperty(name = ["llm.engine"], havingValue = "ollama", matchIfMissing = true)
 class OllamaLlmClient(
     restClientBuilder: RestClient.Builder,
     @Value("\${ollama.url}") ollamaUrl: String,
