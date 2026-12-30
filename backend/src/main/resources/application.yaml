@@ -19,6 +19,14 @@ server:
     mbeanregistry:
       enabled: true
 
+# Moteur qui rédige : ollama ou vllm. L'embedding reste dans Ollama dans les deux cas
+llm:
+  engine: ollama
+
+vllm:
+  url: ${VLLM_URL:http://localhost:8000}
+  chat-model: qwen3-4b-instruct
+
 ollama:
   url: ${OLLAMA_URL:http://localhost:11434}
   embedding-model: embeddinggemma:300m

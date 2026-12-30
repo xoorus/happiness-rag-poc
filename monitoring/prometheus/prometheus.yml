@@ -8,6 +8,11 @@ scrape_configs:
     static_configs:
       - targets: ["host.docker.internal:8080"]
 
+  # Présente seulement pendant les séries vLLM
+  - job_name: vllm
+    static_configs:
+      - targets: ["host.docker.internal:8000"]
+
   - job_name: windows
     static_configs:
       - targets: ["host.docker.internal:9182"]
